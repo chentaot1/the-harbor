@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An eligible solo session advances a personal goal and contributes to a community challenge.">
+  <meta name="theme-color" content="#071c29">
+  <title>StudyBot · The Chartroom</title>
+  <link rel="stylesheet" href="../harbor.css">
+  <link rel="stylesheet" href="../atlas.css">
+  <link rel="stylesheet" href="../chartroom.css">
+  <script src="../scripts/chart-return.js" defer></script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="harbor-ribbon">
+    <div class="ribbon-inner">
+      <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=studybot&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#studybot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#studybot" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#studybot" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#studybot" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=studybot&amp;place=chartroom" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <details class="ribbon-menu"><summary>Navigation</summary>
+        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=studybot&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#studybot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#studybot" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#studybot" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#studybot" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <header class="case-hero">
+      <div class="case-wrap">
+        <p class="case-project">StudyBot</p>
+        <h1 id="case-title">I turned solo study into progress the group could share</h1>
+        <dl class="case-summary">
+          <div><dt>My role</dt><dd>End-to-end product design across multiplayer, planning, and progression.</dd></div>
+          <div><dt>Evidence</dt><dd>An eligible solo session advances a personal goal and contributes to a community challenge.</dd></div>
+        </dl>
+        <div class="case-links">
+        
+        <nav class="case-quick" aria-label="Open the project">
+          <a href="#case-evidence" class="case-proof-action">See how group progress works</a>
+          <a href="../fleet/studybot.html">Project details</a>
+          <a href="../fleet/studybot.html#sea-trials">Exhibit and evidence</a>
+        </nav>
+        </div>
+      </div>
+    </header>
+    <div class="case-wrap case-layout">
+      <figure class="case-proof" id="case-evidence">
+            <figcaption>How a study minute becomes shared progress</figcaption>
+            <ol class="proof-grid">
+              <li><strong>Study</strong><span>An eligible recorded minute goes into the same study history.</span></li>
+              <li><strong>Contribute</strong><span>That minute counts for personal progress and adds one point of base raid damage.</span></li>
+              <li><strong>Adjust</strong><span>Damage dealt and the raid outcome determine the next boss’s health.</span></li>
+            </ol>
+          </figure>
+      <aside class="case-outline">
+        <details open>
+          <summary>In this case</summary>
+          <nav aria-label="Case study sections">
+            <ol><li><a href="#i-turned-solo-study-into-progress-the-group-could-share">Solo study and raids</a></li>
+<li><a href="#let-a-group-start-when-its-ready">Starting group sessions</a></li>
+<li><a href="#keep-the-study-record-useful-when-someone-switches-subjects">Switching subjects</a></li>
+<li><a href="#what-id-test-next">What I’d test next</a></li></ol>
+          </nav>
+        </details>
+        <script>
+          const contents = document.currentScript.previousElementSibling;
+          if (matchMedia("(max-width: 830px)").matches) contents.open = false;
+          const decisionLinks = contents.querySelectorAll("nav a");
+          function showCurrentDecision() {
+            for (const link of decisionLinks) {
+              if (link.hash === location.hash) link.setAttribute("aria-current", "location");
+              else link.removeAttribute("aria-current");
+            }
+          }
+          addEventListener("hashchange", showCurrentDecision);
+          showCurrentDecision();
+        </script>
+      </aside>
+      <article class="case-body" aria-labelledby="case-title">
+        <section class="decision-section" id="i-turned-solo-study-into-progress-the-group-could-share" aria-labelledby="case-title" tabindex="-1">
+
+<p>I designed StudyBot end to end. I wanted someone working alone to be able to contribute to the same Discord community as people in a group Pomodoro. Requiring everyone to be free at the same time would limit who could take part.</p>
+<p>I used the same recorded study session for personal goals and the community raid. In an eligible session, a minute of study contributes one point of base damage to the active raid boss. The next boss’s health is calculated from the damage the group dealt and whether it defeated the previous boss. Group performance becomes an input to the next challenge. The personal record still serves the planner, and operators can configure productivity-only accounts for people using the timer and planning tools on their own. <span class="case-references"><a href="https://github.com/chentaot1/StudyBot/blob/4bd579af1c2a75d5cec9e0875f1e4da3c6bdaed0/cogs/study.py#L848-L875">Study-to-raid rules</a> <a href="https://github.com/chentaot1/StudyBot/blob/4bd579af1c2a75d5cec9e0875f1e4da3c6bdaed0/database.py#L2876-L2880">Next-boss calculation</a> <a href="https://github.com/chentaot1/StudyBot/blob/4bd579af1c2a75d5cec9e0875f1e4da3c6bdaed0/cogs/study.py#L751-L762">Productivity-only behavior</a></span></p>
+</section>
+<section class="decision-section" id="let-a-group-start-when-its-ready" aria-labelledby="let-a-group-start-when-its-ready-title" tabindex="-1">
+<h2 id="let-a-group-start-when-its-ready-title">Let a group start when it’s ready</h2>
+<p>I wanted a group to agree when to start without making everyone wait for the host. The host can start directly, a majority can start a lobby with at least three active members, and a timed start gives smaller groups a way forward. I also let a person study solo while they wait. At group start, eligible solo work is credited before the group timer takes over, so joining the group preserves the time they already put in. <span class="case-references"><a href="https://github.com/chentaot1/StudyBot/blob/4bd579af1c2a75d5cec9e0875f1e4da3c6bdaed0/README.md#L32-L38">Lobby rules</a> <a href="https://github.com/chentaot1/StudyBot/blob/4bd579af1c2a75d5cec9e0875f1e4da3c6bdaed0/cogs/pomodoro.py#L664-L691">Solo-to-group handoff</a></span></p>
+</section>
+<section class="decision-section" id="keep-the-study-record-useful-when-someone-switches-subjects" aria-labelledby="keep-the-study-record-useful-when-someone-switches-subjects-title" tabindex="-1">
+<h2 id="keep-the-study-record-useful-when-someone-switches-subjects-title">Keep the study record useful when someone switches subjects</h2>
+<p>Restarting a timer every time the subject changes would interrupt a study block. Changing the label for the whole block would skew the history. I kept the timer running and gave each subject its own segment. Tests check that the first segment closes and the second opens with the new subject and tags. <span class="case-references"><a href="https://github.com/chentaot1/StudyBot/blob/4bd579af1c2a75d5cec9e0875f1e4da3c6bdaed0/README.md#L24-L30">Session design</a> <a href="https://github.com/chentaot1/StudyBot/blob/4bd579af1c2a75d5cec9e0875f1e4da3c6bdaed0/tests/test_study_segments.py#L9-L50">Segment tests</a></span></p>
+</section>
+<section class="decision-section" id="what-id-test-next" aria-labelledby="what-id-test-next-title" tabindex="-1">
+<h2 id="what-id-test-next-title">What I’d test next</h2>
+<p>I’d test whether raids give occasional members a reason to return for another study day or mainly reward people who already study regularly. I’d look at repeat participation and how widely contributions are spread across the group.</p>
+</section>
+      </article>
+    </div>
+    <aside class="case-voyage shell" aria-label="Related project stages">
+      <span>StudyBot across the harbor</span>
+      <a href="../lighthouse.html#studybot">Project origins</a>
+      <a href="../shipyard.html#studybot">Build record</a>
+      <a href="../fleet/studybot.html">Ship Manifest</a>
+      <a href="../fleet/studybot.html#sea-trials">Exhibit and evidence</a>
+      <a href="../harbor.html#vessel=studybot&amp;place=chartroom" data-return-chart>Locate on the chart</a>
+    </aside>
+  </main>
+  <footer class="case-wrap case-footer">
+    <a href="../chartroom/index.html">All case studies</a>
+    <a href="translateoffline-ja.html"><span class="case-next-label">Next case</span> TranslateOffline-ja</a>
+    <a href="https://github.com/chentaot1/StudyBot">Source code</a>
+  </footer>
+</body>
+</html>

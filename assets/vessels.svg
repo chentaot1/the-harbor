@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="ship-anchor" viewBox="0 0 64 62">
+    <path d="M5 43Q32 48 59 39L50 53Q31 61 13 51Z" fill="#b98549" stroke="#f6d697" stroke-width="1.4"/>
+    <path d="M10 48Q33 55 54 45M30 7V46M45 20V42" fill="none" stroke="#f5cc80" stroke-width="1.5"/>
+    <path d="M28 8 9 40 28 37Z" fill="#f1d7a3" stroke="#f8e6c3"/>
+    <path d="m32 12 12 24-12 3Z" fill="#ad8960" stroke="#f5cc80"/>
+    <path d="m46 22 11 16-11 3Z" fill="#e1b873"/>
+    <path d="M31 7l12 3-12 4Z" fill="#d18c58"/>
+  </symbol>
+  <symbol id="ship-translateoffline-ja" viewBox="0 0 64 62">
+    <path d="m5 41 10-5 28 2 17-7-6 16Q41 53 15 50Z" fill="#7dacae" stroke="#b7e0d7" stroke-width="1.5"/>
+    <path d="M17 39l5-10h14l7 10M21 35h17M28 29v-7h7M13 46h31" fill="#17394b" stroke="#c3e5db" stroke-width="1.6"/>
+    <path d="M3 51h14m-8 4h16" stroke="#83aeb0" opacity=".7"/>
+  </symbol>
+  <symbol id="ship-mafiabot" viewBox="0 0 64 62">
+    <path d="M4 45 17 42 52 42 60 36 54 51Q30 59 12 52Z" fill="#6a5964" stroke="#c7a8ac" stroke-width="1.4"/>
+    <path d="M22 12v34M43 17v28M22 12l21 5M9 48h43" fill="none" stroke="#d6b6b5" stroke-width="1.4"/>
+    <path d="m21 15-13 25h13zm3 4 14 18-14 4zm20 0 12 17-12 4z" fill="#9e818a" stroke="#e5c6bf" stroke-width="1.1"/>
+    <path d="M22 12l10 2-10 3z" fill="#c59986"/>
+  </symbol>
+  <symbol id="ship-studybot" viewBox="0 0 64 62">
+    <path d="M4 44h56l-8 9H12ZM7 53h15v4H12ZM43 53h14l-6 4h-10Z" fill="#78917b" stroke="#d2dfaf" stroke-width="1.4"/>
+    <path d="M13 44V32h37v12M10 32h43l-5-6H15Zm11 12V33m8 11V33m8 11V33m8 11V33M32 25v-8h11" fill="#274b49" stroke="#d2dfaf" stroke-width="1.7"/>
+    <path d="M23 36h4m4 0h4m4 0h4" stroke="#f6c97d" stroke-width="1.3"/>
+  </symbol>
+  <symbol id="ship-agentic-dip-buy" viewBox="0 0 64 62">
+    <path d="M4 42h37l19-10-8 18-9 4H12Z" fill="#a17a54" stroke="#e1c8a2" stroke-width="1.5"/>
+    <path d="M17 43V32h21l7 10M23 35h13M14 42V20h9m-9 7h-4m4-7 6-7M28 32v-14h16m-15 5h13m-4-5v-5M10 48h39" fill="#193640" stroke="#d9c3a8" stroke-width="1.5"/>
+    <circle cx="12" cy="30" r="2" fill="#a7d9c7"/><path d="M49 41v-5m3 3v-5" stroke="#ffcf89"/>
+  </symbol>
+</svg>

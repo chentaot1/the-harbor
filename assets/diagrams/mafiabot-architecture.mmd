@@ -1,0 +1,14 @@
+flowchart TD
+    A[Lobby Configuration] --> B[Modeled Player Decisions]
+    B --> C[Daytime Discussion and Voting]
+    C --> D[Production Night Resolution Engine]
+    D --> E[Resolve Role Interactions]
+    E --> F{Game Over?}
+    F -->|No| B
+    F -->|Yes| G[Record Outcome]
+    G --> H[Aggregate Results]
+    H --> I[Faction Win Rates]
+    H --> J[Match Duration]
+    H --> K[Balance Evaluation]
+    K --> L[Design Revisions]
+    L --> A

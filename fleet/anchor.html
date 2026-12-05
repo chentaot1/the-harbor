@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1823">
+  <meta name="description" content="An offline-first planner for task capture, prioritization, and focus sessions.">
+  <title>Anchor · The Harbor</title>
+  <link rel="stylesheet" href="../harbor.css">
+  <link rel="stylesheet" href="../voyages.css">
+  <link rel="stylesheet" href="../atlas.css">
+  <script src="../scripts/tinybert-lab.js" defer></script>
+  <script src="../scripts/chart-return.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="harbor-ribbon">
+    <div class="ribbon-inner">
+      <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=anchor&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#anchor" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#anchor" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#anchor" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#anchor" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=anchor&amp;place=fleet" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <details class="ribbon-menu"><summary>Navigation</summary>
+        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=anchor&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#anchor" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#anchor" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#anchor" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#anchor" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      </details>
+    </div>
+  </header>
+  <main class="manifest shell" id="main" tabindex="-1">
+    <header class="manifest-intro">
+      <p class="project-state">Public release, Flagship (Android and Windows)</p>
+      <h1>Anchor</h1>
+      <p>An offline-first planner for task capture, prioritization, and focus sessions.</p>
+      <p class="project-state">Flagship cutter · A copper-trimmed cutter with a tall mast.</p>
+      <div class="project-links"><a href="../chartroom/anchor.html">Product decisions</a> <a href="https://github.com/chentaot1/Anchor/releases">Releases</a> <a href="../anchor-preview.html">Try the Windows concept</a> <a href="https://github.com/chentaot1/Anchor">Source code</a></div>
+      <nav class="context-trail" aria-label="Related stages">
+        <a href="../lighthouse.html#anchor">Project origins</a>
+        <a href="../shipyard.html#anchor">Build and iteration</a>
+        <a href="../harbor.html#vessel=anchor">Show voyage on the chart</a>
+      </nav>
+      <nav class="manifest-outline" aria-label="Manifest sections">
+        <a href="#architecture">Architecture</a><a href="#sea-trials">Evidence</a><a href="#voyage">Voyage History</a>
+      </nav>
+    </header>
+    <img class="manifest-screenshot" src="../assets/anchor-windows-home.png" alt="Anchor for Windows displays a next action and a focus workflow." width="1440" height="720">
+    <section class="manifest-section" id="architecture" aria-labelledby="architecture-title">
+      <h2 id="architecture-title">System architecture</h2>
+      <p>A TinyBERT encoder extracts and classifies tasks. Explicit prioritization selects a next action. Optional generative Captain planning uses its own tuned model when a task needs breaking down.</p>
+      <img class="architecture-figure" src="../assets/diagrams/anchor-architecture.svg" width="484" height="579" alt="" loading="lazy">
+      <p><a href="../assets/diagrams/anchor-architecture.mmd">View Mermaid source</a></p>
+    </section>
+    <section class="manifest-section" id="sea-trials" aria-labelledby="evidence-title">
+      <h2 id="evidence-title">Anchor evidence and demos</h2>
+      <p class="project-state">Interactive Windows prototype and recorded Captain results</p>
+      <h3>Captain model comparison</h3>
+        <ul class="metric-bars" aria-label="Recorded Captain acceptance scores from zero to one"><li>
+            <span>Base Supra 65M</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:63.00%"></i></span>
+            <strong>0.63</strong>
+          </li><li>
+            <span>SmolLM2 135M</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:70.00%"></i></span>
+            <strong>0.7</strong>
+          </li><li>
+            <span>SmolLM2 360M</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:90.00%"></i></span>
+            <strong>0.9</strong>
+          </li><li>
+            <span>Fine-tuned Supra 65M</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:93.00%"></i></span>
+            <strong>0.93</strong>
+          </li></ul>
+        <p class="evidence-note">Internal acceptance rubric for structured breakdowns, replanning, and coach chat. The tuned model scored about 0.93 across four core and five held-out prompts with about one second mean latency on the evaluation CPU. Suites and runtime settings differ across candidates. These scores describe the tested tasks.</p>
+        <p><a href="https://github.com/chentaot1/Anchor/blob/main/docs/captain-slm-selection.md">Evaluation protocol and limitations</a></p>
+        <h3>Brain Dump Laboratory</h3>
+        <div id="brain-dump-lab">
+          <p>Run Anchor’s TinyBERT model on a short brain dump. The model and browser runtime total about 30 MB and load when you request them. Text is processed in your browser.</p>
+          <form class="lab-controls">
+            <fieldset class="lab-fields" aria-label="TinyBERT input" disabled>
+            <label for="brain-dump-sample">Example</label>
+            <select id="brain-dump-sample">
+              <option value="">Choose an example</option>
+              <option value="call the pharmacy, finish the thesis chapter">Two independent tasks</option>
+              <option value="organize my bookshelf, submit my assignment due today">An urgent assignment</option>
+            </select>
+            <label for="brain-dump">Brain dump</label>
+            <textarea id="brain-dump" rows="3" maxlength="900" required>Call the pharmacy and finish the thesis chapter.</textarea>
+            <div class="button-row">
+              <button type="submit" class="button primary">Run TinyBERT</button>
+              <button type="button" class="button secondary" id="cancel-tinybert" disabled>Cancel</button>
+            </div>
+            </fieldset>
+          </form>
+          <p id="tinybert-status" role="status"></p>
+          <ol class="lab-output" id="tinybert-results" aria-label="Prioritized tasks"></ol>
+          <p><a href="#recorded-brain-dump">Recorded example</a> · <a href="../assets/tinybert/LICENSE-Apache-2.0.txt">Model license</a></p>
+          <details id="recorded-brain-dump">
+            <summary>Recorded Brain Dump example</summary>
+            <p>Input from Anchor’s desktop parity test: “call the pharmacy, finish the thesis chapter”.</p>
+            <ul><li>call the pharmacy</li><li>finish the thesis chapter</li></ul>
+            <p>The two extracted tasks were checked in both desktop ONNX and the browser worker.</p>
+          </details>
+          <a href="../anchor-preview.html">Try the Windows prototype</a>
+        </div>
+    </section>
+    <section class="manifest-section" id="voyage" aria-labelledby="voyage-title">
+      <h2 id="voyage-title">Voyage History</h2>
+      <p>How can a planner reduce the friction between intending to act and starting a task?</p>
+      <ol class="voyage-list">          <li>
+            <span>Discover</span>
+            <h3><a href="../chartroom/anchor.html">Define the next action</a></h3>
+            <p>Focus the workflow on going from an unstructured capture to a task that can be started.</p>
+          </li>          <li>
+            <span>Investigate</span>
+            <h3><a href="https://github.com/chentaot1/Anchor/blob/main/docs/captain-slm-selection.md">Evaluate local models</a></h3>
+            <p>Measure generation against a Captain-specific acceptance rubric on a laptop CPU.</p>
+          </li>          <li>
+            <span>Build</span>
+            <h3><a href="../anchor-preview.html">Build the Windows prototype</a></h3>
+            <p>Exercise the transition from a selected next action to a focus session.</p>
+          </li>          <li>
+            <span>Launch</span>
+            <h3><a href="https://github.com/chentaot1/Anchor/releases">Release Android and Windows builds</a></h3>
+            <p>Ship the planner and track platform updates in release notes.</p>
+          </li>          <li>
+            <span>Iterate</span>
+            <h3><a href="../anchor-preview.html">Prototype a shorter route to Focus</a></h3>
+            <p>Use the interactive Windows concept to explore how a task becomes a focus session.</p>
+          </li></ol>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a href="../harbor.html#vessel=anchor&amp;place=fleet" data-return-chart>Locate this vessel on the chart</a>
+    <a href="../fleet/index.html#anchor">The Fleet</a>
+  </footer>
+</body>
+</html>

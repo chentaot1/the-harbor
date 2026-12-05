@@ -1,0 +1,14 @@
+flowchart TD
+    A[Brain Dump] --> B[TinyBERT Multitask Encoder]
+    B --> C[Task Extraction]
+    B --> D[Effort Classification]
+    B --> E[Urgency Classification]
+    C --> F[Deterministic Prioritization]
+    D --> F
+    E --> F
+    F --> G[Next Action]
+    G --> H[Focus Workflow]
+    G -. Task context .-> I[Optional Captain Planning]
+    J[Other Planning Requests] --> I
+    I --> K[Fine-Tuned Supra 65M]
+    K --> L[Actionable Steps]

@@ -1,0 +1,15 @@
+flowchart TD
+    A[Screen Capture] --> B[YOLO26 Layout Detection]
+    B --> C[DBNet Supplemental Text Detection]
+    C --> D{OCR Mode}
+    D --> E[Fast Non-Autoregressive OCR]
+    D --> F[Accurate Autoregressive OCR]
+    E --> G[SFX Classification]
+    F --> G
+    G --> H[Sound Effects]
+    G --> I[Dialogue and Captions]
+    H --> J[Dictionary Lookup or Omission]
+    I --> K[Reading Order]
+    K --> L[Fumeto 350M INT8 Translation]
+    J --> M[Screen Overlay]
+    L --> M

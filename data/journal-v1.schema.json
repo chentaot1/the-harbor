@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Captain's Log public screening snapshot",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "published_at",
+    "session_date",
+    "publication_mode",
+    "summary"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "published_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "session_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "publication_mode": {
+      "const": "delayed"
+    },
+    "summary": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "evaluated": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "passed_screening": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "rejections": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "execution_quality": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "evidence_quality": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "session_window": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

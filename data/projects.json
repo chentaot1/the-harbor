@@ -1,0 +1,507 @@
+{
+  "schemaVersion": 2,
+  "projects": [
+    {
+      "id": "anchor",
+      "name": "Anchor",
+      "status": "Public release · Flagship",
+      "platforms": "Android and Windows",
+      "summary": "An offline-first planner for task capture, prioritization, and focus sessions.",
+      "origin": "How can a planner reduce the friction between intending to act and starting a task?",
+      "architecture": {
+        "asset": "anchor-architecture",
+        "description": "A TinyBERT encoder extracts and classifies tasks. Explicit prioritization selects a next action. Optional generative Captain planning uses its own tuned model when a task needs breaking down."
+      },
+      "case": "anchor",
+      "source": "https://github.com/chentaot1/Anchor",
+      "links": [
+        [
+          "Releases",
+          "https://github.com/chentaot1/Anchor/releases"
+        ],
+        [
+          "Try the Windows concept",
+          "anchor-preview.html"
+        ]
+      ],
+      "image": {
+        "file": "assets/anchor-windows-home.png",
+        "alt": "Anchor for Windows displays a next action and a focus workflow."
+      },
+      "exhibit": "Interactive Windows prototype and recorded Captain results",
+      "voyage": [
+        {
+          "stage": "Discover",
+          "destination": "lighthouse",
+          "title": "Define the next action",
+          "detail": "Focus the workflow on going from an unstructured capture to a task that can be started.",
+          "href": "chartroom/anchor.html"
+        },
+        {
+          "stage": "Investigate",
+          "destination": "chartroom",
+          "title": "Evaluate local models",
+          "detail": "Measure generation against a Captain-specific acceptance rubric on a laptop CPU.",
+          "href": "https://github.com/chentaot1/Anchor/blob/main/docs/captain-slm-selection.md"
+        },
+        {
+          "stage": "Build",
+          "destination": "shipyard",
+          "title": "Build the Windows prototype",
+          "detail": "Exercise the transition from a selected next action to a focus session.",
+          "href": "anchor-preview.html"
+        },
+        {
+          "stage": "Launch",
+          "destination": "fleet",
+          "title": "Release Android and Windows builds",
+          "detail": "Ship the planner and track platform updates in release notes.",
+          "href": "https://github.com/chentaot1/Anchor/releases"
+        },
+        {
+          "stage": "Iterate",
+          "destination": "shipyard",
+          "title": "Prototype a shorter route to Focus",
+          "detail": "Use the interactive Windows concept to explore how a task becomes a focus session.",
+          "href": "anchor-preview.html"
+        }
+      ],
+      "vessel": {
+        "name": "Flagship cutter",
+        "silhouette": "A copper-trimmed cutter with a tall mast.",
+        "chart": {
+          "illustration": "assets/harbor-vessel-plate.webp",
+          "crop": [
+            119,
+            821,
+            228,
+            133
+          ],
+          "approach": [
+            232,
+            843
+          ],
+          "label": "Anchor",
+          "berth": [
+            233.0,
+            887.5,
+            228,
+            133
+          ],
+          "outline": "M139 882C154 869 185 861 211 860L220 852 228 861C266 861 296 869 321 882C313 900 281 912 247 915C197 919 154 906 139 882Z"
+        }
+      },
+      "highlights": "The Windows concept connects a selected task to Focus. The browser laboratory runs the same packaged TinyBERT graph.",
+      "interest": {
+        "order": 1,
+        "topic": "AI, productivity, and human behavior",
+        "reason": "The design asks how local AI can turn a messy task capture into a next step you can act on.",
+        "proof": "Its browser lab runs the packaged TinyBERT model that extracts and classifies tasks."
+      },
+      "chartEvidence": "The browser lab runs Anchor’s packaged TinyBERT model locally."
+    },
+    {
+      "id": "translateoffline-ja",
+      "name": "TranslateOffline-ja",
+      "status": "Public Android project",
+      "platforms": "Android",
+      "summary": "Japanese manga OCR and translation that run on-device and display results over the reader.",
+      "origin": "Can translation preserve the reading experience while keeping recognition and translation on-device?",
+      "architecture": {
+        "asset": "translation-architecture",
+        "description": "Screen layout and text detectors find regions. The chosen OCR engine recognizes the characters. Dialogue goes through reading order and Fumeto translation, while sound effects follow a separate policy. The overlay returns output to the reader."
+      },
+      "case": "translateoffline-ja",
+      "source": "https://github.com/chentaot1/TranslateOffline-ja",
+      "links": [
+        [
+          "Install and setup",
+          "https://github.com/chentaot1/TranslateOffline-ja#readme"
+        ]
+      ],
+      "exhibit": "Recorded OCR comparison and local Fast OCR laboratory",
+      "voyage": [
+        {
+          "stage": "Discover",
+          "destination": "lighthouse",
+          "title": "Preserve the reading flow",
+          "detail": "Use an overlay so translation stays in the reader instead of requiring a separate import workflow.",
+          "href": "chartroom/translateoffline-ja.html"
+        },
+        {
+          "stage": "Investigate",
+          "destination": "chartroom",
+          "title": "Compare recognition and translation paths",
+          "detail": "Evaluate the response-time and accuracy trade-offs for OCR and choose a specialized translation model.",
+          "href": "chartroom/translateoffline-ja.html"
+        },
+        {
+          "stage": "Build",
+          "destination": "shipyard",
+          "title": "Route sound effects separately",
+          "detail": "Recognize dialogue and captions while preserving sound effects in the original artwork where appropriate.",
+          "href": "chartroom/translateoffline-ja.html"
+        },
+        {
+          "stage": "Launch",
+          "destination": "fleet",
+          "title": "Share the Android implementation",
+          "detail": "Publish the offline pipeline and document its Android permissions and requirements.",
+          "href": "https://github.com/chentaot1/TranslateOffline-ja"
+        },
+        {
+          "stage": "Iterate",
+          "destination": "chartroom",
+          "title": "Revisit recognition speed and accuracy",
+          "detail": "Compare documented OCR modes and keep mobile capture and translation separate from model timing.",
+          "href": "fleet/translateoffline-ja.html#sea-trials"
+        }
+      ],
+      "vessel": {
+        "name": "Dispatch launch",
+        "silhouette": "A narrow, pale motor launch.",
+        "chart": {
+          "illustration": "assets/harbor-vessel-plate.webp",
+          "crop": [
+            341,
+            839,
+            139,
+            107
+          ],
+          "approach": [
+            416,
+            853
+          ],
+          "label": "Translate",
+          "berth": [
+            410.5,
+            892.5,
+            139,
+            107
+          ],
+          "outline": "M370 890C380 881 394 878 410 878C431 877 449 881 458 889C464 898 451 907 432 911C404 916 378 907 370 892Z"
+        }
+      },
+      "highlights": "Fast and accurate OCR modes use distinct decoding paths. The Android app keeps recognition and translation on-device.",
+      "interest": {
+        "order": 5,
+        "topic": "Computer vision and efficient on-device technology",
+        "reason": "A Japanese reading overlay makes OCR speed and accuracy visible trade-offs on a phone.",
+        "proof": "The browser exhibit supports the pinned Fast OCR model through local file selection."
+      },
+      "chartEvidence": "The exhibit recognizes Japanese text with the pinned Fast OCR model."
+    },
+    {
+      "id": "mafiabot",
+      "name": "MafiaBot",
+      "status": "Stable public baseline · 32 roles",
+      "platforms": "Discord",
+      "summary": "A social deduction game with a shared night-resolution engine for play and balance experiments.",
+      "origin": "How can a social deduction game explore balance systematically across interacting roles?",
+      "architecture": {
+        "asset": "mafiabot-architecture",
+        "description": "Modeled decisions feed daytime voting and the shared night-resolution engine. The simulator aggregates outcomes across repeated runs. Daytime behavior remains a model of play."
+      },
+      "case": "mafiabot",
+      "source": "https://github.com/chentaot1/mafiabot",
+      "links": [
+        [
+          "Simulation guide",
+          "https://github.com/chentaot1/mafiabot/blob/main/docs/SIMULATION.md"
+        ]
+      ],
+      "exhibit": "Public simulation engine and recorded Roulette experiments",
+      "voyage": [
+        {
+          "stage": "Discover",
+          "destination": "lighthouse",
+          "title": "Explore role interactions",
+          "detail": "Investigate how combinations of hidden abilities change outcomes across different lobbies.",
+          "href": "chartroom/mafiabot.html"
+        },
+        {
+          "stage": "Investigate",
+          "destination": "chartroom",
+          "title": "Share the night engine",
+          "detail": "Connect the simulator to the production rules so balance tests exercise real interactions.",
+          "href": "chartroom/mafiabot.html"
+        },
+        {
+          "stage": "Build",
+          "destination": "shipyard",
+          "title": "Build simulation around the night engine",
+          "detail": "Use the production night rules alongside modeled daytime decisions to exercise role interactions.",
+          "href": "chartroom/mafiabot.html"
+        },
+        {
+          "stage": "Launch",
+          "destination": "fleet",
+          "title": "Keep a public baseline",
+          "detail": "Present the 32-role implementation as the stable public version.",
+          "href": "https://github.com/chentaot1/mafiabot"
+        },
+        {
+          "stage": "Iterate",
+          "destination": "shipyard",
+          "title": "Revisit Roulette after release",
+          "detail": "The 33-role development experiment is separate from the 32-role public baseline. Playtesting is still needed to assess agency.",
+          "href": "shipyard.html#mafiabot"
+        }
+      ],
+      "vessel": {
+        "name": "Night schooner",
+        "silhouette": "A dark two-masted schooner.",
+        "chart": {
+          "illustration": "assets/harbor-vessel-plate.webp",
+          "crop": [
+            481,
+            817,
+            229,
+            133
+          ],
+          "approach": [
+            592,
+            831
+          ],
+          "label": "MafiaBot",
+          "berth": [
+            595.5,
+            883.5,
+            229,
+            133
+          ],
+          "outline": "M503 883C520 872 550 865 575 865L577 839 581 865 627 868 630 844 633 867C653 868 673 873 681 880C688 896 668 910 644 915C601 924 539 916 503 885Z"
+        }
+      },
+      "highlights": "The public baseline has 32 roles. The simulator shares its night-resolution engine with the game. Roulette remains experimental.",
+      "interest": {
+        "order": 3,
+        "topic": "Game design and quantitative systems",
+        "reason": "Its role interactions make it possible to ask how a rule change alters the balance of a social deduction game.",
+        "proof": "The 32-role public Python engine runs seeded simulations in the browser. Roulette remains experimental."
+      },
+      "chartEvidence": "The public 32-role Python engine runs repeatable simulations in the browser."
+    },
+    {
+      "id": "studybot",
+      "name": "StudyBot",
+      "status": "Public implementation · Discord",
+      "platforms": "Discord",
+      "summary": "A study tracker with solo and group timers, planning, and shared progression.",
+      "origin": "How can individual study sessions support a group challenge while preserving individual goals?",
+      "architecture": {
+        "asset": "studybot-architecture",
+        "description": "Completed study sessions update persistent history. That history feeds goals, analytics, XP, and shared challenges. Optional RPG systems build on the same recorded activity."
+      },
+      "case": "studybot",
+      "source": "https://github.com/chentaot1/StudyBot",
+      "links": [],
+      "exhibit": "Public workflow · diagrams and implementation-derived rules",
+      "voyage": [
+        {
+          "stage": "Discover",
+          "destination": "lighthouse",
+          "title": "Connect individual and shared progress",
+          "detail": "Keep the study session as the event that drives personal tracking and group participation.",
+          "href": "chartroom/studybot.html"
+        },
+        {
+          "stage": "Investigate",
+          "destination": "chartroom",
+          "title": "Choose shared state and opt-in incentives",
+          "detail": "Use persistent history to feed analytics and progression while supporting a productivity-only workflow.",
+          "href": "chartroom/studybot.html"
+        },
+        {
+          "stage": "Build",
+          "destination": "shipyard",
+          "title": "Develop the study workflow",
+          "detail": "Connect sessions, planning, and optional progression around the same study records.",
+          "href": "fleet/studybot.html#architecture"
+        },
+        {
+          "stage": "Launch",
+          "destination": "fleet",
+          "title": "Publish the interactive Discord workflows",
+          "detail": "The public revision documents dashboards, guided forms, role-gated RPG features, and timer recovery.",
+          "href": "https://github.com/chentaot1/StudyBot/tree/76c89d901329d6aeadacc828f4358e662e9c8356"
+        },
+        {
+          "stage": "Iterate",
+          "destination": "shipyard",
+          "title": "Refine recovery and private controls",
+          "detail": "The public implementation restores timer and reminder state after restart and lets members reopen expired Discord controls.",
+          "href": "fleet/studybot.html#study-recovery"
+        }
+      ],
+      "vessel": {
+        "name": "Study ferry",
+        "silhouette": "A broad twin-hull ferry with a sheltered deck.",
+        "chart": {
+          "illustration": "assets/harbor-vessel-plate.webp",
+          "crop": [
+            716,
+            824,
+            202,
+            127
+          ],
+          "approach": [
+            810,
+            840
+          ],
+          "label": "StudyBot",
+          "berth": [
+            817.0,
+            887.5,
+            202,
+            127
+          ],
+          "outline": "M739 877C742 866 760 861 780 861L825 861Q827 854 837 855L842 861C865 861 877 867 881 876C887 890 880 907 856 914C826 921 783 917 762 911C745 905 735 896 739 877Z"
+        }
+      },
+      "highlights": "The published implementation includes interactive dashboards, restart recovery, and progression driven by shared study history.",
+      "interest": {
+        "order": 4,
+        "topic": "Education, motivation, and behavioral incentives",
+        "reason": "Its study sessions, goals, and shared rewards show how a design can encourage different study habits.",
+        "proof": "The exhibit traces seven connected subsystems to the public implementation."
+      },
+      "chartEvidence": "The exhibit traces seven study and reward systems to the public code."
+    },
+    {
+      "id": "agentic-dip-buy",
+      "name": "Agentic Dip-Buy",
+      "status": "Privately operational",
+      "platforms": "Cloud-hosted Python",
+      "summary": "A system for equity research, screening, execution safeguards, and position monitoring.",
+      "origin": "How can a research and execution workflow make its decisions easier to trace and inspect?",
+      "architecture": {
+        "asset": "dip-buy-architecture",
+        "description": "Market discovery and volatility ranking feed parallel candidate evaluation. Preflight safeguards gate orders, and confirmed fills are recorded in the private ledger. The proposed public journal would receive only validated delayed records."
+      },
+      "case": "agentic-dip-buy",
+      "links": [],
+      "exhibit": "Delayed operational records",
+      "voyage": [
+        {
+          "stage": "Discover",
+          "destination": "lighthouse",
+          "title": "Make decision stages explicit",
+          "detail": "Trace how candidates move from discovery to evaluation and execution safeguards.",
+          "href": "chartroom/agentic-dip-buy.html"
+        },
+        {
+          "stage": "Investigate",
+          "destination": "chartroom",
+          "title": "Separate decisions from confirmation",
+          "detail": "Use distinct records for assessments, submitted orders, and fills.",
+          "href": "chartroom/agentic-dip-buy.html"
+        },
+        {
+          "stage": "Build",
+          "destination": "shipyard",
+          "title": "Exercise failure cases in tests",
+          "detail": "Use repeatable fixtures for execution guards and market sessions.",
+          "href": "chartroom/agentic-dip-buy.html#verification"
+        },
+        {
+          "stage": "Launch",
+          "destination": "fleet",
+          "title": "Operate privately",
+          "detail": "Maintain a private operational ledger and define a separate publication contract for public records.",
+          "href": "fleet/agentic-dip-buy.html#sea-trials"
+        },
+        {
+          "stage": "Iterate",
+          "destination": "chartroom",
+          "title": "Validate a separate publication path",
+          "detail": "Test the public data contract with the deployment boundary separate from trading.",
+          "href": "fleet/agentic-dip-buy.html#sea-trials"
+        }
+      ],
+      "vessel": {
+        "name": "Sounding vessel",
+        "silhouette": "A compact survey boat with an aft instrument deck.",
+        "chart": {
+          "illustration": "assets/harbor-vessel-plate.webp",
+          "crop": [
+            923,
+            818,
+            206,
+            133
+          ],
+          "approach": [
+            1019,
+            833
+          ],
+          "label": "Dip-Buy",
+          "berth": [
+            1026.0,
+            884.5,
+            206,
+            133
+          ],
+          "outline": "M946 880C953 868 974 861 996 861C1021 858 1057 859 1077 867C1093 873 1099 884 1096 895C1092 909 1063 918 1027 918C997 918 973 913 960 903C950 898 944 889 946 880Z"
+        }
+      },
+      "highlights": "The private system distinguishes assessments, order attempts, and confirmed fills. The public exporter emits delayed aggregates.",
+      "interest": {
+        "order": 2,
+        "topic": "Financial markets and automated decision-making",
+        "reason": "It shows how screening rules and execution safeguards constrain automated trading decisions.",
+        "proof": "The public journal accepts only validated, delayed aggregate records from a separate exporter."
+      },
+      "chartEvidence": "The public exporter accepts only validated, delayed aggregates."
+    },
+    {
+      "id": "dead-broke",
+      "name": "DEAD BROKE",
+      "status": "Unpublished Roblox development build",
+      "platforms": "Roblox",
+      "summary": "A life simulation where up to 15 residents share a city economy, even as each character ages at their own pace.",
+      "origin": "Can another player’s decisions meaningfully change your day?",
+      "highlights": "In a Market Day integration scenario, a courier’s delivery lowered another resident’s restock price from 600 to 510 in-game Cash.",
+      "case": "dead-broke",
+      "voyage": [
+        {
+          "stage": "Discover",
+          "destination": "lighthouse",
+          "title": "Make another resident matter",
+          "detail": "Give players individual stories and shared consequences in the same city.",
+          "href": "lighthouse.html#dead-broke"
+        },
+        {
+          "stage": "Investigate",
+          "destination": "chartroom",
+          "title": "Separate personal aging from wages",
+          "detail": "Model how the original Age Up wage proposal changed what players could afford at the same job.",
+          "href": "chartroom/dead-broke.html"
+        },
+        {
+          "stage": "Build",
+          "destination": "shipyard",
+          "title": "Connect the city through Market Day",
+          "detail": "Follow a courier delivery into the Gazette and another resident’s restock price.",
+          "href": "shipyard.html#market-day"
+        },
+        {
+          "stage": "Iterate",
+          "destination": "shipyard",
+          "title": "Validate the first shared consequence",
+          "detail": "Observe whether first-time players can explain how another resident’s action affected them.",
+          "href": "shipyard.html#dead-broke-playtest"
+        }
+      ],
+      "yardChart": {
+        "bounds": [
+          193,
+          309,
+          145,
+          128
+        ],
+        "outline": "M204 399C229 368 277 331 319 320C328 327 322 346 307 367C291 388 266 405 242 412C226 415 211 410 204 399Z"
+      },
+      "chartEvidence": "In a Market Day test, one delivery lowered a shop’s restock price from 600 to 510 Cash."
+    }
+  ]
+}

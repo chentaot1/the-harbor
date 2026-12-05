@@ -1,0 +1,19 @@
+flowchart TD
+    A[Market Discovery] --> B[GARCH Volatility Ranking]
+    B --> C[Investment Evaluation]
+    C --> D[Fundamentals and Valuation]
+    C --> E[Technical and Liquidity Analysis]
+    C --> F[News and Catalyst Review]
+    D --> G[Candidate Assessment]
+    E --> G
+    F --> G
+    G --> H[Execution Safeguards]
+    H --> I{Entry Approved?}
+    I -->|Yes| J[Order Management]
+    I -->|No| K[Rejection Record]
+    J --> L[Position Monitoring]
+    J --> M[Private Operational Records]
+    K --> M
+    L --> M
+    M --> N[Sanitized Export]
+    N --> O[Public Read-Only Journal]

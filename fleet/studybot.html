@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1823">
+  <meta name="description" content="A study tracker with solo and group timers, planning, and shared progression.">
+  <title>StudyBot · The Harbor</title>
+  <link rel="stylesheet" href="../harbor.css">
+  <link rel="stylesheet" href="../voyages.css">
+  <link rel="stylesheet" href="../atlas.css">
+  
+  <script src="../scripts/chart-return.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="harbor-ribbon">
+    <div class="ribbon-inner">
+      <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=studybot&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#studybot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#studybot" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#studybot" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#studybot" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=studybot&amp;place=fleet" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <details class="ribbon-menu"><summary>Navigation</summary>
+        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=studybot&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#studybot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#studybot" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#studybot" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#studybot" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      </details>
+    </div>
+  </header>
+  <main class="manifest shell" id="main" tabindex="-1">
+    <header class="manifest-intro">
+      <p class="project-state">Public implementation, Discord</p>
+      <h1>StudyBot</h1>
+      <p>A study tracker with solo and group timers, planning, and shared progression.</p>
+      <p class="project-state">Study ferry · A broad twin-hull ferry with a sheltered deck.</p>
+      <div class="project-links"><a href="../chartroom/studybot.html">Product decisions</a> <a href="https://github.com/chentaot1/StudyBot">Source code</a></div>
+      <nav class="context-trail" aria-label="Related stages">
+        <a href="../lighthouse.html#studybot">Project origins</a>
+        <a href="../shipyard.html#studybot">Build and iteration</a>
+        <a href="../harbor.html#vessel=studybot">Show voyage on the chart</a>
+      </nav>
+      <nav class="manifest-outline" aria-label="Manifest sections">
+        <a href="#architecture">Architecture</a><a href="#sea-trials">Evidence</a><a href="#voyage">Voyage History</a>
+      </nav>
+    </header>
+    
+    <section class="manifest-section" id="architecture" aria-labelledby="architecture-title">
+      <h2 id="architecture-title">System architecture</h2>
+      <p>Completed study sessions update persistent history. That history feeds goals, analytics, XP, and shared challenges. Optional RPG systems build on the same recorded activity.</p>
+      <img class="architecture-figure" src="../assets/diagrams/studybot-architecture.svg" width="1006" height="358" alt="" loading="lazy">
+      <p><a href="../assets/diagrams/studybot-architecture.mmd">View Mermaid source</a></p>
+    </section>
+    <section class="manifest-section" id="sea-trials" aria-labelledby="evidence-title">
+      <h2 id="evidence-title">StudyBot systems and evidence</h2>
+      <p class="project-state">Public workflow · diagrams and implementation-derived rules</p>
+      <h3>One study record, several uses</h3>
+        <ol class="study-flow" aria-label="How the study data moves">
+          <li><a href="#study-planning">Plan or schedule</a></li>
+          <li><a href="#study-sessions">Record study</a></li>
+          <li><a href="#study-goals">Update personal progress</a></li>
+          <li><a href="#study-group">Apply eligible group rewards</a></li>
+          <li><a href="#study-reports">Review and plan again</a></li>
+        </ol>
+        <div class="study-subsystems"><details id="study-planning"><summary>Tasks and planning</summary><p>Tasks, projects, due dates, and spaced review appear in planning views. A reminder or scheduled block can prompt a session. A session only starts through its own controls.</p><p><a href="https://github.com/chentaot1/StudyBot/blob/76c89d901329d6aeadacc828f4358e662e9c8356/README.md#study-and-planning">Public implementation notes</a></p></details><details id="study-sessions"><summary>Sessions and segments</summary><p>Focus and Pomodoro events share a persistent study history. A subject switch closes one segment and opens another, so analytics can retain subject and tag attribution within a session.</p><p><a href="https://github.com/chentaot1/StudyBot/blob/76c89d901329d6aeadacc828f4358e662e9c8356/README.md#focus-sessions-with-a-persistent-history">Public implementation notes</a></p></details><details id="study-goals"><summary>Goals and streaks</summary><p>The day’s eligible study minutes can advance a goal. Check-ins, weekend handling, and earned freezes inform streak maintenance and reduce the cost of occasional interruptions.</p><p><a href="https://github.com/chentaot1/StudyBot/blob/76c89d901329d6aeadacc828f4358e662e9c8356/README.md#reflection-and-adaptive-goals">Public implementation notes</a></p></details><details id="study-progression"><summary>Rewards and economy</summary><p>Session experience contributes to levels and prestige. Study points, capped coins, and personal-shop rewards are separate ways of spending or representing progress.</p><p><a href="https://github.com/chentaot1/StudyBot/blob/76c89d901329d6aeadacc828f4358e662e9c8356/README.md#an-economy-connected-to-study-activity">Public implementation notes</a></p></details><details id="study-group"><summary>Quests, raids, and seasons</summary><p>Optional guild RPG paths use qualifying study activity to advance shared quests and raid damage. Group challenges and seasonal rankings can use the same activity without replacing personal history.</p><p><a href="https://github.com/chentaot1/StudyBot/blob/76c89d901329d6aeadacc828f4358e662e9c8356/README.md#quests-raids-and-seasons">Public implementation notes</a></p></details><details id="study-reports"><summary>Analytics and reflection</summary><p>Topic, time, and session records feed subject reports, period summaries, and goal suggestions. Users can adjust their plan using their own history.</p><p><a href="https://github.com/chentaot1/StudyBot/blob/76c89d901329d6aeadacc828f4358e662e9c8356/README.md#reflection-and-adaptive-goals">Public implementation notes</a></p></details><details id="study-recovery"><summary>Privacy and recovery</summary><p>Persistent identifiers and phase timestamps let eligible timer controls and reminders recover after reconnect or restart. Public guild activities follow guild gates, and productivity-only mode limits what is shown.</p><p><a href="https://github.com/chentaot1/StudyBot/blob/76c89d901329d6aeadacc828f4358e662e9c8356/README.md#engineering-and-recovery">Public implementation notes</a></p></details></div>
+        <div class="study-evidence">
+          <section><h3>Required XP by level</h3><ul class="metric-bars" aria-label="Required XP for a level-up at selected levels"><li>
+            <span>Level 1</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:24.20%"></i></span>
+            <strong>500 XP</strong>
+          </li><li>
+            <span>Level 10</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:31.56%"></i></span>
+            <strong>652 XP</strong>
+          </li><li>
+            <span>Level 20</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:42.40%"></i></span>
+            <strong>876 XP</strong>
+          </li><li>
+            <span>Level 30</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:57.02%"></i></span>
+            <strong>1178 XP</strong>
+          </li><li>
+            <span>Level 40</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:76.62%"></i></span>
+            <strong>1583 XP</strong>
+          </li><li>
+            <span>Level 49</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:100.00%"></i></span>
+            <strong>2066 XP</strong>
+          </li></ul>
+            <p class="evidence-note">Public rule: round down 500 × 1.03<sup>level − 1</sup>.</p></section>
+          <section><h3>How raids adapt</h3><div class="table-frame" tabindex="0"><table><caption>Next-boss HP under the public rules</caption><thead><tr><th scope="col">Previous damage</th><th scope="col">Boss defeated</th><th scope="col">Boss survived</th></tr></thead><tbody><tr><th scope="row">500 damage</th><td>640 HP</td><td>609 HP</td></tr><tr><th scope="row">1,000 damage</th><td>1,281 HP</td><td>1,218 HP</td></tr><tr><th scope="row">2,000 damage</th><td>2,562 HP</td><td>2,437 HP</td></tr></tbody></table></div>
+            <p class="evidence-note">The next boss starts at 125% of damage dealt, adjusted by the previous outcome, with a 500 HP floor.</p></section>
+        </div>
+        <p class="evidence-note">These are implementation-derived examples, using <a href="https://github.com/chentaot1/StudyBot/blob/76c89d901329d6aeadacc828f4358e662e9c8356/database.py">the verified public rules</a>. The values describe configuration rather than measured student outcomes.</p>
+    </section>
+    <section class="manifest-section" id="voyage" aria-labelledby="voyage-title">
+      <h2 id="voyage-title">Voyage History</h2>
+      <p>How can individual study sessions support a group challenge while preserving individual goals?</p>
+      <ol class="voyage-list">          <li>
+            <span>Discover</span>
+            <h3><a href="../chartroom/studybot.html">Connect individual and shared progress</a></h3>
+            <p>Keep the study session as the event that drives personal tracking and group participation.</p>
+          </li>          <li>
+            <span>Investigate</span>
+            <h3><a href="../chartroom/studybot.html">Choose shared state and opt-in incentives</a></h3>
+            <p>Use persistent history to feed analytics and progression while supporting a productivity-only workflow.</p>
+          </li>          <li>
+            <span>Build</span>
+            <h3><a href="../fleet/studybot.html#architecture">Develop the study workflow</a></h3>
+            <p>Connect sessions, planning, and optional progression around the same study records.</p>
+          </li>          <li>
+            <span>Launch</span>
+            <h3><a href="https://github.com/chentaot1/StudyBot/tree/76c89d901329d6aeadacc828f4358e662e9c8356">Publish the interactive Discord workflows</a></h3>
+            <p>The public revision documents dashboards, guided forms, role-gated RPG features, and timer recovery.</p>
+          </li>          <li>
+            <span>Iterate</span>
+            <h3><a href="../fleet/studybot.html#study-recovery">Refine recovery and private controls</a></h3>
+            <p>The public implementation restores timer and reminder state after restart and lets members reopen expired Discord controls.</p>
+          </li></ol>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a href="../harbor.html#vessel=studybot&amp;place=fleet" data-return-chart>Locate this vessel on the chart</a>
+    <a href="../fleet/index.html#studybot">The Fleet</a>
+  </footer>
+</body>
+</html>

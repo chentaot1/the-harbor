@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1823"><meta name="description" content="Unpublished projects and experiments."><title>The Shipyard · The Harbor</title>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/im-fell-english-regular.woff2" crossorigin>
+  <link rel="stylesheet" href="harbor.css"><link rel="stylesheet" href="atlas.css">
+  <script src="scripts/chart-return.js" defer></script>
+</head>
+<body class="place-page place-shipyard" data-harbor-place="shipyard">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="harbor-ribbon">
+    <div class="ribbon-inner">
+      <a class="harbor-wordmark" href="index.html" aria-label="The Harbor home">The Harbor</a>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="harbor.html#place=shipyard" data-return-chart>Harbor Chart</a><a href="lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="chartroom/index.html" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="shipyard.html" aria-current="page" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="fleet/index.html" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="harbor.html#place=shipyard" data-return-chart>Chart</a><a href="fleet/index.html#directory">Projects</a></nav>
+      <details class="ribbon-menu"><summary>Navigation</summary>
+        <nav aria-label="Harbor navigation"><a href="harbor.html#place=shipyard" data-return-chart>Harbor Chart</a><a href="lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="chartroom/index.html" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="shipyard.html" aria-current="page" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="fleet/index.html" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <header class="place-hero">
+      <div class="place-hero-copy shell">
+        <h1>The Shipyard</h1><p>Unpublished projects and experiments.</p>
+      </div>
+    </header>
+    <div class="place-content shell">
+      <div class="yard-log"><article class="yard-record dead-broke-lead" id="dead-broke" data-project>
+      <header>
+        <p class="yard-project">Unpublished Roblox development build</p>
+        <h2>DEAD BROKE</h2>
+        <p class="dead-broke-question">Can another player’s decisions meaningfully change your day?</p>
+        <p>A life simulation where up to 15 residents share a city economy, even as each character ages at their own pace. The portrait Broadsheet is where residents make choices and read the Gazette.</p>
+        <p>I led DEAD BROKE&#x27;s product and systems design, making the major decisions that shaped its economy, progression, multiplayer interactions, and interface through an AI-assisted development workflow.</p>
+      </header>
+      <figure class="market-walkthrough" id="market-day" data-project="dead-broke">
+        <figcaption>
+          <h3>Market Day, from shipment to shop</h3>
+          <p>Implementation-derived walkthrough based on the V3.14.6 development build and its Market Day test scenario.</p>
+        </figcaption>
+        <ol>
+          <li><strong>Accept</strong><span>A resident takes a warehouse shipment as a courier.</span></li>
+          <li><strong>Deliver</strong><span>The shipment arrives and counts toward the supplies reaching the market.</span></li>
+          <li><strong>Report</strong><span>The next Gazette reports how much cargo arrived and the resulting discount.</span></li>
+          <li><strong>Restock</strong><span>In this scenario, another resident’s Old Town shop pays <strong>510 instead of 600 Cash</strong> for supplies.</span></li>
+        </ol>
+      </figure>
+      <section id="dead-broke-playtest" data-project="dead-broke">
+        <h3>Open question for human playtesting</h3>
+        <p>Can first-time players independently notice, understand, and explain how another resident's actions affected their own experience?</p>
+        <p>The interaction is covered by an automated scenario. Human phone sessions, live routing, purchases, and cloud persistence still need validation.</p>
+      </section>
+      <nav aria-label="DEAD BROKE records">
+        <a href="chartroom/dead-broke.html">Read the wage-clock case study</a>
+        <a href="harbor.html#vessel=dead-broke&amp;place=shipyard&amp;stop=build">Trace the build on the chart</a>
+      </nav>
+    </article><article class="yard-record lead-record" id="anchor" data-project>
+          <div><p class="yard-project">Anchor</p><h3>Prototype a shorter route to Focus</h3>
+          <p>Use the interactive Windows concept to explore how a task becomes a focus session.</p>
+          <nav aria-label="Anchor build record"><a href="anchor-preview.html">Open the prototype</a>
+          <a href="chartroom/anchor.html">Research and evidence</a>
+          <a href="fleet/anchor.html">Released or operational record</a> <a href="harbor.html#vessel=anchor&amp;place=shipyard">Trace the voyage</a></nav></div>
+          <img src="assets/anchor-windows-home.png" width="1440" height="720" loading="lazy" alt="Anchor Windows prototype showing its next-action and focus interface"></article><article class="yard-record" id="translateoffline-ja" data-project>
+          <div><p class="yard-project">TranslateOffline-ja</p><h3>Revisit recognition speed and accuracy</h3>
+          <p>Compare documented OCR modes and keep mobile capture and translation separate from model timing.</p>
+          <nav aria-label="TranslateOffline-ja build record"><a href="fleet/translateoffline-ja.html#sea-trials">View the supporting record</a>
+          <a href="chartroom/translateoffline-ja.html">Research and evidence</a>
+          <a href="fleet/translateoffline-ja.html">Released or operational record</a> <a href="harbor.html#vessel=translateoffline-ja&amp;place=shipyard">Trace the voyage</a></nav></div>
+          </article><article class="yard-record" id="mafiabot" data-project>
+          <div><p class="yard-project">MafiaBot</p><h3>Revisit Roulette after release</h3>
+          <p>The 33-role development experiment is separate from the 32-role public baseline. Playtesting is still needed to assess agency.</p><dl class="yard-versions">
+        <div><dt>Fleet · 32-role baseline</dt><dd>The public release uses the existing night engine and role rules.</dd></div>
+        <div><dt>Shipyard · 33-role experiment</dt><dd>Roulette changes the use of chance, information, and agency. It remains in evaluation.</dd></div>
+        </dl><p><a href="mould-loft.html?vessel=mafiabot">Follow the light upstairs</a></p>
+          <nav aria-label="MafiaBot build record"><a href="fleet/mafiabot.html#sea-trials">View the supporting record</a>
+          <a href="chartroom/mafiabot.html">Research and evidence</a>
+          <a href="fleet/mafiabot.html">Released or operational record</a> <a href="harbor.html#vessel=mafiabot&amp;place=shipyard">Trace the voyage</a></nav></div>
+          </article><article class="yard-record" id="studybot" data-project>
+          <div><p class="yard-project">StudyBot</p><h3>Refine recovery and private controls</h3>
+          <p>The public implementation restores timer and reminder state after restart and lets members reopen expired Discord controls.</p>
+          <nav aria-label="StudyBot build record"><a href="fleet/studybot.html#study-recovery">View the supporting record</a>
+          <a href="chartroom/studybot.html">Research and evidence</a>
+          <a href="fleet/studybot.html">Released or operational record</a> <a href="harbor.html#vessel=studybot&amp;place=shipyard">Trace the voyage</a></nav></div>
+          </article><article class="yard-record" id="agentic-dip-buy" data-project>
+          <div><p class="yard-project">Agentic Dip-Buy</p><h3>Validate a separate publication path</h3>
+          <p>Test the public data contract with the deployment boundary separate from trading.</p>
+          <nav aria-label="Agentic Dip-Buy build record"><a href="fleet/agentic-dip-buy.html#sea-trials">View the supporting record</a>
+          <a href="chartroom/agentic-dip-buy.html">Research and evidence</a>
+          <a href="fleet/agentic-dip-buy.html">Released or operational record</a> <a href="harbor.html#vessel=agentic-dip-buy&amp;place=shipyard">Trace the voyage</a></nav></div>
+          </article></div>
+    </div>
+  </main>
+  <footer class="place-footer shell"><a href="harbor.html#place=shipyard" data-return-chart>Return to the Harbor Chart</a></footer>
+</body>
+</html>

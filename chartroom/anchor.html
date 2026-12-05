@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Android and Windows v1.0.1 bundled offline task intake. Later hosted Windows checks verified the first-step handoff.">
+  <meta name="theme-color" content="#071c29">
+  <title>Anchor · The Chartroom</title>
+  <link rel="stylesheet" href="../harbor.css">
+  <link rel="stylesheet" href="../atlas.css">
+  <link rel="stylesheet" href="../chartroom.css">
+  <script src="../scripts/chart-return.js" defer></script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="harbor-ribbon">
+    <div class="ribbon-inner">
+      <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=anchor&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#anchor" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#anchor" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#anchor" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#anchor" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=anchor&amp;place=chartroom" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <details class="ribbon-menu"><summary>Navigation</summary>
+        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=anchor&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#anchor" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#anchor" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#anchor" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#anchor" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <header class="case-hero">
+      <div class="case-wrap">
+        <p class="case-project">Anchor</p>
+        <h1 id="case-title">From brain dump to Focus</h1>
+        <dl class="case-summary">
+          <div><dt>My role</dt><dd>I lead product and design across Android and Windows, including onboarding, the planning workflow, and release decisions.</dd></div>
+          <div><dt>Decision and evidence</dt><dd>I bundled offline task intake in both releases. A Windows walkthrough verified that the same suggested step carried from Plan into Focus.</dd></div>
+        </dl>
+        <div class="case-links">
+        
+        <nav class="case-quick" aria-label="Open the project">
+          <a href="#anchor-workflow" class="case-proof-action">See the workflow</a>
+          <a href="../fleet/anchor.html">Project details</a>
+          <a href="../fleet/anchor.html#sea-trials">Exhibit and evidence</a>
+        </nav>
+        </div>
+      </div>
+    </header>
+    <div class="case-wrap case-layout">
+      <figure class="case-proof" id="anchor-workflow">
+            <figcaption>The same action moves from Plan into Focus</figcaption>
+            <p class="case-proof-transcript">First step in both screens: <q>Find and compare prices from different sources</q>.</p>
+            <div class="proof-images">
+              <a href="../assets/chartroom/anchor-plan.png" aria-label="Open full Anchor Plan screenshot">
+                <img src="../assets/chartroom/anchor-plan.png" width="1440" height="1000" alt="Captain suggests comparing prices from different sources as the first step for a phone-plan task in Plan.">
+                <span><strong>Plan</strong> Choose the first step</span>
+              </a>
+              <a href="../assets/chartroom/anchor-focus.png" aria-label="Open full Anchor Focus screenshot">
+                <img src="../assets/chartroom/anchor-focus.png" width="1440" height="1000" alt="Anchor Focus shows the same action, Find and compare prices from different sources, next to a five-minute timer.">
+                <span><strong>Focus</strong> Start on that same action</span>
+              </a>
+            </div>
+          </figure>
+      <aside class="case-outline">
+        <details open>
+          <summary>In this case</summary>
+          <nav aria-label="Case study sections">
+            <ol><li><a href="#i-designed-anchor-to-take-people-from-brain-dump-to-focus">From brain dump to Focus</a></li>
+<li><a href="#judge-ai-help-by-whether-it-leads-to-an-action">Useful Captain steps</a></li>
+<li><a href="#build-school-planning-as-a-mode-within-the-same-app">Student mode</a></li>
+<li><a href="#what-id-test-next">What I’d test next</a></li></ol>
+          </nav>
+        </details>
+        <script>
+          const contents = document.currentScript.previousElementSibling;
+          if (matchMedia("(max-width: 830px)").matches) contents.open = false;
+          const decisionLinks = contents.querySelectorAll("nav a");
+          function showCurrentDecision() {
+            for (const link of decisionLinks) {
+              if (link.hash === location.hash) link.setAttribute("aria-current", "location");
+              else link.removeAttribute("aria-current");
+            }
+          }
+          addEventListener("hashchange", showCurrentDecision);
+          showCurrentDecision();
+        </script>
+      </aside>
+      <article class="case-body" aria-labelledby="case-title">
+        <section class="decision-section" id="i-designed-anchor-to-take-people-from-brain-dump-to-focus" aria-labelledby="case-title" tabindex="-1">
+
+<p>I lead product and design for Anchor on Android and Windows. I defined the core workflow from capturing what’s on your mind to choosing a next action and starting Focus. I drove the redesign of Android onboarding and Windows Home, Blocker, and Settings, and decided how student planning and distraction controls fit into the app. I set what Captain does at each step and gave it one name across both apps. I made direct Android and Windows downloads part of the release experience and directed walkthroughs to find and fix problems in the workflow. <span class="case-references"><a href="https://github.com/chentaot1/Anchor/blob/09d83203b142db4eaadc752e940eb52a19200b94/README.md#L1-L18">Product overview</a> <a href="https://github.com/chentaot1/Anchor/commit/a70d8be077e48348e308258a0ded8ddad080fb7a">Onboarding and interface redesign</a> <a href="https://github.com/chentaot1/Anchor/commit/eda64cb1b2fb5fc281530a57c7feb63c3297288c">Release downloads</a></span></p>
+<p>The moment I designed for is someone who has too much in their head and needs to pick one thing to work on. I wanted that path to be usable on first launch. If capture and triage depended on setting up a larger AI model, people would have to finish configuring Anchor before it could help them get started.</p>
+<p>I replaced the rule-based task extraction and prioritization with a local model and required it in the base install on both platforms. I kept the larger generative tools as a separate download in v1.0.1. That made the install larger and gave everyone offline task intake on first launch. Android’s release workflow checks the APK for the bundled model and native runtime, and both platforms published v1.0.1 installers with offline task intake. <span class="case-references"><a href="https://github.com/chentaot1/Anchor/releases/tag/android-v1.0.1">Android release</a> <a href="https://github.com/chentaot1/Anchor/releases/tag/desktop-v1.0.1">Windows release</a> <a href="https://github.com/chentaot1/Anchor/blob/09d83203b142db4eaadc752e940eb52a19200b94/.github/workflows/android-build.yml#L114-L118">Android package check</a></span></p>
+</section>
+<section class="decision-section" id="judge-ai-help-by-whether-it-leads-to-an-action" aria-labelledby="judge-ai-help-by-whether-it-leads-to-an-action-title" tabindex="-1">
+<h2 id="judge-ai-help-by-whether-it-leads-to-an-action-title">Judge AI help by whether it leads to an action</h2>
+<p>When Captain gave essentially the same checklist for unrelated tasks, I treated it as a product failure. The person was still left to figure out what to do. I set two useful outcomes for a breakdown in Plan. Save task-specific steps as milestones or start Focus on the exact first step. I directed a hosted Windows walkthrough that exercised both paths with different tasks at two window sizes. An earlier run hung while starting a timer and led to a recovery fix. The passing screenshots still show two battery steps that repeat the same action, which gives me a concrete suggestion-quality issue to test next. <span class="case-references"><a href="https://github.com/chentaot1/Anchor/commit/cad523859b9286cb3bd7775ebf09cf430758b775">Captain micro-step fix</a> <a href="https://github.com/chentaot1/Anchor/blob/09d83203b142db4eaadc752e940eb52a19200b94/desktopApp/src/main/kotlin/com/anchor/adhd/desktop/ui/DesktopPlanScreen.kt#L733-L804">Plan actions</a> <a href="https://github.com/chentaot1/Anchor/actions/runs/46847025191">Earlier run</a> <a href="https://github.com/chentaot1/Anchor/actions/runs/46849462600#artifacts">Passing walkthrough</a></span></p>
+</section>
+<section class="decision-section" id="build-school-planning-as-a-mode-within-the-same-app" aria-labelledby="build-school-planning-as-a-mode-within-the-same-app-title" tabindex="-1">
+<h2 id="build-school-planning-as-a-mode-within-the-same-app-title">Build school planning as a mode within the same app</h2>
+<p>Students have recurring course deadlines and a syllabus full of assignments. Those needs justified a dedicated workflow, but making it part of everyone’s setup would add decisions before they could capture their first task. I made Student mode optional on Android, with syllabus import, assignments, and course reminders. People can choose it during setup or change it later in Settings. <a href="https://github.com/chentaot1/Anchor/blob/09d83203b142db4eaadc752e940eb52a19200b94/README.md#L1-L4">Student mode and everyday planning</a></p>
+</section>
+<section class="decision-section" id="what-id-test-next" aria-labelledby="what-id-test-next-title" tabindex="-1">
+<h2 id="what-id-test-next-title">What I’d test next</h2>
+<p>I’d watch first-time users take a real brain dump through to their first focus session on each platform. I’d look at where they stop, how often they change the suggested next action, and whether they can start work before needing anything from the generative tools. That would tell me where to invest next in the first-use experience.</p>
+</section>
+      </article>
+    </div>
+    <aside class="case-voyage shell" aria-label="Related project stages">
+      <span>Anchor across the harbor</span>
+      <a href="../lighthouse.html#anchor">Project origins</a>
+      <a href="../shipyard.html#anchor">Build record</a>
+      <a href="../fleet/anchor.html">Ship Manifest</a>
+      <a href="../fleet/anchor.html#sea-trials">Exhibit and evidence</a>
+      <a href="../harbor.html#vessel=anchor&amp;place=chartroom" data-return-chart>Locate on the chart</a>
+    </aside>
+  </main>
+  <footer class="case-wrap case-footer">
+    <a href="../chartroom/index.html">All case studies</a>
+    <a href="dead-broke.html"><span class="case-next-label">Next case</span> DEAD BROKE</a>
+    <a href="https://github.com/chentaot1/Anchor">Source code</a>
+    <a href="../lighthouse.html#contact">Contact</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1823">
+  <meta name="description" content="A system for equity research, screening, execution safeguards, and position monitoring.">
+  <title>Agentic Dip-Buy · The Harbor</title>
+  <link rel="stylesheet" href="../harbor.css">
+  <link rel="stylesheet" href="../voyages.css">
+  <link rel="stylesheet" href="../atlas.css">
+  <script src="../scripts/journal-status.js" defer></script>
+  <script src="../scripts/chart-return.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="harbor-ribbon">
+    <div class="ribbon-inner">
+      <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=agentic-dip-buy&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#agentic-dip-buy" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#agentic-dip-buy" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#agentic-dip-buy" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#agentic-dip-buy" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=agentic-dip-buy&amp;place=fleet" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <details class="ribbon-menu"><summary>Navigation</summary>
+        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=agentic-dip-buy&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#agentic-dip-buy" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#agentic-dip-buy" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#agentic-dip-buy" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#agentic-dip-buy" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      </details>
+    </div>
+  </header>
+  <main class="manifest shell" id="main" tabindex="-1">
+    <header class="manifest-intro">
+      <p class="project-state">Privately operational (Cloud-hosted Python)</p>
+      <h1>Agentic Dip-Buy</h1>
+      <p>A system for equity research, screening, execution safeguards, and position monitoring.</p>
+      <p class="project-state">Sounding vessel · A compact survey boat with an aft instrument deck.</p>
+      <div class="project-links"><a href="../chartroom/agentic-dip-buy.html">Product decisions</a></div>
+      <nav class="context-trail" aria-label="Related stages">
+        <a href="../lighthouse.html#agentic-dip-buy">Project origins</a>
+        <a href="../shipyard.html#agentic-dip-buy">Build and iteration</a>
+        <a href="../harbor.html#vessel=agentic-dip-buy">Show voyage on the chart</a>
+      </nav>
+      <nav class="manifest-outline" aria-label="Manifest sections">
+        <a href="#architecture">Architecture</a><a href="#sea-trials">Evidence</a><a href="#voyage">Voyage History</a>
+      </nav>
+    </header>
+    
+    <section class="manifest-section" id="architecture" aria-labelledby="architecture-title">
+      <h2 id="architecture-title">System architecture</h2>
+      <p>Market discovery and volatility ranking feed parallel candidate evaluation. Preflight safeguards gate orders, and confirmed fills are recorded in the private ledger. The proposed public journal would receive only validated delayed records.</p>
+      <img class="architecture-figure" src="../assets/diagrams/dip-buy-architecture.svg" width="646" height="906" alt="" loading="lazy">
+      <p><a href="../assets/diagrams/dip-buy-architecture.mmd">View Mermaid source</a></p>
+    </section>
+    <section class="manifest-section" id="sea-trials" aria-labelledby="evidence-title">
+      <h2 id="evidence-title">Agentic Dip-Buy decision journal</h2>
+      <p class="project-state">Delayed operational records</p>
+      <h3>Captain’s Log</h3>
+        <div class="journal-status" data-journal-feed="https://raw.githubusercontent.com/ilovephos/harbor-public-data/main/journal-v1.json">
+          <div id="journal-record" aria-live="polite"><p><strong>Awaiting the first validated public snapshot.</strong></p>
+          <p>The journal publishes delayed session totals after the source records are verified.</p></div>
+          <p id="journal-feed-status" class="evidence-note" role="status" hidden></p>
+          <p><a href="../chartroom/agentic-dip-buy.html#verification">Read the safeguards case study</a></p>
+        </div>
+        <h3>Publication boundary</h3>
+        <img class="architecture-figure" src="../assets/diagrams/cloud-publication.svg" width="391" height="358" alt="A read-only extraction from the private VM is sanitized and validated before being pushed to a separate public data repository." loading="lazy">
+        <p><a href="../data/journal-v1.schema.json">Public snapshot schema</a> · <a href="../assets/diagrams/cloud-publication.mmd">Mermaid source</a></p>
+    </section>
+    <section class="manifest-section" id="voyage" aria-labelledby="voyage-title">
+      <h2 id="voyage-title">Voyage History</h2>
+      <p>How can a research and execution workflow make its decisions easier to trace and inspect?</p>
+      <ol class="voyage-list">          <li>
+            <span>Discover</span>
+            <h3><a href="../chartroom/agentic-dip-buy.html">Make decision stages explicit</a></h3>
+            <p>Trace how candidates move from discovery to evaluation and execution safeguards.</p>
+          </li>          <li>
+            <span>Investigate</span>
+            <h3><a href="../chartroom/agentic-dip-buy.html">Separate decisions from confirmation</a></h3>
+            <p>Use distinct records for assessments, submitted orders, and fills.</p>
+          </li>          <li>
+            <span>Build</span>
+            <h3><a href="../chartroom/agentic-dip-buy.html#verification">Exercise failure cases in tests</a></h3>
+            <p>Use repeatable fixtures for execution guards and market sessions.</p>
+          </li>          <li>
+            <span>Launch</span>
+            <h3><a href="../fleet/agentic-dip-buy.html#sea-trials">Operate privately</a></h3>
+            <p>Maintain a private operational ledger and define a separate publication contract for public records.</p>
+          </li>          <li>
+            <span>Iterate</span>
+            <h3><a href="../fleet/agentic-dip-buy.html#sea-trials">Validate a separate publication path</a></h3>
+            <p>Test the public data contract with the deployment boundary separate from trading.</p>
+          </li></ol>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a href="../harbor.html#vessel=agentic-dip-buy&amp;place=fleet" data-return-chart>Locate this vessel on the chart</a>
+    <a href="../fleet/index.html#agentic-dip-buy">The Fleet</a>
+  </footer>
+</body>
+</html>

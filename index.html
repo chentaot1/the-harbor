@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1823">
+  <meta name="description" content="Chen Tao Tian’s product portfolio, with case studies and working demos in local AI, human behavior, and systems design.">
+  <title>The Harbor · Chen Tao Tian</title>
+  <link rel="preload" as="image" href="assets/harbor-dusk-soft-beam.webp">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/im-fell-english-regular.woff2" crossorigin>
+  <link rel="stylesheet" href="harbor.css">
+  <link rel="stylesheet" href="voyages.css">
+  <script>
+    const oldLocations = new Map(Object.entries({
+      "#harbor-chart": "harbor.html", "#about": "lighthouse.html", "#origins": "lighthouse.html#origins",
+      "#chartroom": "chartroom/index.html", "#shipyard": "shipyard.html", "#fleet": "fleet/index.html"
+    }));
+    const oldProject = /^#(anchor|translateoffline-ja|mafiabot|studybot|agentic-dip-buy)-project$/.exec(location.hash);
+    const redirect = oldLocations.get(location.hash) || (oldProject && "fleet/" + oldProject[1] + ".html");
+    if (redirect) location.replace(redirect);
+  </script>
+</head>
+<body>
+  <main class="arrival" id="home" aria-labelledby="harbor-title">
+    <img class="arrival-art" src="assets/harbor-dusk-soft-beam.webp" width="2172" height="724" alt="" fetchpriority="high">
+    <div class="arrival-content">
+      <header class="arrival-intro">
+        <h1 id="harbor-title">The Harbor</h1>
+        <p class="arrival-name">Chen Tao Tian</p>
+        <p class="arrival-profile">I study psychology and lead product design on the software I build, with a focus on how people make decisions.</p>
+      </header>
+      <div class="arrival-feature">
+        <a class="arrival-button" href="chartroom/anchor.html">Read the Anchor case study</a>
+        <p>How I designed a planner that turns a brain dump into a next action offline.</p>
+      </div>
+      <nav class="arrival-actions" aria-label="Explore The Harbor">
+        <a class="arrival-course" href="harbor.html">Enter the Harbor</a>
+        <a class="arrival-course" href="course.html">Chart your course</a>
+      </nav>
+      <p class="arrival-motto">A place to ground what I know, build what I imagine, and explore what I have yet to understand.</p>
+    </div>
+    <nav class="arrival-directory" aria-label="Direct navigation">
+      <a href="fleet/index.html#directory">Projects</a>
+      <a href="lighthouse.html#profile-title">About</a>
+      <a href="chartroom/index.html">Case studies</a>
+      <a href="lighthouse.html#contact">Contact</a>
+    </nav>
+  </main>
+</body>
+</html>

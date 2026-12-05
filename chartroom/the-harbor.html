@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1823">
+  <meta name="description" content="How The Harbor balances direct access to portfolio work with an interactive chart of project histories.">
+  <title>The Harbor · The Chartroom</title>
+  <link rel="stylesheet" href="../harbor.css">
+  <link rel="stylesheet" href="../atlas.css">
+  <link rel="stylesheet" href="../chartroom.css">
+  <script src="../scripts/chart-return.js" defer></script>
+</head>
+<body class="case-page harbor-design-case">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="harbor-ribbon">
+    <div class="ribbon-inner">
+      <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#place=chartroom" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <details class="ribbon-menu"><summary>Navigation</summary>
+        <nav aria-label="Harbor navigation"><a href="../harbor.html#place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <header class="case-hero">
+      <div class="case-wrap">
+        <p class="case-project">The Harbor &middot; Portfolio design</p>
+        <h1>Giving a portfolio two ways to explore</h1>
+        <p class="harbor-design-lead">A hiring manager should reach the work in one click. A curious visitor should be able to see how the same work evolved.</p>
+        <dl class="case-summary">
+          <div><dt>My role</dt><dd>I set the product and design direction, from the two entry paths to how the chart and project records stay connected.</dd></div>
+          <div><dt>Key decision</dt><dd>I kept direct links to projects and gave exploration its own space, with the full harbor visible as visitors follow a voyage.</dd></div>
+        </dl>
+        <nav class="case-quick" aria-label="Try both paths">
+          <a class="case-proof-action" href="../harbor.html#vessel=mafiabot&amp;place=shipyard">Open MafiaBot’s voyage</a>
+          <a href="../fleet/index.html#directory">Browse projects directly</a>
+        </nav>
+      </div>
+    </header>
+    <div class="case-wrap harbor-design-layout">
+      <figure class="case-proof harbor-design-proof">
+        <a href="../assets/chartroom/harbor-voyage.jpg" aria-label="Open the full Harbor Chart screenshot">
+          <img src="../assets/chartroom/harbor-voyage.jpg" width="1440" height="900"
+               alt="The live chart shows MafiaBot selected at its Shipyard stage, with the project route and all five boats still visible.">
+        </a>
+        <figcaption>MafiaBot’s experimental Shipyard stage on the live chart. The preview leaves the selected vessel and route visible.</figcaption>
+      </figure>
+      <article class="case-body">
+        <section class="decision-section" aria-labelledby="arrival-decision">
+          <h2 id="arrival-decision">Keep the entrance simple</h2>
+          <p>The original dusk illustration remains the arrival screen. The featured case study, project directory, and contact links are available from the homepage. The chart and interest picker are separate ways to explore.</p>
+          <p>The first chart sat inside a longer portfolio page. The current chart uses the viewport and places a preview in open water on desktop. On phones the preview opens below the art so the map stays in place.</p>
+        </section>
+        <section class="decision-section" aria-labelledby="evidence-decision">
+          <h2 id="evidence-decision">Use the same project record across the site</h2>
+          <p>MafiaBot makes this visible. Its public 32-role engine is at the Fleet, the recorded balance comparisons are in the Chartroom, and the 33-role Roulette experiment remains in the Shipyard. Visitors can open a record and return to the same vessel and stage.</p>
+          <p>I checked that return path in desktop Chromium and a mobile WebKit profile. The named project links and dismissal control also make the chart usable with a keyboard.</p>
+        </section>
+        <section class="decision-section" aria-labelledby="usability-next">
+          <h2 id="usability-next">What I would test next</h2>
+          <p>Ask first-time visitors to find a relevant project in 30 seconds and describe a major decision within two minutes. Compare people who choose the visual map with those who take a direct route. Look for places where the nautical vocabulary adds a step or obscures the next action.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="case-wrap case-footer">
+    <a href="../chartroom/index.html#selected-work">Selected case studies</a>
+    <a href="../lighthouse.html#contact">Contact</a>
+  </footer>
+</body>
+</html>

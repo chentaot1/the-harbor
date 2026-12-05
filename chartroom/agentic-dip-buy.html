@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1823">
+  <meta name="description" content="Agentic Dip-Buy case study. A system for equity research, screening, execution safeguards, and position monitoring.">
+  <title>Agentic Dip-Buy · The Chartroom</title>
+  <link rel="stylesheet" href="../harbor.css">
+  <link rel="stylesheet" href="../atlas.css">
+  <link rel="stylesheet" href="../voyages.css">
+  <script src="../scripts/chart-return.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="harbor-ribbon">
+    <div class="ribbon-inner">
+      <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=agentic-dip-buy&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#agentic-dip-buy" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#agentic-dip-buy" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#agentic-dip-buy" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#agentic-dip-buy" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=agentic-dip-buy&amp;place=chartroom" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <details class="ribbon-menu"><summary>Navigation</summary>
+        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=agentic-dip-buy&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#agentic-dip-buy" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#agentic-dip-buy" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#agentic-dip-buy" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#agentic-dip-buy" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" class="manifest shell">
+    <header class="manifest-intro">
+      <p class="project-state">Agentic Dip-Buy</p>
+      <h1>From research signal to confirmed fill</h1>
+      <p>A case study on making an automated workflow easier to inspect and test.</p>
+    </header>
+        <nav class="case-quick" aria-label="Open the project">
+          <a href="../fleet/agentic-dip-buy.html">Project details</a>
+          <a href="../fleet/agentic-dip-buy.html#sea-trials">Exhibit and evidence</a>
+          <a href="../harbor.html#vessel=agentic-dip-buy&amp;place=chartroom" data-return-chart>Trace the voyage</a>
+        </nav>
+        
+    <article>
+      <section class="manifest-section" aria-labelledby="pipeline">
+        <h2 id="pipeline">Separate ranking from execution</h2>
+        <p>The system uses volatility and other market signals to prioritize candidates for research. Each candidate then goes through assessment and execution checks. A favorable signal remains a research result until explicit order safeguards are satisfied.</p>
+        <p>This separation gives a rejection a specific explanation. A strong research score can coexist with an execution block for trading hours, liquidity, or evidence quality.</p>
+      </section>
+      <section class="manifest-section" aria-labelledby="traceability">
+        <h2 id="traceability">Record orders according to their state</h2>
+        <p>An assessment, an attempted submission, and a confirmed fill represent different events. The workflow records a fill only when it has confirmation, then updates positions and activity together. That distinction matters when reviewing what the system did during a session.</p>
+        <p><a href="../fleet/agentic-dip-buy.html#architecture">See the screening and execution architecture</a></p>
+      </section>
+      <section class="manifest-section" aria-labelledby="verification">
+        <h2 id="verification">Test safeguards against controlled inputs</h2>
+        <p>A sector-cap test once depended on an unrelated wash-sale entry in the operational ledger. The default test clock also treated a runner’s holiday as an ordinary trading session. Isolating ledger reads and fixing the clock to an open session made those conditions reproducible without changing the trading rules.</p>
+        <p>The suite exercises protections and order-state transitions. Trading performance and behavior under every live condition require separate evidence.</p>
+      </section>
+      <section class="manifest-section" aria-labelledby="publication">
+        <h2 id="publication">Publish decisions through a separate boundary</h2>
+        <p>Captain’s Log accepts delayed aggregate counts and a fixed set of rejection categories. A historical screening funnel also needs durable per-session counts and a clear rule for repeated candidates. See the journal for the latest publication status.</p>
+        <p><a href="../fleet/agentic-dip-buy.html#sea-trials">Open Captain’s Log</a></p>
+      </section>
+    </article>
+    <aside class="case-voyage shell" aria-label="Related project stages">
+      <span>Agentic Dip-Buy across the harbor</span>
+      <a href="../lighthouse.html#agentic-dip-buy">Project origins</a>
+      <a href="../shipyard.html#agentic-dip-buy">Build record</a>
+      <a href="../fleet/agentic-dip-buy.html">Ship Manifest</a>
+      <a href="../fleet/agentic-dip-buy.html#sea-trials">Exhibit and evidence</a>
+      <a href="../harbor.html#vessel=agentic-dip-buy&amp;place=chartroom" data-return-chart>Locate on the chart</a>
+    </aside>
+  </main>
+  <footer class="site-footer shell"><a href="../chartroom/index.html">All case studies</a><a href="../harbor.html#vessel=agentic-dip-buy&place=chartroom">Harbor Chart</a></footer>
+</body>
+</html>

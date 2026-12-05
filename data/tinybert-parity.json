@@ -1,0 +1,102 @@
+{
+  "reference": "Native ONNX Runtime CPU, shipped TinyBERT model and vocabulary, WordPiece offsets and Anchor BIO/order rules.",
+  "cases": [
+    {
+      "input": "call the pharmacy, finish the thesis chapter",
+      "input_ids": [
+        101,
+        2655,
+        1996,
+        13882,
+        1010,
+        3926,
+        1996,
+        9459,
+        3127,
+        102
+      ],
+      "tasks": [
+        {
+          "title": "call the pharmacy",
+          "effort": "Medium",
+          "urgency": "No urgency"
+        },
+        {
+          "title": "finish the thesis chapter",
+          "effort": "Heavy",
+          "urgency": "No urgency"
+        }
+      ]
+    },
+    {
+      "input": "organize my bookshelf, submit my assignment due today",
+      "input_ids": [
+        101,
+        10939,
+        2026,
+        2808,
+        16001,
+        2546,
+        1010,
+        12040,
+        2026,
+        8775,
+        2349,
+        2651,
+        102
+      ],
+      "tasks": [
+        {
+          "title": "submit my assignment due today",
+          "effort": "Medium",
+          "urgency": "Due now"
+        },
+        {
+          "title": "organize my bookshelf",
+          "effort": "Heavy",
+          "urgency": "No urgency"
+        }
+      ]
+    },
+    {
+      "input": "Reply to Morgan before noon; revise the slide deck and clean my desk.",
+      "input_ids": [
+        101,
+        7514,
+        2000,
+        5253,
+        2077,
+        11501,
+        1025,
+        7065,
+        5562,
+        1996,
+        7358,
+        5877,
+        1998,
+        4550,
+        2026,
+        4624,
+        1012,
+        102
+      ],
+      "tasks": [
+        {
+          "title": "Reply to Morgan before noon",
+          "effort": "Medium",
+          "urgency": "No urgency"
+        },
+        {
+          "title": "clean my desk",
+          "effort": "Heavy",
+          "urgency": "No urgency"
+        },
+        {
+          "title": "revise the slide deck and",
+          "effort": "Heavy",
+          "urgency": "No urgency"
+        }
+      ]
+    }
+  ]
+}

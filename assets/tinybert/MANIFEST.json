@@ -1,0 +1,24 @@
+{
+  "files": {
+    "multitask_tinybert.onnx": {
+      "bytes": 27052,
+      "sha256": "400edf040ba486ad5f6e37c2a6eebc0e89f1c9d67243285d70e764c9cca6ed5e"
+    },
+    "multitask_tinybert.onnx.data": {
+      "bytes": 17490432,
+      "sha256": "2b00689271ea80e333e8f6ba415399847ee855c63452b4be764fadf32874d4a4"
+    },
+    "vocab.txt": {
+      "bytes": 262030,
+      "sha256": "b49e80874c5efbc7f4cde245a812673b05ef1360ced56b8bc8c750eaeef3fe0f"
+    },
+    "tokenizer_config.json": {
+      "bytes": 505,
+      "sha256": "5e6a21f195d02233b37187ddadf0c2e0bf44f3c62311db7f70dcc5a93ffae6df"
+    },
+    "model_meta.json": {
+      "bytes": 482,
+      "sha256": "fb23849786cad5708bea4c960273c18c3cbaf78ac5fb205649410bd243a7d0ed"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The simulator runs the playable game’s night resolution and shares its default roster generator.">
+  <meta name="theme-color" content="#071c29">
+  <title>MafiaBot · The Chartroom</title>
+  <link rel="stylesheet" href="../harbor.css">
+  <link rel="stylesheet" href="../atlas.css">
+  <link rel="stylesheet" href="../chartroom.css">
+  <script src="../scripts/chart-return.js" defer></script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="harbor-ribbon">
+    <div class="ribbon-inner">
+      <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=mafiabot&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#mafiabot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#mafiabot" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#mafiabot" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#mafiabot" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=mafiabot&amp;place=chartroom" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <details class="ribbon-menu"><summary>Navigation</summary>
+        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=mafiabot&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#mafiabot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#mafiabot" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#mafiabot" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#mafiabot" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <header class="case-hero">
+      <div class="case-wrap">
+        <p class="case-project">mafiabot</p>
+        <h1 id="case-title">I made the simulator follow the same night rules as the game</h1>
+        <dl class="case-summary">
+          <div><dt>My role</dt><dd>Designed the gameplay and interaction rules, set acceptance criteria, and directed balance experiments.</dd></div>
+          <div><dt>Evidence</dt><dd>The simulator runs the playable game’s night resolution and shares its default roster generator.</dd></div>
+        </dl>
+        <div class="case-links">
+        
+        <nav class="case-quick" aria-label="Open the project">
+          <a href="#case-evidence" class="case-proof-action">See the balance comparison</a>
+          <a href="../fleet/mafiabot.html">Project details</a>
+          <a href="../fleet/mafiabot.html#sea-trials">Exhibit and evidence</a>
+        </nav>
+        </div>
+      </div>
+    </header>
+    <div class="case-wrap case-layout">
+      <figure class="case-proof" id="case-evidence">
+            <figcaption>One balance decision visible in the published rules</figcaption>
+            <table class="case-table">
+              <thead><tr><th scope="col">Five players</th><th scope="col">Earlier rules</th><th scope="col">Current rules</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Town</th><td>3</td><td>4, including investigative and protective slots</td></tr>
+                <tr><th scope="row">Mafia</th><td>1</td><td>1</td></tr>
+                <tr><th scope="row">Neutral</th><td>1</td><td>0</td></tr>
+              </tbody>
+            </table>
+          </figure>
+      <aside class="case-outline">
+        <details open>
+          <summary>In this case</summary>
+          <nav aria-label="Case study sections">
+            <ol><li><a href="#i-made-the-simulator-follow-the-same-night-rules-as-the-game">The live night engine</a></li>
+<li><a href="#tune-five-player-lobbies-separately">Five-player balance</a></li>
+<li><a href="#keep-judgment-private-until-the-verdict-can-be-audited">Private verdict ballots</a></li>
+<li><a href="#what-id-test-next">What I’d test next</a></li></ol>
+          </nav>
+        </details>
+        <script>
+          const contents = document.currentScript.previousElementSibling;
+          if (matchMedia("(max-width: 830px)").matches) contents.open = false;
+          const decisionLinks = contents.querySelectorAll("nav a");
+          function showCurrentDecision() {
+            for (const link of decisionLinks) {
+              if (link.hash === location.hash) link.setAttribute("aria-current", "location");
+              else link.removeAttribute("aria-current");
+            }
+          }
+          addEventListener("hashchange", showCurrentDecision);
+          showCurrentDecision();
+        </script>
+      </aside>
+      <article class="case-body" aria-labelledby="case-title">
+        <section class="decision-section" id="i-made-the-simulator-follow-the-same-night-rules-as-the-game" aria-labelledby="case-title" tabindex="-1">
+
+<p>I designed the gameplay, player interactions, and acceptance criteria for a 32-role Discord social-deduction game. I also directed the balance experiments and reviewed the AI-assisted implementation. The simulator’s win rates could only inform a roster decision if the rules it used matched the game well enough.</p>
+<p>I directed the use of the live night engine and default roster generator in the simulator. One example shows why. The Witch resists an ordinary roleblock, but an active Gatekeeper guard can still prevent the Witch from reaching a guarded player. A simulator that treats those effects as interchangeable changes who gets to act. Tests cover both the guard holding and the guard being effectively blocked. Daytime behavior and player skill still use modeling assumptions. The public repo documents the approach and omits the raw reports behind my historical tally of 240,000+ simulated matches and 246 configurations. <span class="case-references"><a href="https://github.com/chentaot1/mafiabot/blob/902121d8c9ab27a4d5c83c35f849c68b0384fdc6/docs/SIMULATION.md#L5-L39">Simulation methodology and publication scope</a> <a href="https://github.com/chentaot1/mafiabot/blob/902121d8c9ab27a4d5c83c35f849c68b0384fdc6/tests/test_witch_gatekeeper_chain_and_chaos_guard.py#L48-L183">Tests for Witch and Gatekeeper interactions</a></span></p>
+</section>
+<section class="decision-section" id="tune-five-player-lobbies-separately" aria-labelledby="tune-five-player-lobbies-separately-title" tabindex="-1">
+<h2 id="tune-five-player-lobbies-separately-title">Tune five-player lobbies separately</h2>
+<p>One neutral occupies a fifth of the roster. The earlier public rules used three Town, one Mafia, and one neutral. The current rules use four Town and one Mafia, with guaranteed investigative and protective Town slots. Starting charges for several abilities also scale with lobby size. That gives me a way to tune who has an ability and how often they can use it. <span class="case-references"><a href="https://github.com/chentaot1/mafiabot/blob/e3051a55c30ac945289d69ba7059235d65a0e731/README.md#L88-L94">Earlier rules</a> <a href="https://github.com/chentaot1/mafiabot/blob/902121d8c9ab27a4d5c83c35f849c68b0384fdc6/README.md#L99-L105">Current rules</a> <a href="https://github.com/chentaot1/mafiabot/blob/902121d8c9ab27a4d5c83c35f849c68b0384fdc6/config.py#L43-L54">Charge limits</a></span></p>
+</section>
+<section class="decision-section" id="keep-judgment-private-until-the-verdict-can-be-audited" aria-labelledby="keep-judgment-private-until-the-verdict-can-be-audited-title" tabindex="-1">
+<h2 id="keep-judgment-private-until-the-verdict-can-be-audited-title">Keep judgment private until the verdict can be audited</h2>
+<p>I wanted players to make their own judgment and still be able to reconstruct a verdict, especially when ballots carry different weights. Nominations are public for debate. Judgment ballots stay private while voting is open, then the game shows the choices and weights used in the verdict. Tests cover both the hidden voting window and the weighted result. <span class="case-references"><a href="https://github.com/chentaot1/mafiabot/blob/902121d8c9ab27a4d5c83c35f849c68b0384fdc6/docs/MODERN_GAMEPLAY.md#L5-L11">Tribunal design</a> <a href="https://github.com/chentaot1/mafiabot/blob/902121d8c9ab27a4d5c83c35f849c68b0384fdc6/tests/test_gameplay.py#L187-L229">Ballot and verdict tests</a></span></p>
+</section>
+<section class="decision-section" id="what-id-test-next" aria-labelledby="what-id-test-next-title" tabindex="-1">
+<h2 id="what-id-test-next-title">What I’d test next</h2>
+<p>I’d use simulated faction outcomes to pick lineups for human playtests. Then I’d watch whether both sides had a meaningful decision before the first elimination and whether players could explain the pivotal interaction. Those observations would help decide whether to change a roster, a charge limit, or how a rule is explained.</p>
+</section>
+      </article>
+    </div>
+    <aside class="case-voyage shell" aria-label="Related project stages">
+      <span>MafiaBot across the harbor</span>
+      <a href="../lighthouse.html#mafiabot">Project origins</a>
+      <a href="../shipyard.html#mafiabot">Build record</a>
+      <a href="../fleet/mafiabot.html">Ship Manifest</a>
+      <a href="../fleet/mafiabot.html#sea-trials">Exhibit and evidence</a>
+      <a href="../harbor.html#vessel=mafiabot&amp;place=chartroom" data-return-chart>Locate on the chart</a>
+    </aside>
+  </main>
+  <footer class="case-wrap case-footer">
+    <a href="../chartroom/index.html">All case studies</a>
+    <a href="studybot.html"><span class="case-next-label">Next case</span> StudyBot</a>
+    <a href="https://github.com/chentaot1/mafiabot">Source code</a>
+  </footer>
+</body>
+</html>

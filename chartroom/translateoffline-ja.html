@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A released Android overlay translates Japanese manga to English locally, with a separate path for sound effects.">
+  <meta name="theme-color" content="#071c29">
+  <title>TranslateOffline-ja · The Chartroom</title>
+  <link rel="stylesheet" href="../harbor.css">
+  <link rel="stylesheet" href="../atlas.css">
+  <link rel="stylesheet" href="../chartroom.css">
+  <script src="../scripts/chart-return.js" defer></script>
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="harbor-ribbon">
+    <div class="ribbon-inner">
+      <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=translateoffline-ja&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#translateoffline-ja" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#translateoffline-ja" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#translateoffline-ja" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#translateoffline-ja" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=translateoffline-ja&amp;place=chartroom" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <details class="ribbon-menu"><summary>Navigation</summary>
+        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=translateoffline-ja&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#translateoffline-ja" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#translateoffline-ja" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#translateoffline-ja" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#translateoffline-ja" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      </details>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <header class="case-hero">
+      <div class="case-wrap">
+        <p class="case-project">TranslateOffline-ja</p>
+        <h1 id="case-title">I brought offline translation into the reader people already use</h1>
+        <dl class="case-summary">
+          <div><dt>My role</dt><dd>Defined the offline reader experience and evaluated the models that would ship.</dd></div>
+          <div><dt>Evidence</dt><dd>A released Android overlay translates Japanese manga to English locally, with a separate path for sound effects.</dd></div>
+        </dl>
+        <div class="case-links">
+        
+        <nav class="case-quick" aria-label="Open the project">
+          <a href="#case-evidence" class="case-proof-action">See the OCR trade-offs</a>
+          <a href="../fleet/translateoffline-ja.html">Project details</a>
+          <a href="../fleet/translateoffline-ja.html#sea-trials">Exhibit and evidence</a>
+        </nav>
+        </div>
+      </div>
+    </header>
+    <div class="case-wrap case-layout">
+      <figure class="case-proof" id="case-evidence">
+            <figcaption>What the offline pipeline adds to the build</figcaption>
+            <dl class="proof-grid proof-metrics">
+              <div><dt>Published APK</dt><dd><strong>1.01 GiB</strong><span>ARM64 release with the offline assets bundled.</span></dd></div>
+              <div><dt>Translation weights</dt><dd><strong>≈428 MB</strong><span>The two Fumeto model files in the build.</span></dd></div>
+              <div><dt>Sound effect classification</dt><dd><strong>10.6 ms</strong><span>Median for the classifier stage in the PC CPU benchmark.</span></dd></div>
+            </dl>
+          </figure>
+      <aside class="case-outline">
+        <details open>
+          <summary>In this case</summary>
+          <nav aria-label="Case study sections">
+            <ol><li><a href="#i-brought-offline-translation-into-the-reader-people-already-use">In-reader translation</a></li>
+<li><a href="#i-switched-from-cat-translate-and-hy-mt2-to-fumeto">The Fumeto switch</a></li>
+<li><a href="#i-separated-sound-effects-from-captions-to-preserve-the-artwork">Sound effects</a></li>
+<li><a href="#what-id-test-next">What I’d test next</a></li></ol>
+          </nav>
+        </details>
+        <script>
+          const contents = document.currentScript.previousElementSibling;
+          if (matchMedia("(max-width: 830px)").matches) contents.open = false;
+          const decisionLinks = contents.querySelectorAll("nav a");
+          function showCurrentDecision() {
+            for (const link of decisionLinks) {
+              if (link.hash === location.hash) link.setAttribute("aria-current", "location");
+              else link.removeAttribute("aria-current");
+            }
+          }
+          addEventListener("hashchange", showCurrentDecision);
+          showCurrentDecision();
+        </script>
+      </aside>
+      <article class="case-body" aria-labelledby="case-title">
+        <section class="decision-section" id="i-brought-offline-translation-into-the-reader-people-already-use" aria-labelledby="case-title" tabindex="-1">
+
+<p>The moment I designed for was a reader hitting a Japanese speech balloon they couldn’t read. A tool that relied on a connection, or made them move the page into a different app, would interrupt the activity it was meant to help with. I chose an Android overlay so readers could translate over the page in the app they already use. I also made offline operation a release requirement because the app reads screen content. <span class="case-references"><a href="https://github.com/chentaot1/TranslateOffline-ja/blob/b30d1be91f2cd25f2939d8c842e4413e70fa2f46/docs/PRODUCT_CASE_STUDY.md#L9-L24">Product requirements</a> <a href="https://github.com/chentaot1/TranslateOffline-ja/blob/b30d1be91f2cd25f2939d8c842e4413e70fa2f46/offline/src/main/AndroidManifest.xml#L1-L23">Android manifest</a></span></p>
+<p>A reader I controlled could give me more control over how text fits and moves with the page. The overlay let me support the existing reading workflow, but I had to keep the translated layer translucent enough for Android to pass scrolling touches through to the reader. Local processing also meant packaging the models. The published ARM64 APK is about <strong>1.01 GiB</strong> and omits Android’s Internet permission. Those are concrete consequences of choosing compatibility and offline use for v1.0.0. <span class="case-references"><a href="https://developer.android.com/about/versions/12/behavior-changes-all#untrusted-touch-events">Android overlay rules</a> <a href="https://github.com/chentaot1/TranslateOffline-ja/blob/b30d1be91f2cd25f2939d8c842e4413e70fa2f46/offline/src/main/java/io/github/ilovephos/translate/ReadingOverlay.kt#L140-L153">Overlay implementation</a> <a href="https://github.com/chentaot1/TranslateOffline-ja/releases/tag/v1.0.0">Published release</a></span></p>
+</section>
+<section class="decision-section" id="i-switched-from-cat-translate-and-hy-mt2-to-fumeto" aria-labelledby="i-switched-from-cat-translate-and-hy-mt2-to-fumeto-title" tabindex="-1">
+<h2 id="i-switched-from-cat-translate-and-hy-mt2-to-fumeto-title">I switched from CAT-Translate and Hy-MT2 to Fumeto</h2>
+<p>I tried CAT-Translate and Hy-MT2 while developing the translator. Project notes record roughly <strong>12 to 18 seconds per page</strong> for an earlier Hy-MT2 mobile CPU setup with eight to ten speech balloons. GPU offload ran slower in the mobile trial and caused thermal throttling. Showing translations one bubble at a time exposed another problem. The overlay kept having to lay out and redraw text while results arrived. I dropped that approach and scoped v1.0.0 to Japanese manga into English with Fumeto 350M int8, a smaller model dedicated to that use case. <a href="https://github.com/chentaot1/TranslateOffline-ja/blob/60791a5d32f9f79ac8007d6f52f9666a7b667194/docs/PRODUCT_CASE_STUDY.md#L56-L64">Project notes on the switch</a></p>
+<p>The two Fumeto model files in the release total about <strong>428 MB</strong>. The app sends the dialogue it recognizes on a page to the local translator and matches the English results back to their original balloons. The published evaluation leaves matched full-page Android timing for a separate on-device test. <span class="case-references"><a href="https://github.com/chentaot1/TranslateOffline-ja/blob/60791a5d32f9f79ac8007d6f52f9666a7b667194/ml/src/main/java/com/yomu/ml/encdec/FumetoTranslationBridge.kt#L153-L197">Shipped translation flow</a> <a href="https://github.com/chentaot1/TranslateOffline-ja/blob/60791a5d32f9f79ac8007d6f52f9666a7b667194/docs/PRODUCT_CASE_STUDY.md#L131-L140">Package and timing scope</a></span></p>
+</section>
+<section class="decision-section" id="i-separated-sound-effects-from-captions-to-preserve-the-artwork" aria-labelledby="i-separated-sound-effects-from-captions-to-preserve-the-artwork-title" tabindex="-1">
+<h2 id="i-separated-sound-effects-from-captions-to-preserve-the-artwork-title">I separated sound effects from captions to preserve the artwork</h2>
+<p>Detecting text outside speech balloons brought useful narration and side notes into the app. It also picked up stylized sound effects drawn over the art. The earlier dictionary shortcut could recognize exact matches, but it had no way to tell whether an unfamiliar string was a sound effect or a caption. Sending every unmatched region to dialogue translation could put an unnecessary text box over the illustration. <a href="https://github.com/chentaot1/TranslateOffline-ja/blob/60791a5d32f9f79ac8007d6f52f9666a7b667194/docs/PRODUCT_CASE_STUDY.md#L88-L93">Comparison with the earlier approach</a></p>
+<p>I added a classifier that looks at the crop and at signals such as where it sits on the page and which characters OCR picked up. A recognized sound effect with a dictionary match can get an unboxed translation over the art. If there’s no match, the original lettering stays visible. Captions classified as ordinary text still go through dialogue translation. Unit tests check all three decisions, including the dictionary match from ドキドキ to <em>thump thump</em>. The added model is <strong>16.7 MB</strong> and the published median was <strong>10.6 ms</strong> for this stage on PC CPU. A remaining risk is that a caption could be mistaken for an effect. <span class="case-references"><a href="https://github.com/chentaot1/TranslateOffline-ja/blob/60791a5d32f9f79ac8007d6f52f9666a7b667194/offline/src/main/java/io/github/ilovephos/translate/ReadingSession.kt#L148-L249">Filtering and rendering</a> <a href="https://github.com/chentaot1/TranslateOffline-ja/blob/60791a5d32f9f79ac8007d6f52f9666a7b667194/pipeline/src/test/java/com/yomu/pipeline/sfx/SfxFilterEngineTest.kt#L93-L116">Decision tests</a> <a href="https://github.com/chentaot1/TranslateOffline-ja/blob/60791a5d32f9f79ac8007d6f52f9666a7b667194/docs/PRODUCT_CASE_STUDY.md#L97-L110">Component benchmark</a></span></p>
+<h3>Supporting benchmark evidence</h3>
+<p>I kept the faster layout detector as the default and let readers choose fast or high-accuracy text recognition. In the PC CPU component tests, YOLO26 had a <strong>284 ms</strong> median versus <strong>982 ms</strong> for the fastest trimmed Koharu configuration. Koharu separated some adjacent balloons more cleanly in a three-page visual review. <span class="case-references"><a href="https://github.com/chentaot1/TranslateOffline-ja/blob/60791a5d32f9f79ac8007d6f52f9666a7b667194/docs/PRODUCT_CASE_STUDY.md#L76-L82">Visual comparison</a> <a href="https://github.com/chentaot1/TranslateOffline-ja/blob/60791a5d32f9f79ac8007d6f52f9666a7b667194/docs/PRODUCT_CASE_STUDY.md#L101-L130">Detection and recognition benchmarks</a></span></p>
+</section>
+<section class="decision-section" id="what-id-test-next" aria-labelledby="what-id-test-next-title" tabindex="-1">
+<h2 id="what-id-test-next-title">What I’d test next</h2>
+<p>I’d next measure full-page time and memory on the target phone and review pages with dense lettering for missed captions and unnecessary boxes over the art. That would help decide whether better text placement justifies a separate built-in reader mode. <a href="https://github.com/chentaot1/TranslateOffline-ja/blob/60791a5d32f9f79ac8007d6f52f9666a7b667194/docs/PRODUCT_CASE_STUDY.md#L131-L155">Measurement scope and roadmap</a></p>
+</section>
+      </article>
+    </div>
+    <aside class="case-voyage shell" aria-label="Related project stages">
+      <span>TranslateOffline-ja across the harbor</span>
+      <a href="../lighthouse.html#translateoffline-ja">Project origins</a>
+      <a href="../shipyard.html#translateoffline-ja">Build record</a>
+      <a href="../fleet/translateoffline-ja.html">Ship Manifest</a>
+      <a href="../fleet/translateoffline-ja.html#sea-trials">Exhibit and evidence</a>
+      <a href="../harbor.html#vessel=translateoffline-ja&amp;place=chartroom" data-return-chart>Locate on the chart</a>
+    </aside>
+  </main>
+  <footer class="case-wrap case-footer">
+    <a href="../chartroom/index.html">All case studies</a>
+    <a href="anchor.html"><span class="case-next-label">Next case</span> Anchor</a>
+    <a href="https://github.com/chentaot1/TranslateOffline-ja">Source code</a>
+  </footer>
+</body>
+</html>

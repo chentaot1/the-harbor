@@ -1,0 +1,26 @@
+{
+  "base_model": "google/bert_uncased_L-2_H-128_A-2",
+  "source_ckpt": "anchor-multitask-bert-tiny-google-urg4-micro",
+  "max_len": 256,
+  "bio_labels": [
+    "O",
+    "B-TASK",
+    "I-TASK"
+  ],
+  "effort_labels": [
+    "quick_win",
+    "medium",
+    "heavy"
+  ],
+  "urgency_labels": [
+    "none",
+    "soon",
+    "due_now"
+  ],
+  "pad_token_id": 0,
+  "cls_token_id": 101,
+  "sep_token_id": 102,
+  "onnx_filename": "multitask_tinybert.onnx",
+  "opset": 17,
+  "dtype": "float32"
+}

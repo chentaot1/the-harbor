@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1823">
+  <meta name="description" content="A social deduction game with a shared night-resolution engine for play and balance experiments.">
+  <title>MafiaBot · The Harbor</title>
+  <link rel="stylesheet" href="../harbor.css">
+  <link rel="stylesheet" href="../voyages.css">
+  <link rel="stylesheet" href="../atlas.css">
+  <script src="../scripts/exhibits.js" defer></script>
+  <script src="../scripts/mafia-lab.js" defer></script>
+  <script src="../scripts/chart-return.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="harbor-ribbon">
+    <div class="ribbon-inner">
+      <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=mafiabot&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#mafiabot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#mafiabot" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#mafiabot" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#mafiabot" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=mafiabot&amp;place=fleet" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <details class="ribbon-menu"><summary>Navigation</summary>
+        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=mafiabot&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#mafiabot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#mafiabot" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#mafiabot" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#mafiabot" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      </details>
+    </div>
+  </header>
+  <main class="manifest shell" id="main" tabindex="-1">
+    <header class="manifest-intro">
+      <p class="project-state">Stable public baseline, 32 roles (Discord)</p>
+      <h1>MafiaBot</h1>
+      <p>A social deduction game with a shared night-resolution engine for play and balance experiments.</p>
+      <p class="project-state">Night schooner · A dark two-masted schooner.</p>
+      <div class="project-links"><a href="../chartroom/mafiabot.html">Product decisions</a> <a href="https://github.com/chentaot1/mafiabot/blob/main/docs/SIMULATION.md">Simulation guide</a> <a href="https://github.com/chentaot1/mafiabot">Source code</a></div>
+      <nav class="context-trail" aria-label="Related stages">
+        <a href="../lighthouse.html#mafiabot">Project origins</a>
+        <a href="../shipyard.html#mafiabot">Build and iteration</a>
+        <a href="../harbor.html#vessel=mafiabot">Show voyage on the chart</a>
+      </nav>
+      <nav class="manifest-outline" aria-label="Manifest sections">
+        <a href="#architecture">Architecture</a><a href="#sea-trials">Evidence</a><a href="#voyage">Voyage History</a>
+      </nav>
+    </header>
+    
+    <section class="manifest-section" id="architecture" aria-labelledby="architecture-title">
+      <h2 id="architecture-title">System architecture</h2>
+      <p>Modeled decisions feed daytime voting and the shared night-resolution engine. The simulator aggregates outcomes across repeated runs. Daytime behavior remains a model of play.</p>
+      <img class="architecture-figure" src="../assets/diagrams/mafiabot-architecture.svg" width="502" height="733" alt="" loading="lazy">
+      <p><a href="../assets/diagrams/mafiabot-architecture.mmd">View Mermaid source</a></p>
+    </section>
+    <section class="manifest-section" id="sea-trials" aria-labelledby="evidence-title">
+      <h2 id="evidence-title">MafiaBot simulation evidence</h2>
+      <p class="project-state">Public simulation engine and recorded Roulette experiments</p>
+      <h3>Run the public simulation engine</h3>
+        <p>Generate valid 5-, 7-, or 10-player lobbies and run the public 32-role engine with a fixed seed. The browser loads about 15 MB of Python runtime and source on request and runs games in a cancellable worker. Personal neutral wins can overlap faction or draw outcomes.</p>
+        <form class="lab-controls" id="mafia-browser">
+          <fieldset class="lab-fields" aria-label="Simulator settings" disabled>
+          <div class="sim-controls">
+            <label>Lobby size <select name="players"><option value="5">5 players</option><option value="7" selected>7 players</option><option value="10">10 players</option></select></label>
+            <label>Games <input name="trials" type="number" min="1" max="50" value="20" required></label>
+            <label>Seed <input name="seed" type="number" min="0" max="4294967295" value="42" required></label>
+          </div>
+          <div class="button-row"><button type="submit" class="button primary">Run simulation</button><button id="mafia-stop" class="button secondary" type="button" disabled>Cancel</button></div>
+          </fieldset>
+          <div class="sim-progress-slot"><progress id="mafia-progress" aria-label="Completed simulated games" hidden></progress></div>
+        </form>
+        <p id="mafia-live-status" role="status"></p>
+        <div id="mafia-live-results" role="region" aria-label="Simulation results" aria-live="polite"></div>
+        <p class="evidence-note">Runs use the <a href="https://github.com/chentaot1/mafiabot/tree/902121d8c9ab27a4d5c83c35f849c68b0384fdc6">pinned public source</a> via Pyodide 0.29.2. These small, modeled samples are exploratory. <a href="../assets/mafiabot-engine.zip">Download the exact simulation source and license</a>.</p>
+        <h3>Recorded Roulette explorer</h3>
+        <p>Roulette is experimental. These reports compare modeled variants against Mobster at matching lobby sizes. Simulated outcomes reflect model assumptions about player decisions and leaks. Real player agency and enjoyment require playtesting.</p>
+        <div id="roulette-explorer">
+          <label for="roulette-lobby">Show a lobby</label>
+          <select id="roulette-lobby" disabled><option value="all">All experiments and lobbies</option><option value="experiment-1-7">7 players · 25% bust scenario</option><option value="experiment-1-10">10 players · 25% bust scenario</option><option value="experiment-1-15">15 players · 25% bust scenario</option><option value="experiment-2-5">5 players · 15% bust scenario</option><option value="experiment-2-6">6 players · 15% bust scenario</option><option value="experiment-2-7">7 players · 15% bust scenario</option><option value="experiment-2-8">8 players · 15% bust scenario</option></select>
+          <div class="recorded-results"><div data-recorded-group="experiment-1-7">
+              <div class="table-frame" tabindex="0"><table><caption>7 players · 25% bust scenario</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Trials</th><th scope="col">Mafia wins</th><th scope="col">Town wins</th><th scope="col">Δ vs. Mobster</th><th scope="col">95% interval</th><th scope="col">Mean nights</th></tr></thead><tbody><tr><th scope="row">Mobster</th><td>2,000</td><td>26%</td><td>31.65%</td><td>+0 pp</td><td>+0.00 to +0.00 pp</td><td>4.74</td></tr><tr><th scope="row">Roulette: never gamble</th><td>2,000</td><td>26.95%</td><td>31.65%</td><td>+0.95 pp</td><td>+0.52 to +1.38 pp</td><td>4.87</td></tr><tr><th scope="row">Roulette: selective, no shared leaks</th><td>2,000</td><td>27.45%</td><td>31.55%</td><td>+1.45 pp</td><td>+0.71 to +2.19 pp</td><td>4.82</td></tr><tr><th scope="row">Roulette: selective, 75% sharing</th><td>2,000</td><td>27.5%</td><td>31.5%</td><td>+1.5 pp</td><td>+0.77 to +2.23 pp</td><td>4.82</td></tr><tr><th scope="row">Roulette: selective, 100% sharing</th><td>2,000</td><td>27.35%</td><td>31.6%</td><td>+1.35 pp</td><td>+0.60 to +2.10 pp</td><td>4.82</td></tr><tr><th scope="row">Roulette: always, no shared leaks</th><td>2,000</td><td>25.9%</td><td>33.15%</td><td>-0.1 pp</td><td>-1.94 to +1.74 pp</td><td>4.95</td></tr><tr><th scope="row">Roulette: always, 75% sharing</th><td>2,000</td><td>22.55%</td><td>35.75%</td><td>-3.45 pp</td><td>-5.33 to -1.57 pp</td><td>4.87</td></tr><tr><th scope="row">Roulette: always, 100% sharing</th><td>2,000</td><td>21.2%</td><td>37.25%</td><td>-4.8 pp</td><td>-6.70 to -2.90 pp</td><td>4.83</td></tr></tbody></table></div>
+              <details><summary>Compare Mafia win rates</summary><ul class="metric-bars" aria-label="Mafia win rates from zero to 100 percent, 7 players · 25% bust scenario"><li>
+            <span>Mobster</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:26.00%"></i></span>
+            <strong>26%</strong>
+          </li><li>
+            <span>Roulette: never gamble</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:26.95%"></i></span>
+            <strong>26.95%</strong>
+          </li><li>
+            <span>Roulette: selective, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:27.45%"></i></span>
+            <strong>27.45%</strong>
+          </li><li>
+            <span>Roulette: selective, 75% sharing</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:27.50%"></i></span>
+            <strong>27.5%</strong>
+          </li><li>
+            <span>Roulette: selective, 100% sharing</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:27.35%"></i></span>
+            <strong>27.35%</strong>
+          </li><li>
+            <span>Roulette: always, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:25.90%"></i></span>
+            <strong>25.9%</strong>
+          </li><li>
+            <span>Roulette: always, 75% sharing</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:22.55%"></i></span>
+            <strong>22.55%</strong>
+          </li><li>
+            <span>Roulette: always, 100% sharing</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:21.20%"></i></span>
+            <strong>21.2%</strong>
+          </li></ul></details>
+              <p class="evidence-note">2026-10-10, seed 20261010. Source: ROULETTE_BALANCE.json</p>
+            </div><div data-recorded-group="experiment-1-10">
+              <div class="table-frame" tabindex="0"><table><caption>10 players · 25% bust scenario</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Trials</th><th scope="col">Mafia wins</th><th scope="col">Town wins</th><th scope="col">Δ vs. Mobster</th><th scope="col">95% interval</th><th scope="col">Mean nights</th></tr></thead><tbody><tr><th scope="row">Mobster</th><td>2,000</td><td>49.6%</td><td>13.1%</td><td>+0 pp</td><td>+0.00 to +0.00 pp</td><td>5.99</td></tr><tr><th scope="row">Roulette: never gamble</th><td>2,000</td><td>50.85%</td><td>13.1%</td><td>+1.25 pp</td><td>+0.76 to +1.74 pp</td><td>6.08</td></tr><tr><th scope="row">Roulette: selective, no shared leaks</th><td>2,000</td><td>51.7%</td><td>12.7%</td><td>+2.1 pp</td><td>+1.22 to +2.98 pp</td><td>6.02</td></tr><tr><th scope="row">Roulette: selective, 75% sharing</th><td>2,000</td><td>51.55%</td><td>12.8%</td><td>+1.95 pp</td><td>+1.08 to +2.82 pp</td><td>6.02</td></tr><tr><th scope="row">Roulette: selective, 100% sharing</th><td>2,000</td><td>51.65%</td><td>12.8%</td><td>+2.05 pp</td><td>+1.17 to +2.93 pp</td><td>6.01</td></tr><tr><th scope="row">Roulette: always, no shared leaks</th><td>2,000</td><td>50.8%</td><td>12.8%</td><td>+1.2 pp</td><td>-0.75 to +3.15 pp</td><td>6.22</td></tr><tr><th scope="row">Roulette: always, 75% sharing</th><td>2,000</td><td>48.75%</td><td>14.25%</td><td>-0.85 pp</td><td>-2.80 to +1.10 pp</td><td>6.17</td></tr><tr><th scope="row">Roulette: always, 100% sharing</th><td>2,000</td><td>48.25%</td><td>14.65%</td><td>-1.35 pp</td><td>-3.30 to +0.60 pp</td><td>6.17</td></tr></tbody></table></div>
+              <details><summary>Compare Mafia win rates</summary><ul class="metric-bars" aria-label="Mafia win rates from zero to 100 percent, 10 players · 25% bust scenario"><li>
+            <span>Mobster</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:49.60%"></i></span>
+            <strong>49.6%</strong>
+          </li><li>
+            <span>Roulette: never gamble</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:50.85%"></i></span>
+            <strong>50.85%</strong>
+          </li><li>
+            <span>Roulette: selective, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:51.70%"></i></span>
+            <strong>51.7%</strong>
+          </li><li>
+            <span>Roulette: selective, 75% sharing</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:51.55%"></i></span>
+            <strong>51.55%</strong>
+          </li><li>
+            <span>Roulette: selective, 100% sharing</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:51.65%"></i></span>
+            <strong>51.65%</strong>
+          </li><li>
+            <span>Roulette: always, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:50.80%"></i></span>
+            <strong>50.8%</strong>
+          </li><li>
+            <span>Roulette: always, 75% sharing</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:48.75%"></i></span>
+            <strong>48.75%</strong>
+          </li><li>
+            <span>Roulette: always, 100% sharing</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:48.25%"></i></span>
+            <strong>48.25%</strong>
+          </li></ul></details>
+              <p class="evidence-note">2026-10-10, seed 20261010. Source: ROULETTE_BALANCE.json</p>
+            </div><div data-recorded-group="experiment-1-15">
+              <div class="table-frame" tabindex="0"><table><caption>15 players · 25% bust scenario</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Trials</th><th scope="col">Mafia wins</th><th scope="col">Town wins</th><th scope="col">Δ vs. Mobster</th><th scope="col">95% interval</th><th scope="col">Mean nights</th></tr></thead><tbody><tr><th scope="row">Mobster</th><td>2,000</td><td>45.2%</td><td>21.15%</td><td>+0 pp</td><td>+0.00 to +0.00 pp</td><td>9.16</td></tr><tr><th scope="row">Roulette: never gamble</th><td>2,000</td><td>45.8%</td><td>21.15%</td><td>+0.6 pp</td><td>+0.26 to +0.94 pp</td><td>9.20</td></tr><tr><th scope="row">Roulette: selective, no shared leaks</th><td>2,000</td><td>46.8%</td><td>20.75%</td><td>+1.6 pp</td><td>+0.67 to +2.53 pp</td><td>9.15</td></tr><tr><th scope="row">Roulette: selective, 75% sharing</th><td>2,000</td><td>46.75%</td><td>20.85%</td><td>+1.55 pp</td><td>+0.62 to +2.48 pp</td><td>9.15</td></tr><tr><th scope="row">Roulette: selective, 100% sharing</th><td>2,000</td><td>46.6%</td><td>21%</td><td>+1.4 pp</td><td>+0.47 to +2.33 pp</td><td>9.14</td></tr><tr><th scope="row">Roulette: always, no shared leaks</th><td>2,000</td><td>43.35%</td><td>23%</td><td>-1.85 pp</td><td>-4.25 to +0.55 pp</td><td>9.46</td></tr><tr><th scope="row">Roulette: always, 75% sharing</th><td>2,000</td><td>41.7%</td><td>24.25%</td><td>-3.5 pp</td><td>-5.92 to -1.08 pp</td><td>9.39</td></tr><tr><th scope="row">Roulette: always, 100% sharing</th><td>2,000</td><td>40.85%</td><td>24.75%</td><td>-4.35 pp</td><td>-6.76 to -1.94 pp</td><td>9.44</td></tr></tbody></table></div>
+              <details><summary>Compare Mafia win rates</summary><ul class="metric-bars" aria-label="Mafia win rates from zero to 100 percent, 15 players · 25% bust scenario"><li>
+            <span>Mobster</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:45.20%"></i></span>
+            <strong>45.2%</strong>
+          </li><li>
+            <span>Roulette: never gamble</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:45.80%"></i></span>
+            <strong>45.8%</strong>
+          </li><li>
+            <span>Roulette: selective, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:46.80%"></i></span>
+            <strong>46.8%</strong>
+          </li><li>
+            <span>Roulette: selective, 75% sharing</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:46.75%"></i></span>
+            <strong>46.75%</strong>
+          </li><li>
+            <span>Roulette: selective, 100% sharing</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:46.60%"></i></span>
+            <strong>46.6%</strong>
+          </li><li>
+            <span>Roulette: always, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:43.35%"></i></span>
+            <strong>43.35%</strong>
+          </li><li>
+            <span>Roulette: always, 75% sharing</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:41.70%"></i></span>
+            <strong>41.7%</strong>
+          </li><li>
+            <span>Roulette: always, 100% sharing</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:40.85%"></i></span>
+            <strong>40.85%</strong>
+          </li></ul></details>
+              <p class="evidence-note">2026-10-10, seed 20261010. Source: ROULETTE_BALANCE.json</p>
+            </div><div data-recorded-group="experiment-2-5">
+              <div class="table-frame" tabindex="0"><table><caption>5 players · 15% bust scenario</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Trials</th><th scope="col">Mafia wins</th><th scope="col">Town wins</th><th scope="col">Δ vs. Mobster</th><th scope="col">95% interval</th><th scope="col">Mean nights</th></tr></thead><tbody><tr><th scope="row">Mobster</th><td>2,000</td><td>53.5%</td><td>41.5%</td><td>+0 pp</td><td>+0.00 to +0.00 pp</td><td>2.75</td></tr><tr><th scope="row">Roulette: never gamble</th><td>2,000</td><td>53.5%</td><td>41.5%</td><td>+0 pp</td><td>+0.00 to +0.00 pp</td><td>2.75</td></tr><tr><th scope="row">Roulette: selective, no shared leaks</th><td>2,000</td><td>53.5%</td><td>41.5%</td><td>+0 pp</td><td>+0.00 to +0.00 pp</td><td>2.75</td></tr><tr><th scope="row">Roulette: always, no shared leaks</th><td>2,000</td><td>51.1%</td><td>43.65%</td><td>-2.4 pp</td><td>-4.12 to -0.68 pp</td><td>2.85</td></tr></tbody></table></div>
+              <details><summary>Compare Mafia win rates</summary><ul class="metric-bars" aria-label="Mafia win rates from zero to 100 percent, 5 players · 15% bust scenario"><li>
+            <span>Mobster</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:53.50%"></i></span>
+            <strong>53.5%</strong>
+          </li><li>
+            <span>Roulette: never gamble</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:53.50%"></i></span>
+            <strong>53.5%</strong>
+          </li><li>
+            <span>Roulette: selective, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:53.50%"></i></span>
+            <strong>53.5%</strong>
+          </li><li>
+            <span>Roulette: always, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:51.10%"></i></span>
+            <strong>51.1%</strong>
+          </li></ul></details>
+              <p class="evidence-note">2026-10-10, seed 20261010. Source: ROULETTE_SMALL_LOBBY_BALANCE.json</p>
+            </div><div data-recorded-group="experiment-2-6">
+              <div class="table-frame" tabindex="0"><table><caption>6 players · 15% bust scenario</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Trials</th><th scope="col">Mafia wins</th><th scope="col">Town wins</th><th scope="col">Δ vs. Mobster</th><th scope="col">95% interval</th><th scope="col">Mean nights</th></tr></thead><tbody><tr><th scope="row">Mobster</th><td>2,000</td><td>39.3%</td><td>38.5%</td><td>+0 pp</td><td>+0.00 to +0.00 pp</td><td>3.61</td></tr><tr><th scope="row">Roulette: never gamble</th><td>2,000</td><td>40.05%</td><td>38.5%</td><td>+0.75 pp</td><td>+0.37 to +1.13 pp</td><td>3.68</td></tr><tr><th scope="row">Roulette: selective, no shared leaks</th><td>2,000</td><td>40.15%</td><td>38.75%</td><td>+0.85 pp</td><td>+0.31 to +1.39 pp</td><td>3.66</td></tr><tr><th scope="row">Roulette: always, no shared leaks</th><td>2,000</td><td>37.9%</td><td>40.65%</td><td>-1.4 pp</td><td>-3.24 to +0.44 pp</td><td>3.73</td></tr></tbody></table></div>
+              <details><summary>Compare Mafia win rates</summary><ul class="metric-bars" aria-label="Mafia win rates from zero to 100 percent, 6 players · 15% bust scenario"><li>
+            <span>Mobster</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:39.30%"></i></span>
+            <strong>39.3%</strong>
+          </li><li>
+            <span>Roulette: never gamble</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:40.05%"></i></span>
+            <strong>40.05%</strong>
+          </li><li>
+            <span>Roulette: selective, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:40.15%"></i></span>
+            <strong>40.15%</strong>
+          </li><li>
+            <span>Roulette: always, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:37.90%"></i></span>
+            <strong>37.9%</strong>
+          </li></ul></details>
+              <p class="evidence-note">2026-10-10, seed 20261010. Source: ROULETTE_SMALL_LOBBY_BALANCE.json</p>
+            </div><div data-recorded-group="experiment-2-7">
+              <div class="table-frame" tabindex="0"><table><caption>7 players · 15% bust scenario</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Trials</th><th scope="col">Mafia wins</th><th scope="col">Town wins</th><th scope="col">Δ vs. Mobster</th><th scope="col">95% interval</th><th scope="col">Mean nights</th></tr></thead><tbody><tr><th scope="row">Mobster</th><td>2,000</td><td>26%</td><td>31.65%</td><td>+0 pp</td><td>+0.00 to +0.00 pp</td><td>4.74</td></tr><tr><th scope="row">Roulette: never gamble</th><td>2,000</td><td>26.95%</td><td>31.65%</td><td>+0.95 pp</td><td>+0.52 to +1.38 pp</td><td>4.87</td></tr><tr><th scope="row">Roulette: selective, no shared leaks</th><td>2,000</td><td>27.45%</td><td>31.55%</td><td>+1.45 pp</td><td>+0.71 to +2.19 pp</td><td>4.82</td></tr><tr><th scope="row">Roulette: always, no shared leaks</th><td>2,000</td><td>26.5%</td><td>32.45%</td><td>+0.5 pp</td><td>-1.32 to +2.32 pp</td><td>4.88</td></tr></tbody></table></div>
+              <details><summary>Compare Mafia win rates</summary><ul class="metric-bars" aria-label="Mafia win rates from zero to 100 percent, 7 players · 15% bust scenario"><li>
+            <span>Mobster</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:26.00%"></i></span>
+            <strong>26%</strong>
+          </li><li>
+            <span>Roulette: never gamble</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:26.95%"></i></span>
+            <strong>26.95%</strong>
+          </li><li>
+            <span>Roulette: selective, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:27.45%"></i></span>
+            <strong>27.45%</strong>
+          </li><li>
+            <span>Roulette: always, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:26.50%"></i></span>
+            <strong>26.5%</strong>
+          </li></ul></details>
+              <p class="evidence-note">2026-10-10, seed 20261010. Source: ROULETTE_SMALL_LOBBY_BALANCE.json</p>
+            </div><div data-recorded-group="experiment-2-8">
+              <div class="table-frame" tabindex="0"><table><caption>8 players · 15% bust scenario</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Trials</th><th scope="col">Mafia wins</th><th scope="col">Town wins</th><th scope="col">Δ vs. Mobster</th><th scope="col">95% interval</th><th scope="col">Mean nights</th></tr></thead><tbody><tr><th scope="row">Mobster</th><td>2,000</td><td>51.9%</td><td>27.4%</td><td>+0 pp</td><td>+0.00 to +0.00 pp</td><td>4.66</td></tr><tr><th scope="row">Roulette: never gamble</th><td>2,000</td><td>52.8%</td><td>27.4%</td><td>+0.9 pp</td><td>+0.49 to +1.31 pp</td><td>4.71</td></tr><tr><th scope="row">Roulette: selective, no shared leaks</th><td>2,000</td><td>52.9%</td><td>27.45%</td><td>+1 pp</td><td>+0.41 to +1.59 pp</td><td>4.70</td></tr><tr><th scope="row">Roulette: always, no shared leaks</th><td>2,000</td><td>53.8%</td><td>27%</td><td>+1.9 pp</td><td>-0.05 to +3.85 pp</td><td>4.82</td></tr></tbody></table></div>
+              <details><summary>Compare Mafia win rates</summary><ul class="metric-bars" aria-label="Mafia win rates from zero to 100 percent, 8 players · 15% bust scenario"><li>
+            <span>Mobster</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:51.90%"></i></span>
+            <strong>51.9%</strong>
+          </li><li>
+            <span>Roulette: never gamble</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:52.80%"></i></span>
+            <strong>52.8%</strong>
+          </li><li>
+            <span>Roulette: selective, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:52.90%"></i></span>
+            <strong>52.9%</strong>
+          </li><li>
+            <span>Roulette: always, no shared leaks</span>
+            <span class="metric-track" aria-hidden="true"><i style="--bar-width:53.80%"></i></span>
+            <strong>53.8%</strong>
+          </li></ul></details>
+              <p class="evidence-note">2026-10-10, seed 20261010. Source: ROULETTE_SMALL_LOBBY_BALANCE.json</p>
+            </div></div>
+        </div>
+        <p><a href="../data/roulette-recorded.json">Download the recorded aggregates and provenance</a></p>
+    </section>
+    <section class="manifest-section" id="voyage" aria-labelledby="voyage-title">
+      <h2 id="voyage-title">Voyage History</h2>
+      <p>How can a social deduction game explore balance systematically across interacting roles?</p>
+      <ol class="voyage-list">          <li>
+            <span>Discover</span>
+            <h3><a href="../chartroom/mafiabot.html">Explore role interactions</a></h3>
+            <p>Investigate how combinations of hidden abilities change outcomes across different lobbies.</p>
+          </li>          <li>
+            <span>Investigate</span>
+            <h3><a href="../chartroom/mafiabot.html">Share the night engine</a></h3>
+            <p>Connect the simulator to the production rules so balance tests exercise real interactions.</p>
+          </li>          <li>
+            <span>Build</span>
+            <h3><a href="../chartroom/mafiabot.html">Build simulation around the night engine</a></h3>
+            <p>Use the production night rules alongside modeled daytime decisions to exercise role interactions.</p>
+          </li>          <li>
+            <span>Launch</span>
+            <h3><a href="https://github.com/chentaot1/mafiabot">Keep a public baseline</a></h3>
+            <p>Present the 32-role implementation as the stable public version.</p>
+          </li>          <li>
+            <span>Iterate</span>
+            <h3><a href="../shipyard.html#mafiabot">Revisit Roulette after release</a></h3>
+            <p>The 33-role development experiment is separate from the 32-role public baseline. Playtesting is still needed to assess agency.</p>
+          </li></ol>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a href="../harbor.html#vessel=mafiabot&amp;place=fleet" data-return-chart>Locate this vessel on the chart</a>
+    <a href="../fleet/index.html#mafiabot">The Fleet</a>
+  </footer>
+</body>
+</html>

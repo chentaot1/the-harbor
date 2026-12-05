@@ -1,0 +1,562 @@
+{
+  "experiments": [
+    {
+      "source": "ROULETTE_BALANCE.json",
+      "sourceSha256": "032ea80222af988c0d81d7b655f4d720ce0dc6e3cf18c3159d7fb34725038fde",
+      "date": "2026-10-10",
+      "seed": 20261010,
+      "odds": {
+        "powerful": 25,
+        "basic": 50,
+        "bust": 25
+      },
+      "settings": {
+        "max_days": 20,
+        "lobby_skill": 0.5,
+        "difficulty_layer": true,
+        "realistic_nights": true
+      },
+      "rows": [
+        {
+          "players": 7,
+          "variant": "Mobster",
+          "trials": 2000,
+          "mafia_win_percent": 26.0,
+          "town_win_percent": 31.65,
+          "delta_vs_mobster_pp": 0.0,
+          "delta_95_interval_pp": [
+            0.0,
+            0.0
+          ],
+          "mean_nights": 4.7405
+        },
+        {
+          "players": 7,
+          "variant": "Roulette: never gamble",
+          "trials": 2000,
+          "mafia_win_percent": 26.95,
+          "town_win_percent": 31.65,
+          "delta_vs_mobster_pp": 0.95,
+          "delta_95_interval_pp": [
+            0.524755488633629,
+            1.375244511366371
+          ],
+          "mean_nights": 4.866
+        },
+        {
+          "players": 7,
+          "variant": "Roulette: selective, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 27.45,
+          "town_win_percent": 31.55,
+          "delta_vs_mobster_pp": 1.45,
+          "delta_95_interval_pp": [
+            0.7126660534911354,
+            2.187333946508865
+          ],
+          "mean_nights": 4.817
+        },
+        {
+          "players": 7,
+          "variant": "Roulette: selective, 75% sharing",
+          "trials": 2000,
+          "mafia_win_percent": 27.5,
+          "town_win_percent": 31.5,
+          "delta_vs_mobster_pp": 1.5,
+          "delta_95_interval_pp": [
+            0.7694049791147827,
+            2.230595020885217
+          ],
+          "mean_nights": 4.8195
+        },
+        {
+          "players": 7,
+          "variant": "Roulette: selective, 100% sharing",
+          "trials": 2000,
+          "mafia_win_percent": 27.35,
+          "town_win_percent": 31.6,
+          "delta_vs_mobster_pp": 1.35,
+          "delta_95_interval_pp": [
+            0.5993888819599974,
+            2.1006111180400024
+          ],
+          "mean_nights": 4.819
+        },
+        {
+          "players": 7,
+          "variant": "Roulette: always, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 25.9,
+          "town_win_percent": 33.15,
+          "delta_vs_mobster_pp": -0.1,
+          "delta_95_interval_pp": [
+            -1.9443149245100155,
+            1.7443149245100154
+          ],
+          "mean_nights": 4.946
+        },
+        {
+          "players": 7,
+          "variant": "Roulette: always, 75% sharing",
+          "trials": 2000,
+          "mafia_win_percent": 22.55,
+          "town_win_percent": 35.75,
+          "delta_vs_mobster_pp": -3.45,
+          "delta_95_interval_pp": [
+            -5.332018244953318,
+            -1.567981755046682
+          ],
+          "mean_nights": 4.8725
+        },
+        {
+          "players": 7,
+          "variant": "Roulette: always, 100% sharing",
+          "trials": 2000,
+          "mafia_win_percent": 21.2,
+          "town_win_percent": 37.25,
+          "delta_vs_mobster_pp": -4.8,
+          "delta_95_interval_pp": [
+            -6.699228343867866,
+            -2.9007716561321346
+          ],
+          "mean_nights": 4.8275
+        },
+        {
+          "players": 10,
+          "variant": "Mobster",
+          "trials": 2000,
+          "mafia_win_percent": 49.6,
+          "town_win_percent": 13.1,
+          "delta_vs_mobster_pp": 0.0,
+          "delta_95_interval_pp": [
+            0.0,
+            0.0
+          ],
+          "mean_nights": 5.9855
+        },
+        {
+          "players": 10,
+          "variant": "Roulette: never gamble",
+          "trials": 2000,
+          "mafia_win_percent": 50.85,
+          "town_win_percent": 13.1,
+          "delta_vs_mobster_pp": 1.25,
+          "delta_95_interval_pp": [
+            0.7629503529625141,
+            1.7370496470374859
+          ],
+          "mean_nights": 6.076
+        },
+        {
+          "players": 10,
+          "variant": "Roulette: selective, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 51.7,
+          "town_win_percent": 12.7,
+          "delta_vs_mobster_pp": 2.1,
+          "delta_95_interval_pp": [
+            1.2171370460271038,
+            2.9828629539728966
+          ],
+          "mean_nights": 6.0175
+        },
+        {
+          "players": 10,
+          "variant": "Roulette: selective, 75% sharing",
+          "trials": 2000,
+          "mafia_win_percent": 51.55,
+          "town_win_percent": 12.8,
+          "delta_vs_mobster_pp": 1.95,
+          "delta_95_interval_pp": [
+            1.0829428784526287,
+            2.8170571215473714
+          ],
+          "mean_nights": 6.017
+        },
+        {
+          "players": 10,
+          "variant": "Roulette: selective, 100% sharing",
+          "trials": 2000,
+          "mafia_win_percent": 51.65,
+          "town_win_percent": 12.8,
+          "delta_vs_mobster_pp": 2.05,
+          "delta_95_interval_pp": [
+            1.1723685531624113,
+            2.9276314468375886
+          ],
+          "mean_nights": 6.0115
+        },
+        {
+          "players": 10,
+          "variant": "Roulette: always, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 50.8,
+          "town_win_percent": 12.8,
+          "delta_vs_mobster_pp": 1.2,
+          "delta_95_interval_pp": [
+            -0.7548751408742717,
+            3.154875140874272
+          ],
+          "mean_nights": 6.2195
+        },
+        {
+          "players": 10,
+          "variant": "Roulette: always, 75% sharing",
+          "trials": 2000,
+          "mafia_win_percent": 48.75,
+          "town_win_percent": 14.25,
+          "delta_vs_mobster_pp": -0.85,
+          "delta_95_interval_pp": [
+            -2.8027690276726838,
+            1.1027690276726836
+          ],
+          "mean_nights": 6.167
+        },
+        {
+          "players": 10,
+          "variant": "Roulette: always, 100% sharing",
+          "trials": 2000,
+          "mafia_win_percent": 48.25,
+          "town_win_percent": 14.65,
+          "delta_vs_mobster_pp": -1.35,
+          "delta_95_interval_pp": [
+            -3.302227686124043,
+            0.6022276861240428
+          ],
+          "mean_nights": 6.171
+        },
+        {
+          "players": 15,
+          "variant": "Mobster",
+          "trials": 2000,
+          "mafia_win_percent": 45.2,
+          "town_win_percent": 21.15,
+          "delta_vs_mobster_pp": 0.0,
+          "delta_95_interval_pp": [
+            0.0,
+            0.0
+          ],
+          "mean_nights": 9.1615
+        },
+        {
+          "players": 15,
+          "variant": "Roulette: never gamble",
+          "trials": 2000,
+          "mafia_win_percent": 45.8,
+          "town_win_percent": 21.15,
+          "delta_vs_mobster_pp": 0.6,
+          "delta_95_interval_pp": [
+            0.26145337262135554,
+            0.9385466273786445
+          ],
+          "mean_nights": 9.1995
+        },
+        {
+          "players": 15,
+          "variant": "Roulette: selective, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 46.8,
+          "town_win_percent": 20.75,
+          "delta_vs_mobster_pp": 1.6,
+          "delta_95_interval_pp": [
+            0.6727067948355429,
+            2.527293205164457
+          ],
+          "mean_nights": 9.1455
+        },
+        {
+          "players": 15,
+          "variant": "Roulette: selective, 75% sharing",
+          "trials": 2000,
+          "mafia_win_percent": 46.75,
+          "town_win_percent": 20.85,
+          "delta_vs_mobster_pp": 1.55,
+          "delta_95_interval_pp": [
+            0.6173777988461552,
+            2.482622201153845
+          ],
+          "mean_nights": 9.1455
+        },
+        {
+          "players": 15,
+          "variant": "Roulette: selective, 100% sharing",
+          "trials": 2000,
+          "mafia_win_percent": 46.6,
+          "town_win_percent": 21.0,
+          "delta_vs_mobster_pp": 1.4,
+          "delta_95_interval_pp": [
+            0.47208527068892997,
+            2.32791472931107
+          ],
+          "mean_nights": 9.1435
+        },
+        {
+          "players": 15,
+          "variant": "Roulette: always, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 43.35,
+          "town_win_percent": 23.0,
+          "delta_vs_mobster_pp": -1.85,
+          "delta_95_interval_pp": [
+            -4.2517315043754484,
+            0.5517315043754485
+          ],
+          "mean_nights": 9.4595
+        },
+        {
+          "players": 15,
+          "variant": "Roulette: always, 75% sharing",
+          "trials": 2000,
+          "mafia_win_percent": 41.7,
+          "town_win_percent": 24.25,
+          "delta_vs_mobster_pp": -3.5,
+          "delta_95_interval_pp": [
+            -5.9241007264893275,
+            -1.0758992735106734
+          ],
+          "mean_nights": 9.3885
+        },
+        {
+          "players": 15,
+          "variant": "Roulette: always, 100% sharing",
+          "trials": 2000,
+          "mafia_win_percent": 40.85,
+          "town_win_percent": 24.75,
+          "delta_vs_mobster_pp": -4.35,
+          "delta_95_interval_pp": [
+            -6.75752564926647,
+            -1.9424743507335294
+          ],
+          "mean_nights": 9.438
+        }
+      ]
+    },
+    {
+      "source": "ROULETTE_SMALL_LOBBY_BALANCE.json",
+      "sourceSha256": "9d99c913bb74bc1a8444db84ea6e35d46b50dd93dd1d4d344e46a647a7736753",
+      "date": "2026-10-10",
+      "seed": 20261010,
+      "odds": {
+        "powerful": 25,
+        "basic": 60,
+        "bust": 15
+      },
+      "settings": {
+        "max_days": 20,
+        "lobby_skill": 0.5,
+        "difficulty_layer": true,
+        "realistic_nights": true
+      },
+      "rows": [
+        {
+          "players": 5,
+          "variant": "Mobster",
+          "trials": 2000,
+          "mafia_win_percent": 53.5,
+          "town_win_percent": 41.5,
+          "delta_vs_mobster_pp": 0.0,
+          "delta_95_interval_pp": [
+            0.0,
+            0.0
+          ],
+          "mean_nights": 2.745
+        },
+        {
+          "players": 5,
+          "variant": "Roulette: never gamble",
+          "trials": 2000,
+          "mafia_win_percent": 53.5,
+          "town_win_percent": 41.5,
+          "delta_vs_mobster_pp": 0.0,
+          "delta_95_interval_pp": [
+            0.0,
+            0.0
+          ],
+          "mean_nights": 2.745
+        },
+        {
+          "players": 5,
+          "variant": "Roulette: selective, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 53.5,
+          "town_win_percent": 41.5,
+          "delta_vs_mobster_pp": 0.0,
+          "delta_95_interval_pp": [
+            0.0,
+            0.0
+          ],
+          "mean_nights": 2.745
+        },
+        {
+          "players": 5,
+          "variant": "Roulette: always, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 51.1,
+          "town_win_percent": 43.65,
+          "delta_vs_mobster_pp": -2.4,
+          "delta_95_interval_pp": [
+            -4.117102912817576,
+            -0.6828970871824241
+          ],
+          "mean_nights": 2.846
+        },
+        {
+          "players": 6,
+          "variant": "Mobster",
+          "trials": 2000,
+          "mafia_win_percent": 39.3,
+          "town_win_percent": 38.5,
+          "delta_vs_mobster_pp": 0.0,
+          "delta_95_interval_pp": [
+            0.0,
+            0.0
+          ],
+          "mean_nights": 3.612
+        },
+        {
+          "players": 6,
+          "variant": "Roulette: never gamble",
+          "trials": 2000,
+          "mafia_win_percent": 40.05,
+          "town_win_percent": 38.5,
+          "delta_vs_mobster_pp": 0.75,
+          "delta_95_interval_pp": [
+            0.3717790651778132,
+            1.1282209348221868
+          ],
+          "mean_nights": 3.683
+        },
+        {
+          "players": 6,
+          "variant": "Roulette: selective, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 40.15,
+          "town_win_percent": 38.75,
+          "delta_vs_mobster_pp": 0.85,
+          "delta_95_interval_pp": [
+            0.3054961301954632,
+            1.3945038698045369
+          ],
+          "mean_nights": 3.663
+        },
+        {
+          "players": 6,
+          "variant": "Roulette: always, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 37.9,
+          "town_win_percent": 40.65,
+          "delta_vs_mobster_pp": -1.4,
+          "delta_95_interval_pp": [
+            -3.2380784798939146,
+            0.4380784798939148
+          ],
+          "mean_nights": 3.727
+        },
+        {
+          "players": 7,
+          "variant": "Mobster",
+          "trials": 2000,
+          "mafia_win_percent": 26.0,
+          "town_win_percent": 31.65,
+          "delta_vs_mobster_pp": 0.0,
+          "delta_95_interval_pp": [
+            0.0,
+            0.0
+          ],
+          "mean_nights": 4.7405
+        },
+        {
+          "players": 7,
+          "variant": "Roulette: never gamble",
+          "trials": 2000,
+          "mafia_win_percent": 26.95,
+          "town_win_percent": 31.65,
+          "delta_vs_mobster_pp": 0.95,
+          "delta_95_interval_pp": [
+            0.524755488633629,
+            1.375244511366371
+          ],
+          "mean_nights": 4.866
+        },
+        {
+          "players": 7,
+          "variant": "Roulette: selective, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 27.45,
+          "town_win_percent": 31.55,
+          "delta_vs_mobster_pp": 1.45,
+          "delta_95_interval_pp": [
+            0.7126660534911354,
+            2.187333946508865
+          ],
+          "mean_nights": 4.817
+        },
+        {
+          "players": 7,
+          "variant": "Roulette: always, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 26.5,
+          "town_win_percent": 32.45,
+          "delta_vs_mobster_pp": 0.5,
+          "delta_95_interval_pp": [
+            -1.3179516699123408,
+            2.317951669912341
+          ],
+          "mean_nights": 4.8755
+        },
+        {
+          "players": 8,
+          "variant": "Mobster",
+          "trials": 2000,
+          "mafia_win_percent": 51.9,
+          "town_win_percent": 27.4,
+          "delta_vs_mobster_pp": 0.0,
+          "delta_95_interval_pp": [
+            0.0,
+            0.0
+          ],
+          "mean_nights": 4.658
+        },
+        {
+          "players": 8,
+          "variant": "Roulette: never gamble",
+          "trials": 2000,
+          "mafia_win_percent": 52.8,
+          "town_win_percent": 27.4,
+          "delta_vs_mobster_pp": 0.9,
+          "delta_95_interval_pp": [
+            0.4859929313085786,
+            1.3140070686914214
+          ],
+          "mean_nights": 4.7105
+        },
+        {
+          "players": 8,
+          "variant": "Roulette: selective, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 52.9,
+          "town_win_percent": 27.45,
+          "delta_vs_mobster_pp": 1.0,
+          "delta_95_interval_pp": [
+            0.4134889620827249,
+            1.586511037917275
+          ],
+          "mean_nights": 4.702
+        },
+        {
+          "players": 8,
+          "variant": "Roulette: always, no shared leaks",
+          "trials": 2000,
+          "mafia_win_percent": 53.8,
+          "town_win_percent": 27.0,
+          "delta_vs_mobster_pp": 1.9,
+          "delta_95_interval_pp": [
+            -0.048884036184104404,
+            3.848884036184104
+          ],
+          "mean_nights": 4.816
+        }
+      ]
+    }
+  ]
+}
