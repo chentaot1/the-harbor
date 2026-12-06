@@ -194,7 +194,6 @@
 .profile-name > p { color: var(--ports-profile-name-ink); font-size: 1.3rem; }
 .profile-name nav, .origin-ledger a { font: 500 1rem/1.25 var(--ui); }
 .profile-name nav { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 20px; }
-.profile-name nav a[href^="mailto:"] { overflow-wrap: anywhere; }
 .profile-ledger { margin: 0; border-block: 1px solid var(--ports-profile-ledger-edge); }
 .profile-ledger > div { padding: 14px 0; border-bottom: 1px solid var(--ports-profile-ledger-rule); }
 .profile-ledger > div:last-child { border: 0; }
