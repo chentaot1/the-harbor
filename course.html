@@ -4,6 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#e6dcc5"><meta name="description" content="Choose an interest and start with a project that matches it."><title>Chart your course · The Harbor</title>
   <link rel="stylesheet" href="harbor.css"><link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="course.css">
+  <script src="scripts/chart-return.js" defer></script>
   <script src="scripts/course.js" defer></script>
 </head>
 <body class="course-page">
@@ -11,10 +12,12 @@
   <header class="harbor-ribbon">
     <div class="ribbon-inner">
       <a class="harbor-wordmark" href="index.html" aria-label="The Harbor home">The Harbor</a>
-      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="harbor.html" data-return-chart>Harbor Chart</a><a href="lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="chartroom/index.html" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="fleet/index.html" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="harbor.html" data-return-chart>Harbor Chart</a><a href="lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="chartroom/index.html" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">In development</a><a href="fleet/index.html#directory">Projects</a></nav>
       <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="harbor.html" data-return-chart>Chart</a><a href="fleet/index.html#directory">Projects</a></nav>
       <details class="ribbon-menu"><summary>Navigation</summary>
-        <nav aria-label="Harbor navigation"><a href="harbor.html" data-return-chart>Harbor Chart</a><a href="lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="chartroom/index.html" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="fleet/index.html" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+        <div class="ribbon-popover">
+          <nav aria-label="Harbor navigation"><a href="lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="chartroom/index.html" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">In development</a></nav>
+        </div>
       </details>
     </div>
   </header>
@@ -34,7 +37,7 @@
             <h2>Anchor</h2>
             <div class="suggestion-actions">
               <a href="chartroom/anchor.html" class="course-board">Explore Anchor</a>
-              <a href="harbor.html#vessel=anchor" data-trace-voyage>Trace its voyage</a>
+              <a href="harbor.html#vessel=anchor" data-trace-voyage>Find on chart</a>
             </div>
             <p>An offline-first planner for task capture, prioritization, and focus sessions.</p>
             <p>The design asks how local AI can turn a messy task capture into a next step you can act on.</p>
@@ -48,7 +51,7 @@
             <h2>Anchor</h2>
             <div class="suggestion-actions">
               <a href="chartroom/anchor.html" class="course-board">Explore Anchor</a>
-              <a href="harbor.html#vessel=anchor" data-trace-voyage>Trace its voyage</a>
+              <a href="harbor.html#vessel=anchor" data-trace-voyage>Find on chart</a>
             </div>
             <p>An offline-first planner for task capture, prioritization, and focus sessions.</p>
             <p>The design asks how local AI can turn a messy task capture into a next step you can act on.</p>
@@ -58,7 +61,7 @@
             <h2>Agentic Dip-Buy</h2>
             <div class="suggestion-actions">
               <a href="chartroom/agentic-dip-buy.html" class="course-board">Explore Agentic Dip-Buy</a>
-              <a href="harbor.html#vessel=agentic-dip-buy" data-trace-voyage>Trace its voyage</a>
+              <a href="harbor.html#vessel=agentic-dip-buy" data-trace-voyage>Find on chart</a>
             </div>
             <p>A system for equity research, screening, execution safeguards, and position monitoring.</p>
             <p>It shows how screening rules and execution safeguards constrain automated trading decisions.</p>
@@ -68,7 +71,7 @@
             <h2>MafiaBot</h2>
             <div class="suggestion-actions">
               <a href="chartroom/mafiabot.html" class="course-board">Explore MafiaBot</a>
-              <a href="harbor.html#vessel=mafiabot" data-trace-voyage>Trace its voyage</a>
+              <a href="harbor.html#vessel=mafiabot" data-trace-voyage>Find on chart</a>
             </div>
             <p>A social deduction game with a shared night-resolution engine for play and balance experiments.</p>
             <p>Its role interactions make it possible to ask how a rule change alters the balance of a social deduction game.</p>
@@ -78,7 +81,7 @@
             <h2>StudyBot</h2>
             <div class="suggestion-actions">
               <a href="chartroom/studybot.html" class="course-board">Explore StudyBot</a>
-              <a href="harbor.html#vessel=studybot" data-trace-voyage>Trace its voyage</a>
+              <a href="harbor.html#vessel=studybot" data-trace-voyage>Find on chart</a>
             </div>
             <p>A study tracker with solo and group timers, planning, and shared progression.</p>
             <p>Its study sessions, goals, and shared rewards show how a design can encourage different study habits.</p>
@@ -88,7 +91,7 @@
             <h2>TranslateOffline-ja</h2>
             <div class="suggestion-actions">
               <a href="chartroom/translateoffline-ja.html" class="course-board">Explore TranslateOffline-ja</a>
-              <a href="harbor.html#vessel=translateoffline-ja" data-trace-voyage>Trace its voyage</a>
+              <a href="harbor.html#vessel=translateoffline-ja" data-trace-voyage>Find on chart</a>
             </div>
             <p>Japanese manga OCR and translation that run on-device and display results over the reader.</p>
             <p>A Japanese reading overlay makes OCR speed and accuracy visible trade-offs on a phone.</p>

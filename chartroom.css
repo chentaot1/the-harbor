@@ -241,21 +241,19 @@
 }
 
 .case-footer a { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; min-height: 44px; }
-.case-next-label { color: var(--muted); }
 .case-references { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 8px; font-size: .9rem; }
 
 @media (max-width: 830px) {
   .case-wrap { width: min(780px, calc(100% - 40px)); }
   .case-layout {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "proof" "outline" "body";
+    grid-template-areas: "proof" "body";
     gap: 22px;
     padding-top: 22px;
   }
-  .case-outline { position: static; }
+  .case-outline { display: none; }
   .case-hero { padding-block: 27px 24px; }
   .case-hero .case-summary { margin-block: 16px 12px; }
-  .case-outline a, .case-outline summary { min-height: 44px; }
   .decision-section:first-child { padding-top: 0; }
 }
 

@@ -16,10 +16,13 @@
   <header class="harbor-ribbon">
     <div class="ribbon-inner">
       <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
-      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=anchor&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#anchor" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#anchor" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#anchor" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#anchor" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=anchor&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#anchor" data-voyage-project="anchor" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#anchor" data-voyage-project="anchor" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html#anchor" data-voyage-project="anchor" data-ribbon-port title="Unpublished projects and experiments.">In development</a><a href="../fleet/index.html#directory">Projects</a></nav>
       <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=anchor&amp;place=chartroom" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
-      <details class="ribbon-menu"><summary>Navigation</summary>
-        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=anchor&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#anchor" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#anchor" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#anchor" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#anchor" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      <details class="ribbon-menu"><summary>In this case</summary>
+        <div class="ribbon-popover">
+          <nav class="ribbon-sections" aria-label="In this case"><a href="#i-designed-anchor-to-take-people-from-brain-dump-to-focus" data-page-section>From brain dump to Focus</a><a href="#judge-ai-help-by-whether-it-leads-to-an-action" data-page-section>Useful Captain steps</a><a href="#build-school-planning-as-a-mode-within-the-same-app" data-page-section>Student mode</a><a href="#what-id-test-next" data-page-section>What I’d test next</a></nav>
+          <nav aria-label="Harbor navigation"><a href="../lighthouse.html#anchor" data-voyage-project="anchor" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#anchor" data-voyage-project="anchor" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html#anchor" data-voyage-project="anchor" data-ribbon-port title="Unpublished projects and experiments.">In development</a></nav>
+        </div>
       </details>
     </div>
   </header>
@@ -36,8 +39,8 @@
         
         <nav class="case-quick" aria-label="Open the project">
           <a href="#anchor-workflow" class="case-proof-action">See the workflow</a>
-          <a href="../fleet/anchor.html">Project details</a>
-          <a href="../fleet/anchor.html#sea-trials">Exhibit and evidence</a>
+          <a href="../fleet/anchor.html" data-voyage-project="anchor">Project details</a>
+          <a href="../fleet/anchor.html#sea-trials" data-voyage-project="anchor">Demos and evidence</a>
         </nav>
         </div>
       </div>
@@ -104,16 +107,16 @@
     </div>
     <aside class="case-voyage shell" aria-label="Related project stages">
       <span>Anchor across the harbor</span>
-      <a href="../lighthouse.html#anchor">Project origins</a>
-      <a href="../shipyard.html#anchor">Build record</a>
-      <a href="../fleet/anchor.html">Ship Manifest</a>
-      <a href="../fleet/anchor.html#sea-trials">Exhibit and evidence</a>
+      <a href="../lighthouse.html#anchor" data-voyage-project="anchor">Project origins</a>
+      <a href="../shipyard.html#anchor" data-voyage-project="anchor">Development notes</a>
+      <a href="../fleet/anchor.html" data-voyage-project="anchor">Project details</a>
+      <a href="../fleet/anchor.html#sea-trials" data-voyage-project="anchor">Demos and evidence</a>
       <a href="../harbor.html#vessel=anchor&amp;place=chartroom" data-return-chart>Locate on the chart</a>
     </aside>
   </main>
   <footer class="case-wrap case-footer">
-    <a href="../chartroom/index.html">All case studies</a>
-    <a href="dead-broke.html"><span class="case-next-label">Next case</span> DEAD BROKE</a>
+    <a href="index.html">All case studies</a>
+    <a href="dead-broke.html" class="case-next-link">Next case · DEAD BROKE</a>
     <a href="https://github.com/chentaot1/Anchor">Source code</a>
     <a href="../lighthouse.html#contact">Contact</a>
   </footer>

@@ -18,10 +18,13 @@
   <header class="harbor-ribbon">
     <div class="ribbon-inner">
       <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
-      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=mafiabot&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#mafiabot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#mafiabot" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#mafiabot" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#mafiabot" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
-      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=mafiabot&amp;place=fleet" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
-      <details class="ribbon-menu"><summary>Navigation</summary>
-        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=mafiabot&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#mafiabot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#mafiabot" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#mafiabot" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#mafiabot" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=mafiabot&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#mafiabot" data-voyage-project="mafiabot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#mafiabot" data-voyage-project="mafiabot" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html#mafiabot" data-voyage-project="mafiabot" data-ribbon-port title="Unpublished projects and experiments.">In development</a><a href="../fleet/index.html#directory" aria-current="page">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=mafiabot&amp;place=fleet" data-return-chart>Chart</a><a href="../fleet/index.html#directory" aria-current="page">Projects</a></nav>
+      <details class="ribbon-menu"><summary>On this page</summary>
+        <div class="ribbon-popover">
+          <nav class="ribbon-sections" aria-label="On this page"><a href="#architecture" data-page-section>Architecture</a><a href="#sea-trials" data-page-section>Simulation lab</a><a href="#voyage" data-page-section>Project history</a></nav>
+          <nav aria-label="Harbor navigation"><a href="../lighthouse.html#mafiabot" data-voyage-project="mafiabot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#mafiabot" data-voyage-project="mafiabot" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html#mafiabot" data-voyage-project="mafiabot" data-ribbon-port title="Unpublished projects and experiments.">In development</a></nav>
+        </div>
       </details>
     </div>
   </header>
@@ -31,24 +34,22 @@
       <h1>MafiaBot</h1>
       <p>A social deduction game with a shared night-resolution engine for play and balance experiments.</p>
       <p class="project-state">Night schooner · A dark two-masted schooner.</p>
-      <div class="project-links"><a href="../chartroom/mafiabot.html">Product decisions</a> <a href="https://github.com/chentaot1/mafiabot/blob/main/docs/SIMULATION.md">Simulation guide</a> <a href="https://github.com/chentaot1/mafiabot">Source code</a></div>
+      <div class="project-links"><a href="../chartroom/mafiabot.html" data-voyage-project="mafiabot">Read the case study</a> <a href="https://github.com/chentaot1/mafiabot/blob/main/docs/SIMULATION.md" data-voyage-project="mafiabot">Simulation guide</a> <a href="https://github.com/chentaot1/mafiabot" data-voyage-project="mafiabot">Source code</a></div>
       <nav class="context-trail" aria-label="Related stages">
-        <a href="../lighthouse.html#mafiabot">Project origins</a>
-        <a href="../shipyard.html#mafiabot">Build and iteration</a>
-        <a href="../harbor.html#vessel=mafiabot">Show voyage on the chart</a>
+        <a href="../lighthouse.html#mafiabot" data-voyage-project="mafiabot">Project origins</a>
+        <a href="../shipyard.html#mafiabot" data-voyage-project="mafiabot">Development notes</a>
+        <a href="../harbor.html#vessel=mafiabot" data-return-chart>Find on chart</a>
       </nav>
-      <nav class="manifest-outline" aria-label="Manifest sections">
-        <a href="#architecture">Architecture</a><a href="#sea-trials">Evidence</a><a href="#voyage">Voyage History</a>
-      </nav>
+      <nav class="manifest-outline" aria-label="Project sections"><a href="#architecture">Architecture</a><a href="#sea-trials">Simulation lab</a><a href="#voyage">Project history</a></nav>
     </header>
     
-    <section class="manifest-section" id="architecture" aria-labelledby="architecture-title">
+    <section class="manifest-section" id="architecture" tabindex="-1" aria-labelledby="architecture-title">
       <h2 id="architecture-title">System architecture</h2>
       <p>Modeled decisions feed daytime voting and the shared night-resolution engine. The simulator aggregates outcomes across repeated runs. Daytime behavior remains a model of play.</p>
       <img class="architecture-figure" src="../assets/diagrams/mafiabot-architecture.svg" width="502" height="733" alt="" loading="lazy">
       <p><a href="../assets/diagrams/mafiabot-architecture.mmd">View Mermaid source</a></p>
     </section>
-    <section class="manifest-section" id="sea-trials" aria-labelledby="evidence-title">
+    <section class="manifest-section" id="sea-trials" tabindex="-1" aria-labelledby="evidence-title">
       <h2 id="evidence-title">MafiaBot simulation evidence</h2>
       <p class="project-state">Public simulation engine and recorded Roulette experiments</p>
       <h3>Run the public simulation engine</h3>
@@ -264,35 +265,35 @@
         </div>
         <p><a href="../data/roulette-recorded.json">Download the recorded aggregates and provenance</a></p>
     </section>
-    <section class="manifest-section" id="voyage" aria-labelledby="voyage-title">
-      <h2 id="voyage-title">Voyage History</h2>
+    <section class="manifest-section" id="voyage" tabindex="-1" aria-labelledby="voyage-title">
+      <h2 id="voyage-title">Project history</h2>
       <p>How can a social deduction game explore balance systematically across interacting roles?</p>
       <ol class="voyage-list">          <li>
             <span>Discover</span>
-            <h3><a href="../chartroom/mafiabot.html">Explore role interactions</a></h3>
+            <h3><a href="../chartroom/mafiabot.html" data-voyage-project="mafiabot">Explore role interactions</a></h3>
             <p>Investigate how combinations of hidden abilities change outcomes across different lobbies.</p>
           </li>          <li>
             <span>Investigate</span>
-            <h3><a href="../chartroom/mafiabot.html">Share the night engine</a></h3>
+            <h3><a href="../chartroom/mafiabot.html" data-voyage-project="mafiabot">Share the night engine</a></h3>
             <p>Connect the simulator to the production rules so balance tests exercise real interactions.</p>
           </li>          <li>
             <span>Build</span>
-            <h3><a href="../chartroom/mafiabot.html">Build simulation around the night engine</a></h3>
+            <h3><a href="../chartroom/mafiabot.html" data-voyage-project="mafiabot">Build simulation around the night engine</a></h3>
             <p>Use the production night rules alongside modeled daytime decisions to exercise role interactions.</p>
           </li>          <li>
             <span>Launch</span>
-            <h3><a href="https://github.com/chentaot1/mafiabot">Keep a public baseline</a></h3>
+            <h3><a href="https://github.com/chentaot1/mafiabot" data-voyage-project="mafiabot">Keep a public baseline</a></h3>
             <p>Present the 32-role implementation as the stable public version.</p>
           </li>          <li>
             <span>Iterate</span>
-            <h3><a href="../shipyard.html#mafiabot">Revisit Roulette after release</a></h3>
+            <h3><a href="../shipyard.html#mafiabot" data-voyage-project="mafiabot">Revisit Roulette after release</a></h3>
             <p>The 33-role development experiment is separate from the 32-role public baseline. Playtesting is still needed to assess agency.</p>
           </li></ol>
     </section>
   </main>
   <footer class="site-footer shell">
-    <a href="../harbor.html#vessel=mafiabot&amp;place=fleet" data-return-chart>Locate this vessel on the chart</a>
-    <a href="../fleet/index.html#mafiabot">The Fleet</a>
+    <a href="../harbor.html#vessel=mafiabot&amp;place=fleet" data-return-chart>Find on chart</a>
+    <a href="../fleet/index.html#directory">All projects</a>
   </footer>
 </body>
 </html>

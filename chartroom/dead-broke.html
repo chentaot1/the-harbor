@@ -11,10 +11,13 @@
   <header class="harbor-ribbon">
     <div class="ribbon-inner">
       <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
-      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=dead-broke&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#dead-broke" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#dead-broke" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#dead-broke" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#directory" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=dead-broke&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#dead-broke" data-voyage-project="dead-broke" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#dead-broke" data-voyage-project="dead-broke" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html#dead-broke" data-voyage-project="dead-broke" data-ribbon-port title="Unpublished projects and experiments.">In development</a><a href="../fleet/index.html#directory">Projects</a></nav>
       <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=dead-broke&amp;place=chartroom" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
-      <details class="ribbon-menu"><summary>Navigation</summary>
-        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=dead-broke&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#dead-broke" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#dead-broke" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#dead-broke" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#directory" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      <details class="ribbon-menu"><summary>In this case</summary>
+        <div class="ribbon-popover">
+          <nav class="ribbon-sections" aria-label="In this case"><a href="#dead-broke-age-wages" data-page-section>When clicking faster paid more</a><a href="#dead-broke-civic-clock" data-page-section>Separate aging from wages</a><a href="#dead-broke-results" data-page-section>Simulation evidence</a></nav>
+          <nav aria-label="Harbor navigation"><a href="../lighthouse.html#dead-broke" data-voyage-project="dead-broke" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#dead-broke" data-voyage-project="dead-broke" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html#dead-broke" data-voyage-project="dead-broke" data-ribbon-port title="Unpublished projects and experiments.">In development</a></nav>
+        </div>
       </details>
     </div>
   </header>
@@ -26,7 +29,7 @@
       <p class="lead">A resident’s life should move at their own pace. Their city still needs to run on a clock everyone can share.</p>
       <p class="dead-broke-role">I led DEAD BROKE&#x27;s product and systems design, making the major decisions that shaped its economy, progression, multiplayer interactions, and interface through an AI-assisted development workflow.</p>
       <nav class="case-links case-quick dead-broke-quick" aria-label="Open project evidence">
-        <a class="case-proof-action" href="../shipyard.html#market-day">See the Market Day walkthrough</a>
+        <a class="case-proof-action" href="../shipyard.html#market-day" data-voyage-project="dead-broke">See the Market Day walkthrough</a>
         <a href="#dead-broke-results">Read the simulation evidence</a>
       </nav>
       <dl class="case-summary">
@@ -37,7 +40,7 @@
     </header>
     <div class="case-wrap dead-broke-layout">
     <article class="case-body dead-broke-case">
-      <section>
+      <section id="dead-broke-age-wages" tabindex="-1">
         <h2>When clicking faster paid more</h2>
         <p>DEAD BROKE, developed internally as HUSTLE, combines individual life progression with a shared city for up to 15 residents. An early proposal paid wages each time players pressed Age Up. For the same job and the same amount of city time, someone taking more personal turns earned more. Reading a decision carefully could leave less money for essentials.</p>
         <table>
@@ -47,12 +50,12 @@
         </table>
         <p>The model assumed 4,900 Cash in essential costs and a flat 10% tax. The figures describe the historical proposal.</p>
       </section>
-      <section>
+      <section id="dead-broke-civic-clock" tabindex="-1">
         <h2>Make the city independent of personal aging</h2>
         <p>I compared age-triggered pay with a shared wage clock, then explored 216 candidate economic configurations. Civic pay improved modeled employee affordability, while modeled cart-operator shortfalls held at 94.3% when wage timing was the only change. Business margins needed their own investigation.</p>
         <p>The implemented design preserves Age Up for personal decisions and action points. The city follows seven-minute editions. Wages accrue over eligible connected time in a job, and active employment time also feeds tenure. The later development build delivers accrued wages in one-minute packets during eligible play so a resident can see earnings before the next city edition.</p>
       </section>
-      <section id="dead-broke-results">
+      <section id="dead-broke-results" tabindex="-1">
         <h2>What the simulations could establish</h2>
         <p>Two historical production-backed experiments completed 276 synthetic episodes and evaluated 1,064,884 command and clock transitions. The second experiment used 13 scripted behavioral archetypes. Evaluated transitions include hypothetical branches. They measure search and simulation activity.</p>
         <p>The agents exposed consequences and viable strategies under declared rules. Human attention, negotiation, and whether a first-time player discovers and cares about those consequences remain open. The historical V4.2 blueprint and economy review capture proposed rules. The packaged V3.14.6 build and its scenario tests show the implemented behavior described here.</p>
@@ -66,8 +69,8 @@
         <dt>Implemented build</dt><dd>V3.14.6 development and test places, including the Market Day and payroll scenarios.</dd>
       </dl>
       <nav aria-label="Related DEAD BROKE stages">
-      <a href="../shipyard.html#market-day">View the Market Day walkthrough</a>
-      <a href="../shipyard.html#dead-broke-playtest">Read the open playtest question</a>
+      <a href="../shipyard.html#market-day" data-voyage-project="dead-broke">View the Market Day walkthrough</a>
+      <a href="../shipyard.html#dead-broke-playtest" data-voyage-project="dead-broke">Read the open playtest question</a>
       <a href="../harbor.html#vessel=dead-broke&amp;place=chartroom" data-return-chart>Return to the Harbor Chart</a>
       </nav>
     </aside>
@@ -75,6 +78,7 @@
   </main>
   <footer class="case-wrap case-footer">
     <a href="index.html">All case studies</a>
+    <a href="translateoffline-ja.html" class="case-next-link">Next case · TranslateOffline-ja</a>
     <a href="../lighthouse.html#contact">Contact</a>
   </footer>
 </body>

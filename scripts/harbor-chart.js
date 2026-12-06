@@ -8,6 +8,7 @@ const status = atlas.querySelector("#chart-status");
 const legend = atlas.querySelector(".legend");
 const viewRecord = atlas.querySelector("[data-view-record]");
 const closePreview = panel.querySelector("[data-clear-chart]");
+const compactChart = matchMedia("(max-width: 760px)");
 const routes = [...atlas.querySelectorAll("[data-route]")];
 const markers = [...atlas.querySelectorAll(".chart-plane [data-place], .chart-plane [data-vessel], .chart-quick a")];
 const placeMarkers = markers.filter(marker => marker.classList.contains("place-marker"));
@@ -58,7 +59,8 @@ function focusRecord() {
   const heading = openHeading();
   if (!heading) return;
   heading.focus({ preventScroll: true });
-  heading.scrollIntoView({ block: "nearest" });
+  if (compactChart.matches) panel.scrollIntoView({ block: "start", behavior: "instant" });
+  else heading.scrollIntoView({ block: "nearest" });
 }
 
 function returnTarget() {
@@ -128,7 +130,7 @@ function render() {
   const heading = openHeading();
   status.textContent = heading ? "Selected " + heading.textContent +
     (activeStep ? ", " + activeStep.firstChild.textContent : "") + "." : "Harbor overview.";
-  if (selected) viewRecord.textContent = vessel ? "View selected project" : "View selected destination";
+  if (selected) viewRecord.textContent = vessel ? "View project preview" : "View destination preview";
   delete document.documentElement.dataset.openingPreview;
 }
 
@@ -141,7 +143,7 @@ function dismiss() {
 
 closePreview.addEventListener("click", dismiss);
 document.addEventListener("keydown", event => {
-  if (event.key !== "Escape" || panel.hidden || document.querySelector(".ribbon-menu[open]")) return;
+  if (event.defaultPrevented || event.key !== "Escape" || panel.hidden || document.querySelector(".ribbon-menu[open]")) return;
   event.preventDefault();
   dismiss();
 });
@@ -163,7 +165,7 @@ atlas.addEventListener("click", event => {
   const hash = chartHash({ vessel: vessel || prior.vessel, place: vessel ? "" : place, stage });
   if (location.hash !== "#" + hash) history.pushState(null, "", "#" + hash);
   render();
-  if (event.detail === 0 || link.closest(".chart-quick")) focusRecord();
+  if (compactChart.matches || event.detail === 0 || link.closest(".chart-quick")) focusRecord();
 });
 
 function restoreHistory() {

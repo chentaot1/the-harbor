@@ -16,10 +16,13 @@
   <header class="harbor-ribbon">
     <div class="ribbon-inner">
       <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
-      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=mafiabot&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#mafiabot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#mafiabot" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#mafiabot" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#mafiabot" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=mafiabot&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#mafiabot" data-voyage-project="mafiabot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#mafiabot" data-voyage-project="mafiabot" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html#mafiabot" data-voyage-project="mafiabot" data-ribbon-port title="Unpublished projects and experiments.">In development</a><a href="../fleet/index.html#directory">Projects</a></nav>
       <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=mafiabot&amp;place=chartroom" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
-      <details class="ribbon-menu"><summary>Navigation</summary>
-        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=mafiabot&amp;place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#mafiabot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#mafiabot" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#mafiabot" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#mafiabot" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      <details class="ribbon-menu"><summary>In this case</summary>
+        <div class="ribbon-popover">
+          <nav class="ribbon-sections" aria-label="In this case"><a href="#i-made-the-simulator-follow-the-same-night-rules-as-the-game" data-page-section>The live night engine</a><a href="#tune-five-player-lobbies-separately" data-page-section>Five-player balance</a><a href="#keep-judgment-private-until-the-verdict-can-be-audited" data-page-section>Private verdict ballots</a><a href="#what-id-test-next" data-page-section>What I’d test next</a></nav>
+          <nav aria-label="Harbor navigation"><a href="../lighthouse.html#mafiabot" data-voyage-project="mafiabot" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#mafiabot" data-voyage-project="mafiabot" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html#mafiabot" data-voyage-project="mafiabot" data-ribbon-port title="Unpublished projects and experiments.">In development</a></nav>
+        </div>
       </details>
     </div>
   </header>
@@ -36,8 +39,8 @@
         
         <nav class="case-quick" aria-label="Open the project">
           <a href="#case-evidence" class="case-proof-action">See the balance comparison</a>
-          <a href="../fleet/mafiabot.html">Project details</a>
-          <a href="../fleet/mafiabot.html#sea-trials">Exhibit and evidence</a>
+          <a href="../fleet/mafiabot.html" data-voyage-project="mafiabot">Project details</a>
+          <a href="../fleet/mafiabot.html#sea-trials" data-voyage-project="mafiabot">Simulation lab</a>
         </nav>
         </div>
       </div>
@@ -100,16 +103,16 @@
     </div>
     <aside class="case-voyage shell" aria-label="Related project stages">
       <span>MafiaBot across the harbor</span>
-      <a href="../lighthouse.html#mafiabot">Project origins</a>
-      <a href="../shipyard.html#mafiabot">Build record</a>
-      <a href="../fleet/mafiabot.html">Ship Manifest</a>
-      <a href="../fleet/mafiabot.html#sea-trials">Exhibit and evidence</a>
+      <a href="../lighthouse.html#mafiabot" data-voyage-project="mafiabot">Project origins</a>
+      <a href="../shipyard.html#mafiabot" data-voyage-project="mafiabot">Development notes</a>
+      <a href="../fleet/mafiabot.html" data-voyage-project="mafiabot">Project details</a>
+      <a href="../fleet/mafiabot.html#sea-trials" data-voyage-project="mafiabot">Simulation lab</a>
       <a href="../harbor.html#vessel=mafiabot&amp;place=chartroom" data-return-chart>Locate on the chart</a>
     </aside>
   </main>
   <footer class="case-wrap case-footer">
-    <a href="../chartroom/index.html">All case studies</a>
-    <a href="studybot.html"><span class="case-next-label">Next case</span> StudyBot</a>
+    <a href="index.html">All case studies</a>
+    <a href="studybot.html" class="case-next-link">Next case · StudyBot</a>
     <a href="https://github.com/chentaot1/mafiabot">Source code</a>
   </footer>
 </body>

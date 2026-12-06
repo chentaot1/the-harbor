@@ -17,10 +17,13 @@
   <header class="harbor-ribbon">
     <div class="ribbon-inner">
       <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
-      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=translateoffline-ja&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#translateoffline-ja" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#translateoffline-ja" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#translateoffline-ja" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#translateoffline-ja" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
-      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=translateoffline-ja&amp;place=fleet" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
-      <details class="ribbon-menu"><summary>Navigation</summary>
-        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=translateoffline-ja&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#translateoffline-ja" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#translateoffline-ja" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#translateoffline-ja" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#translateoffline-ja" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=translateoffline-ja&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#translateoffline-ja" data-voyage-project="translateoffline-ja" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#translateoffline-ja" data-voyage-project="translateoffline-ja" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html#translateoffline-ja" data-voyage-project="translateoffline-ja" data-ribbon-port title="Unpublished projects and experiments.">In development</a><a href="../fleet/index.html#directory" aria-current="page">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=translateoffline-ja&amp;place=fleet" data-return-chart>Chart</a><a href="../fleet/index.html#directory" aria-current="page">Projects</a></nav>
+      <details class="ribbon-menu"><summary>On this page</summary>
+        <div class="ribbon-popover">
+          <nav class="ribbon-sections" aria-label="On this page"><a href="#architecture" data-page-section>Architecture</a><a href="#sea-trials" data-page-section>OCR lab and benchmarks</a><a href="#voyage" data-page-section>Project history</a></nav>
+          <nav aria-label="Harbor navigation"><a href="../lighthouse.html#translateoffline-ja" data-voyage-project="translateoffline-ja" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#translateoffline-ja" data-voyage-project="translateoffline-ja" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html#translateoffline-ja" data-voyage-project="translateoffline-ja" data-ribbon-port title="Unpublished projects and experiments.">In development</a></nav>
+        </div>
       </details>
     </div>
   </header>
@@ -30,24 +33,22 @@
       <h1>TranslateOffline-ja</h1>
       <p>Japanese manga OCR and translation that run on-device and display results over the reader.</p>
       <p class="project-state">Dispatch launch · A narrow, pale motor launch.</p>
-      <div class="project-links"><a href="../chartroom/translateoffline-ja.html">Product decisions</a> <a href="https://github.com/chentaot1/TranslateOffline-ja#readme">Install and setup</a> <a href="https://github.com/chentaot1/TranslateOffline-ja">Source code</a></div>
+      <div class="project-links"><a href="../chartroom/translateoffline-ja.html" data-voyage-project="translateoffline-ja">Read the case study</a> <a href="https://github.com/chentaot1/TranslateOffline-ja#readme" data-voyage-project="translateoffline-ja">Install and setup</a> <a href="https://github.com/chentaot1/TranslateOffline-ja" data-voyage-project="translateoffline-ja">Source code</a></div>
       <nav class="context-trail" aria-label="Related stages">
-        <a href="../lighthouse.html#translateoffline-ja">Project origins</a>
-        <a href="../shipyard.html#translateoffline-ja">Build and iteration</a>
-        <a href="../harbor.html#vessel=translateoffline-ja">Show voyage on the chart</a>
+        <a href="../lighthouse.html#translateoffline-ja" data-voyage-project="translateoffline-ja">Project origins</a>
+        <a href="../shipyard.html#translateoffline-ja" data-voyage-project="translateoffline-ja">Development notes</a>
+        <a href="../harbor.html#vessel=translateoffline-ja" data-return-chart>Find on chart</a>
       </nav>
-      <nav class="manifest-outline" aria-label="Manifest sections">
-        <a href="#architecture">Architecture</a><a href="#sea-trials">Evidence</a><a href="#voyage">Voyage History</a>
-      </nav>
+      <nav class="manifest-outline" aria-label="Project sections"><a href="#architecture">Architecture</a><a href="#sea-trials">OCR lab and benchmarks</a><a href="#voyage">Project history</a></nav>
     </header>
     
-    <section class="manifest-section" id="architecture" aria-labelledby="architecture-title">
+    <section class="manifest-section" id="architecture" tabindex="-1" aria-labelledby="architecture-title">
       <h2 id="architecture-title">System architecture</h2>
       <p>Screen layout and text detectors find regions. The chosen OCR engine recognizes the characters. Dialogue goes through reading order and Fumeto translation, while sound effects follow a separate policy. The overlay returns output to the reader.</p>
       <img class="architecture-figure" src="../assets/diagrams/translation-architecture.svg" width="468" height="714" alt="" loading="lazy">
       <p><a href="../assets/diagrams/translation-architecture.mmd">View Mermaid source</a></p>
     </section>
-    <section class="manifest-section" id="sea-trials" aria-labelledby="evidence-title">
+    <section class="manifest-section" id="sea-trials" tabindex="-1" aria-labelledby="evidence-title">
       <h2 id="evidence-title">TranslateOffline-ja benchmarks and OCR lab</h2>
       <p class="project-state">Recorded OCR comparison and local Fast OCR laboratory</p>
       <h3>Fast or accurate OCR</h3>
@@ -85,35 +86,35 @@
         <p id="nar-status" role="status"></p>
         <output id="nar-result" lang="ja" aria-label="Recognized text" aria-live="polite"></output>
     </section>
-    <section class="manifest-section" id="voyage" aria-labelledby="voyage-title">
-      <h2 id="voyage-title">Voyage History</h2>
+    <section class="manifest-section" id="voyage" tabindex="-1" aria-labelledby="voyage-title">
+      <h2 id="voyage-title">Project history</h2>
       <p>Can translation preserve the reading experience while keeping recognition and translation on-device?</p>
       <ol class="voyage-list">          <li>
             <span>Discover</span>
-            <h3><a href="../chartroom/translateoffline-ja.html">Preserve the reading flow</a></h3>
+            <h3><a href="../chartroom/translateoffline-ja.html" data-voyage-project="translateoffline-ja">Preserve the reading flow</a></h3>
             <p>Use an overlay so translation stays in the reader instead of requiring a separate import workflow.</p>
           </li>          <li>
             <span>Investigate</span>
-            <h3><a href="../chartroom/translateoffline-ja.html">Compare recognition and translation paths</a></h3>
+            <h3><a href="../chartroom/translateoffline-ja.html" data-voyage-project="translateoffline-ja">Compare recognition and translation paths</a></h3>
             <p>Evaluate the response-time and accuracy trade-offs for OCR and choose a specialized translation model.</p>
           </li>          <li>
             <span>Build</span>
-            <h3><a href="../chartroom/translateoffline-ja.html">Route sound effects separately</a></h3>
+            <h3><a href="../chartroom/translateoffline-ja.html" data-voyage-project="translateoffline-ja">Route sound effects separately</a></h3>
             <p>Recognize dialogue and captions while preserving sound effects in the original artwork where appropriate.</p>
           </li>          <li>
             <span>Launch</span>
-            <h3><a href="https://github.com/chentaot1/TranslateOffline-ja">Share the Android implementation</a></h3>
+            <h3><a href="https://github.com/chentaot1/TranslateOffline-ja" data-voyage-project="translateoffline-ja">Share the Android implementation</a></h3>
             <p>Publish the offline pipeline and document its Android permissions and requirements.</p>
           </li>          <li>
             <span>Iterate</span>
-            <h3><a href="../fleet/translateoffline-ja.html#sea-trials">Revisit recognition speed and accuracy</a></h3>
+            <h3><a href="../fleet/translateoffline-ja.html#sea-trials" data-voyage-project="translateoffline-ja">Revisit recognition speed and accuracy</a></h3>
             <p>Compare documented OCR modes and keep mobile capture and translation separate from model timing.</p>
           </li></ol>
     </section>
   </main>
   <footer class="site-footer shell">
-    <a href="../harbor.html#vessel=translateoffline-ja&amp;place=fleet" data-return-chart>Locate this vessel on the chart</a>
-    <a href="../fleet/index.html#translateoffline-ja">The Fleet</a>
+    <a href="../harbor.html#vessel=translateoffline-ja&amp;place=fleet" data-return-chart>Find on chart</a>
+    <a href="../fleet/index.html#directory">All projects</a>
   </footer>
 </body>
 </html>

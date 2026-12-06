@@ -236,16 +236,23 @@
   .chart-panel { padding: 14px; }
   .place-marker { gap: 3px; }
 }
-@media (max-width: 760px) {
+@media (max-width: 830px) {
   .ribbon-inner { min-height: 53px; gap: 0 10px; padding: 2px 0; flex-wrap: wrap; }
   .harbor-ribbon .ribbon-direct { display: none; }
   .harbor-ribbon .ribbon-shortcuts { display:flex; flex-wrap:nowrap; gap:0 8px; margin-left:auto; }
   .harbor-ribbon .ribbon-shortcuts a { min-height:44px; padding-inline:3px; }
   .ribbon-menu { display: block; }
   .ribbon-menu summary { display: list-item; min-height: 44px; white-space: nowrap; padding: 10px 8px; cursor: pointer; color: var(--chart-ink); font: 500 1rem/1.35 var(--ui); }
-  .ribbon-menu nav { position: absolute; top: 100%; right: 3%; left: 3%; padding: 7px 12px; border: 1px solid var(--chart-rule); background: var(--ports-harbor-ribbon-surface); }
+  .ribbon-popover {
+    position: absolute; top: 100%; right: 3%; left: 3%; max-height: 65dvh; overflow-y: auto;
+    padding: 7px 12px; border: 1px solid var(--ports-harbor-ribbon-rule); background: var(--ports-harbor-ribbon-surface);
+  }
+  .ribbon-popover .ribbon-sections { display: grid; border-bottom: 1px solid var(--ports-harbor-ribbon-rule); }
+  .ribbon-popover .ribbon-sections a { white-space: normal; }
   .harbor-ribbon nav { gap: 0 13px; }
   .harbor-ribbon nav a { min-height: 44px; font-size: .92rem; }
+}
+@media (max-width: 760px) {
   .atlas-spread { display: block; }
   .chart-panel { position: static; margin-top: 17px; scroll-margin-top: 125px; }
   .chart-quick { display: block; border-top: 1px solid var(--ports-chart-quick-rule); padding: 3px 8px; }

@@ -17,6 +17,7 @@
       else if (destinations.includes(place)) document.documentElement.dataset.openingPreview = "place";
     })();
   </script>
+  <script src="scripts/chart-return.js" defer></script>
   <script src="scripts/harbor-chart.js" defer></script>
 </head>
 <body class="atlas-page">
@@ -24,10 +25,12 @@
   <header class="harbor-ribbon">
     <div class="ribbon-inner">
       <a class="harbor-wordmark" href="index.html" aria-label="The Harbor home">The Harbor</a>
-      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="harbor.html" aria-current="page" data-return-chart>Harbor Chart</a><a href="lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="chartroom/index.html" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="fleet/index.html" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="harbor.html" aria-current="page" data-return-chart>Harbor Chart</a><a href="lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="chartroom/index.html" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">In development</a><a href="fleet/index.html#directory">Projects</a></nav>
       <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="harbor.html" aria-current="page" data-return-chart>Chart</a><a href="fleet/index.html#directory">Projects</a></nav>
       <details class="ribbon-menu"><summary>Navigation</summary>
-        <nav aria-label="Harbor navigation"><a href="harbor.html" aria-current="page" data-return-chart>Harbor Chart</a><a href="lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="chartroom/index.html" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="fleet/index.html" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+        <div class="ribbon-popover">
+          <nav aria-label="Harbor navigation"><a href="lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="chartroom/index.html" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">In development</a></nav>
+        </div>
       </details>
     </div>
   </header>
@@ -38,8 +41,8 @@
     <div class="chart-layout">
     <nav class="atlas-title chart-tools" aria-label="Explore the portfolio">
       <a href="course.html" data-course-link>Chart your course</a>
-      <a href="#chart-index">Vessels and destinations</a>
-      <a href="#chart-record" data-view-record hidden>View selected project</a>
+      <a href="#chart-index">Project and destination list</a>
+      <a href="#chart-record" data-view-record hidden>View preview</a>
     </nav>
     <figure class="chart-sheet">
       <nav class="chart-plane" aria-label="Harbor Chart landmarks and vessels" aria-describedby="chart-description">
@@ -133,38 +136,38 @@
     <template id="preview-lighthouse"><div class="port-preview">
       <p class="preview-status">Discover</p>
       <h2 tabindex="-1">The Lighthouse</h2><p>About me and where my projects began.</p>
-      <a class="entry-action" href="lighthouse.html" data-enter-place>Enter The Lighthouse</a>
+      <a class="entry-action" href="lighthouse.html" data-enter-place>About and project origins</a>
       
       
-      <details><summary>Records by project</summary><ul><li><a href="lighthouse.html#anchor">Anchor</a></li><li><a href="lighthouse.html#translateoffline-ja">TranslateOffline-ja</a></li><li><a href="lighthouse.html#mafiabot">MafiaBot</a></li><li><a href="lighthouse.html#studybot">StudyBot</a></li><li><a href="lighthouse.html#agentic-dip-buy">Agentic Dip-Buy</a></li><li><a href="lighthouse.html#dead-broke">DEAD BROKE</a></li></ul></details>
+      <details><summary>Projects at this location</summary><ul><li><a href="lighthouse.html#anchor">Anchor</a></li><li><a href="lighthouse.html#translateoffline-ja">TranslateOffline-ja</a></li><li><a href="lighthouse.html#mafiabot">MafiaBot</a></li><li><a href="lighthouse.html#studybot">StudyBot</a></li><li><a href="lighthouse.html#agentic-dip-buy">Agentic Dip-Buy</a></li><li><a href="lighthouse.html#dead-broke">DEAD BROKE</a></li></ul></details>
     </div></template><template id="preview-chartroom"><div class="port-preview">
       <p class="preview-status">Investigate</p>
       <h2 tabindex="-1">The Chartroom</h2><p>Case studies, research, and design decisions.</p>
-      <a class="entry-action" href="chartroom/index.html" data-enter-place>Enter The Chartroom</a>
+      <a class="entry-action" href="chartroom/index.html" data-enter-place>Browse case studies</a>
       
       
-      <details><summary>Records by project</summary><ul><li><a href="chartroom/index.html#anchor">Anchor</a></li><li><a href="chartroom/index.html#translateoffline-ja">TranslateOffline-ja</a></li><li><a href="chartroom/index.html#mafiabot">MafiaBot</a></li><li><a href="chartroom/index.html#studybot">StudyBot</a></li><li><a href="chartroom/index.html#agentic-dip-buy">Agentic Dip-Buy</a></li><li><a href="chartroom/index.html#dead-broke">DEAD BROKE</a></li></ul></details>
+      <details><summary>Projects at this location</summary><ul><li><a href="chartroom/index.html#anchor">Anchor</a></li><li><a href="chartroom/index.html#translateoffline-ja">TranslateOffline-ja</a></li><li><a href="chartroom/index.html#mafiabot">MafiaBot</a></li><li><a href="chartroom/index.html#studybot">StudyBot</a></li><li><a href="chartroom/index.html#agentic-dip-buy">Agentic Dip-Buy</a></li><li><a href="chartroom/index.html#dead-broke">DEAD BROKE</a></li></ul></details>
     </div></template><template id="preview-shipyard"><div class="port-preview">
       <p class="preview-status">Build</p>
       <h2 tabindex="-1">The Shipyard</h2><p>Unpublished projects and experiments.</p>
-      <a class="entry-action" href="shipyard.html" data-enter-place>Enter The Shipyard</a>
+      <a class="entry-action" href="shipyard.html" data-enter-place>See development work</a>
       <a href="shipyard.html#dead-broke" class="loft-link">DEAD BROKE</a>
       <a href="mould-loft.html" class="loft-link">Follow the light upstairs</a>
-      <details><summary>Records by project</summary><ul><li><a href="shipyard.html#anchor">Anchor</a></li><li><a href="shipyard.html#translateoffline-ja">TranslateOffline-ja</a></li><li><a href="shipyard.html#mafiabot">MafiaBot</a></li><li><a href="shipyard.html#studybot">StudyBot</a></li><li><a href="shipyard.html#agentic-dip-buy">Agentic Dip-Buy</a></li><li><a href="shipyard.html#dead-broke">DEAD BROKE</a></li></ul></details>
+      <details><summary>Projects at this location</summary><ul><li><a href="shipyard.html#anchor">Anchor</a></li><li><a href="shipyard.html#translateoffline-ja">TranslateOffline-ja</a></li><li><a href="shipyard.html#mafiabot">MafiaBot</a></li><li><a href="shipyard.html#studybot">StudyBot</a></li><li><a href="shipyard.html#agentic-dip-buy">Agentic Dip-Buy</a></li><li><a href="shipyard.html#dead-broke">DEAD BROKE</a></li></ul></details>
     </div></template><template id="preview-fleet"><div class="port-preview">
       <p class="preview-status">Launch</p>
       <h2 tabindex="-1">The Fleet</h2><p>Released work and privately operated projects.</p>
-      <a class="entry-action" href="fleet/index.html" data-enter-place>Enter The Fleet</a>
+      <a class="entry-action" href="fleet/index.html" data-enter-place>Browse projects</a>
       
       
-      <details><summary>Records by project</summary><ul><li><a href="fleet/index.html#anchor">Anchor</a></li><li><a href="fleet/index.html#translateoffline-ja">TranslateOffline-ja</a></li><li><a href="fleet/index.html#mafiabot">MafiaBot</a></li><li><a href="fleet/index.html#studybot">StudyBot</a></li><li><a href="fleet/index.html#agentic-dip-buy">Agentic Dip-Buy</a></li></ul></details>
+      <details><summary>Projects at this location</summary><ul><li><a href="fleet/index.html#anchor">Anchor</a></li><li><a href="fleet/index.html#translateoffline-ja">TranslateOffline-ja</a></li><li><a href="fleet/index.html#mafiabot">MafiaBot</a></li><li><a href="fleet/index.html#studybot">StudyBot</a></li><li><a href="fleet/index.html#agentic-dip-buy">Agentic Dip-Buy</a></li></ul></details>
     </div></template>
     <template id="preview-anchor"><div class="vessel-preview">
       <p class="preview-status">Public release · Flagship</p>
       <h2 tabindex="-1">Anchor</h2>
       <p>An offline-first planner for task capture, prioritization, and focus sessions.</p><p class="preview-proof">The browser lab runs Anchor’s packaged TinyBERT model locally.</p>
       <div class="preview-actions">
-        <a href="fleet/anchor.html" class="entry-action">Open Ship Manifest</a>
+        <a href="fleet/anchor.html" class="entry-action">Open project details</a>
         <a href="chartroom/anchor.html" class="chart-board">Read the case study</a>
       </div>
       <h3 class="visually-hidden">Voyage stages</h3>
@@ -174,7 +177,7 @@
       <h2 tabindex="-1">TranslateOffline-ja</h2>
       <p>Japanese manga OCR and translation that run on-device and display results over the reader.</p><p class="preview-proof">The exhibit recognizes Japanese text with the pinned Fast OCR model.</p>
       <div class="preview-actions">
-        <a href="fleet/translateoffline-ja.html" class="entry-action">Open Ship Manifest</a>
+        <a href="fleet/translateoffline-ja.html" class="entry-action">Open project details</a>
         <a href="chartroom/translateoffline-ja.html" class="chart-board">Read the case study</a>
       </div>
       <h3 class="visually-hidden">Voyage stages</h3>
@@ -184,7 +187,7 @@
       <h2 tabindex="-1">MafiaBot</h2>
       <p>A social deduction game with a shared night-resolution engine for play and balance experiments.</p><p class="preview-proof">The public 32-role Python engine runs repeatable simulations in the browser.</p>
       <div class="preview-actions">
-        <a href="fleet/mafiabot.html" class="entry-action">Open Ship Manifest</a>
+        <a href="fleet/mafiabot.html" class="entry-action">Open project details</a>
         <a href="chartroom/mafiabot.html" class="chart-board">Read the case study</a>
       </div>
       <h3 class="visually-hidden">Voyage stages</h3>
@@ -194,7 +197,7 @@
       <h2 tabindex="-1">StudyBot</h2>
       <p>A study tracker with solo and group timers, planning, and shared progression.</p><p class="preview-proof">The exhibit traces seven study and reward systems to the public code.</p>
       <div class="preview-actions">
-        <a href="fleet/studybot.html" class="entry-action">Open Ship Manifest</a>
+        <a href="fleet/studybot.html" class="entry-action">Open project details</a>
         <a href="chartroom/studybot.html" class="chart-board">Read the case study</a>
       </div>
       <h3 class="visually-hidden">Voyage stages</h3>
@@ -204,7 +207,7 @@
       <h2 tabindex="-1">Agentic Dip-Buy</h2>
       <p>A system for equity research, screening, execution safeguards, and position monitoring.</p><p class="preview-proof">The public exporter accepts only validated, delayed aggregates.</p>
       <div class="preview-actions">
-        <a href="fleet/agentic-dip-buy.html" class="entry-action">Open Ship Manifest</a>
+        <a href="fleet/agentic-dip-buy.html" class="entry-action">Open project details</a>
         <a href="chartroom/agentic-dip-buy.html" class="chart-board">Read the case study</a>
       </div>
       <h3 class="visually-hidden">Voyage stages</h3>
@@ -214,7 +217,7 @@
       <h2 tabindex="-1">DEAD BROKE</h2>
       <p>A life simulation where up to 15 residents share a city economy, even as each character ages at their own pace.</p><p class="preview-proof">In a Market Day test, one delivery lowered a shop’s restock price from 600 to 510 Cash.</p>
       <div class="preview-actions">
-        <a href="shipyard.html#dead-broke" class="entry-action">Open Shipyard project</a>
+        <a href="shipyard.html#dead-broke" class="entry-action">Open development record</a>
         <a href="chartroom/dead-broke.html" class="chart-board">Read the case study</a>
       </div>
       <h3 class="visually-hidden">Voyage stages</h3>
@@ -224,176 +227,176 @@
       <p class="preview-status">Anchor &middot; Discover</p>
       <h2 tabindex="-1">The Lighthouse</h2>
       <ul class="stop-records"><li><h3><a href="chartroom/anchor.html">Define the next action</a></h3><p>Focus the workflow on going from an unstructured capture to a task that can be started.</p></li></ul>
-      <a class="entry-action" href="lighthouse.html#anchor">Enter The Lighthouse</a>
-      <a href="harbor.html#vessel=anchor" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="lighthouse.html#anchor">About and project origins</a>
+      <a href="harbor.html#vessel=anchor" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-anchor--chartroom--investigate"><div class="port-preview">
       <p class="preview-status">Anchor &middot; Investigate</p>
       <h2 tabindex="-1">The Chartroom</h2>
       <ul class="stop-records"><li><h3><a href="https://github.com/chentaot1/Anchor/blob/main/docs/captain-slm-selection.md">Evaluate local models</a></h3><p>Measure generation against a Captain-specific acceptance rubric on a laptop CPU.</p></li></ul>
-      <a class="entry-action" href="chartroom/index.html#anchor">Enter The Chartroom</a>
-      <a href="harbor.html#vessel=anchor" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="chartroom/index.html#anchor">Browse case studies</a>
+      <a href="harbor.html#vessel=anchor" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-anchor--shipyard--build"><div class="port-preview">
       <p class="preview-status">Anchor &middot; Build</p>
       <h2 tabindex="-1">The Shipyard</h2>
       <ul class="stop-records"><li><h3><a href="anchor-preview.html">Build the Windows prototype</a></h3><p>Exercise the transition from a selected next action to a focus session.</p></li></ul>
-      <a class="entry-action" href="shipyard.html#anchor">Enter The Shipyard</a>
-      <a href="harbor.html#vessel=anchor" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="shipyard.html#anchor">See development work</a>
+      <a href="harbor.html#vessel=anchor" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-anchor--fleet--launch"><div class="port-preview">
       <p class="preview-status">Anchor &middot; Launch</p>
       <h2 tabindex="-1">The Fleet</h2>
       <ul class="stop-records"><li><h3><a href="https://github.com/chentaot1/Anchor/releases">Release Android and Windows builds</a></h3><p>Ship the planner and track platform updates in release notes.</p></li></ul>
-      <a class="entry-action" href="fleet/index.html#anchor">Enter The Fleet</a>
-      <a href="harbor.html#vessel=anchor" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="fleet/index.html#anchor">Browse projects</a>
+      <a href="harbor.html#vessel=anchor" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-anchor--shipyard--iterate"><div class="port-preview">
       <p class="preview-status">Anchor &middot; Iterate</p>
       <h2 tabindex="-1">The Shipyard</h2>
       <ul class="stop-records"><li><h3><a href="anchor-preview.html">Prototype a shorter route to Focus</a></h3><p>Use the interactive Windows concept to explore how a task becomes a focus session.</p></li></ul>
-      <a class="entry-action" href="shipyard.html#anchor">Enter The Shipyard</a>
-      <a href="harbor.html#vessel=anchor" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="shipyard.html#anchor">See development work</a>
+      <a href="harbor.html#vessel=anchor" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-translateoffline-ja--lighthouse--discover"><div class="port-preview">
       <p class="preview-status">TranslateOffline-ja &middot; Discover</p>
       <h2 tabindex="-1">The Lighthouse</h2>
       <ul class="stop-records"><li><h3><a href="chartroom/translateoffline-ja.html">Preserve the reading flow</a></h3><p>Use an overlay so translation stays in the reader instead of requiring a separate import workflow.</p></li></ul>
-      <a class="entry-action" href="lighthouse.html#translateoffline-ja">Enter The Lighthouse</a>
-      <a href="harbor.html#vessel=translateoffline-ja" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="lighthouse.html#translateoffline-ja">About and project origins</a>
+      <a href="harbor.html#vessel=translateoffline-ja" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-translateoffline-ja--chartroom--investigate"><div class="port-preview">
       <p class="preview-status">TranslateOffline-ja &middot; Investigate</p>
       <h2 tabindex="-1">The Chartroom</h2>
       <ul class="stop-records"><li><h3><a href="chartroom/translateoffline-ja.html">Compare recognition and translation paths</a></h3><p>Evaluate the response-time and accuracy trade-offs for OCR and choose a specialized translation model.</p></li></ul>
-      <a class="entry-action" href="chartroom/index.html#translateoffline-ja">Enter The Chartroom</a>
-      <a href="harbor.html#vessel=translateoffline-ja" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="chartroom/index.html#translateoffline-ja">Browse case studies</a>
+      <a href="harbor.html#vessel=translateoffline-ja" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-translateoffline-ja--shipyard--build"><div class="port-preview">
       <p class="preview-status">TranslateOffline-ja &middot; Build</p>
       <h2 tabindex="-1">The Shipyard</h2>
       <ul class="stop-records"><li><h3><a href="chartroom/translateoffline-ja.html">Route sound effects separately</a></h3><p>Recognize dialogue and captions while preserving sound effects in the original artwork where appropriate.</p></li></ul>
-      <a class="entry-action" href="shipyard.html#translateoffline-ja">Enter The Shipyard</a>
-      <a href="harbor.html#vessel=translateoffline-ja" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="shipyard.html#translateoffline-ja">See development work</a>
+      <a href="harbor.html#vessel=translateoffline-ja" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-translateoffline-ja--fleet--launch"><div class="port-preview">
       <p class="preview-status">TranslateOffline-ja &middot; Launch</p>
       <h2 tabindex="-1">The Fleet</h2>
       <ul class="stop-records"><li><h3><a href="https://github.com/chentaot1/TranslateOffline-ja">Share the Android implementation</a></h3><p>Publish the offline pipeline and document its Android permissions and requirements.</p></li></ul>
-      <a class="entry-action" href="fleet/index.html#translateoffline-ja">Enter The Fleet</a>
-      <a href="harbor.html#vessel=translateoffline-ja" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="fleet/index.html#translateoffline-ja">Browse projects</a>
+      <a href="harbor.html#vessel=translateoffline-ja" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-translateoffline-ja--chartroom--iterate"><div class="port-preview">
       <p class="preview-status">TranslateOffline-ja &middot; Iterate</p>
       <h2 tabindex="-1">The Chartroom</h2>
       <ul class="stop-records"><li><h3><a href="fleet/translateoffline-ja.html#sea-trials">Revisit recognition speed and accuracy</a></h3><p>Compare documented OCR modes and keep mobile capture and translation separate from model timing.</p></li></ul>
-      <a class="entry-action" href="chartroom/index.html#translateoffline-ja">Enter The Chartroom</a>
-      <a href="harbor.html#vessel=translateoffline-ja" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="chartroom/index.html#translateoffline-ja">Browse case studies</a>
+      <a href="harbor.html#vessel=translateoffline-ja" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-mafiabot--lighthouse--discover"><div class="port-preview">
       <p class="preview-status">MafiaBot &middot; Discover</p>
       <h2 tabindex="-1">The Lighthouse</h2>
       <ul class="stop-records"><li><h3><a href="chartroom/mafiabot.html">Explore role interactions</a></h3><p>Investigate how combinations of hidden abilities change outcomes across different lobbies.</p></li></ul>
-      <a class="entry-action" href="lighthouse.html#mafiabot">Enter The Lighthouse</a>
-      <a href="harbor.html#vessel=mafiabot" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="lighthouse.html#mafiabot">About and project origins</a>
+      <a href="harbor.html#vessel=mafiabot" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-mafiabot--chartroom--investigate"><div class="port-preview">
       <p class="preview-status">MafiaBot &middot; Investigate</p>
       <h2 tabindex="-1">The Chartroom</h2>
       <ul class="stop-records"><li><h3><a href="chartroom/mafiabot.html">Share the night engine</a></h3><p>Connect the simulator to the production rules so balance tests exercise real interactions.</p></li></ul>
-      <a class="entry-action" href="chartroom/index.html#mafiabot">Enter The Chartroom</a>
-      <a href="harbor.html#vessel=mafiabot" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="chartroom/index.html#mafiabot">Browse case studies</a>
+      <a href="harbor.html#vessel=mafiabot" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-mafiabot--shipyard--build"><div class="port-preview">
       <p class="preview-status">MafiaBot &middot; Build</p>
       <h2 tabindex="-1">The Shipyard</h2>
       <ul class="stop-records"><li><h3><a href="chartroom/mafiabot.html">Build simulation around the night engine</a></h3><p>Use the production night rules alongside modeled daytime decisions to exercise role interactions.</p></li></ul>
-      <a class="entry-action" href="shipyard.html#mafiabot">Enter The Shipyard</a>
-      <a href="harbor.html#vessel=mafiabot" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="shipyard.html#mafiabot">See development work</a>
+      <a href="harbor.html#vessel=mafiabot" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-mafiabot--fleet--launch"><div class="port-preview">
       <p class="preview-status">MafiaBot &middot; Launch</p>
       <h2 tabindex="-1">The Fleet</h2>
       <ul class="stop-records"><li><h3><a href="https://github.com/chentaot1/mafiabot">Keep a public baseline</a></h3><p>Present the 32-role implementation as the stable public version.</p></li></ul>
-      <a class="entry-action" href="fleet/index.html#mafiabot">Enter The Fleet</a>
-      <a href="harbor.html#vessel=mafiabot" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="fleet/index.html#mafiabot">Browse projects</a>
+      <a href="harbor.html#vessel=mafiabot" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-mafiabot--shipyard--iterate"><div class="port-preview">
       <p class="preview-status">MafiaBot &middot; Iterate</p>
       <h2 tabindex="-1">The Shipyard</h2>
       <ul class="stop-records"><li><h3><a href="shipyard.html#mafiabot">Revisit Roulette after release</a></h3><p>The 33-role development experiment is separate from the 32-role public baseline. Playtesting is still needed to assess agency.</p></li></ul>
-      <a class="entry-action" href="shipyard.html#mafiabot">Enter The Shipyard</a>
-      <a href="harbor.html#vessel=mafiabot" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="shipyard.html#mafiabot">See development work</a>
+      <a href="harbor.html#vessel=mafiabot" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-studybot--lighthouse--discover"><div class="port-preview">
       <p class="preview-status">StudyBot &middot; Discover</p>
       <h2 tabindex="-1">The Lighthouse</h2>
       <ul class="stop-records"><li><h3><a href="chartroom/studybot.html">Connect individual and shared progress</a></h3><p>Keep the study session as the event that drives personal tracking and group participation.</p></li></ul>
-      <a class="entry-action" href="lighthouse.html#studybot">Enter The Lighthouse</a>
-      <a href="harbor.html#vessel=studybot" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="lighthouse.html#studybot">About and project origins</a>
+      <a href="harbor.html#vessel=studybot" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-studybot--chartroom--investigate"><div class="port-preview">
       <p class="preview-status">StudyBot &middot; Investigate</p>
       <h2 tabindex="-1">The Chartroom</h2>
       <ul class="stop-records"><li><h3><a href="chartroom/studybot.html">Choose shared state and opt-in incentives</a></h3><p>Use persistent history to feed analytics and progression while supporting a productivity-only workflow.</p></li></ul>
-      <a class="entry-action" href="chartroom/index.html#studybot">Enter The Chartroom</a>
-      <a href="harbor.html#vessel=studybot" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="chartroom/index.html#studybot">Browse case studies</a>
+      <a href="harbor.html#vessel=studybot" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-studybot--shipyard--build"><div class="port-preview">
       <p class="preview-status">StudyBot &middot; Build</p>
       <h2 tabindex="-1">The Shipyard</h2>
       <ul class="stop-records"><li><h3><a href="fleet/studybot.html#architecture">Develop the study workflow</a></h3><p>Connect sessions, planning, and optional progression around the same study records.</p></li></ul>
-      <a class="entry-action" href="shipyard.html#studybot">Enter The Shipyard</a>
-      <a href="harbor.html#vessel=studybot" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="shipyard.html#studybot">See development work</a>
+      <a href="harbor.html#vessel=studybot" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-studybot--fleet--launch"><div class="port-preview">
       <p class="preview-status">StudyBot &middot; Launch</p>
       <h2 tabindex="-1">The Fleet</h2>
       <ul class="stop-records"><li><h3><a href="https://github.com/chentaot1/StudyBot/tree/76c89d901329d6aeadacc828f4358e662e9c8356">Publish the interactive Discord workflows</a></h3><p>The public revision documents dashboards, guided forms, role-gated RPG features, and timer recovery.</p></li></ul>
-      <a class="entry-action" href="fleet/index.html#studybot">Enter The Fleet</a>
-      <a href="harbor.html#vessel=studybot" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="fleet/index.html#studybot">Browse projects</a>
+      <a href="harbor.html#vessel=studybot" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-studybot--shipyard--iterate"><div class="port-preview">
       <p class="preview-status">StudyBot &middot; Iterate</p>
       <h2 tabindex="-1">The Shipyard</h2>
       <ul class="stop-records"><li><h3><a href="fleet/studybot.html#study-recovery">Refine recovery and private controls</a></h3><p>The public implementation restores timer and reminder state after restart and lets members reopen expired Discord controls.</p></li></ul>
-      <a class="entry-action" href="shipyard.html#studybot">Enter The Shipyard</a>
-      <a href="harbor.html#vessel=studybot" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="shipyard.html#studybot">See development work</a>
+      <a href="harbor.html#vessel=studybot" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-agentic-dip-buy--lighthouse--discover"><div class="port-preview">
       <p class="preview-status">Agentic Dip-Buy &middot; Discover</p>
       <h2 tabindex="-1">The Lighthouse</h2>
       <ul class="stop-records"><li><h3><a href="chartroom/agentic-dip-buy.html">Make decision stages explicit</a></h3><p>Trace how candidates move from discovery to evaluation and execution safeguards.</p></li></ul>
-      <a class="entry-action" href="lighthouse.html#agentic-dip-buy">Enter The Lighthouse</a>
-      <a href="harbor.html#vessel=agentic-dip-buy" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="lighthouse.html#agentic-dip-buy">About and project origins</a>
+      <a href="harbor.html#vessel=agentic-dip-buy" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-agentic-dip-buy--chartroom--investigate"><div class="port-preview">
       <p class="preview-status">Agentic Dip-Buy &middot; Investigate</p>
       <h2 tabindex="-1">The Chartroom</h2>
       <ul class="stop-records"><li><h3><a href="chartroom/agentic-dip-buy.html">Separate decisions from confirmation</a></h3><p>Use distinct records for assessments, submitted orders, and fills.</p></li></ul>
-      <a class="entry-action" href="chartroom/index.html#agentic-dip-buy">Enter The Chartroom</a>
-      <a href="harbor.html#vessel=agentic-dip-buy" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="chartroom/index.html#agentic-dip-buy">Browse case studies</a>
+      <a href="harbor.html#vessel=agentic-dip-buy" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-agentic-dip-buy--shipyard--build"><div class="port-preview">
       <p class="preview-status">Agentic Dip-Buy &middot; Build</p>
       <h2 tabindex="-1">The Shipyard</h2>
       <ul class="stop-records"><li><h3><a href="chartroom/agentic-dip-buy.html#verification">Exercise failure cases in tests</a></h3><p>Use repeatable fixtures for execution guards and market sessions.</p></li></ul>
-      <a class="entry-action" href="shipyard.html#agentic-dip-buy">Enter The Shipyard</a>
-      <a href="harbor.html#vessel=agentic-dip-buy" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="shipyard.html#agentic-dip-buy">See development work</a>
+      <a href="harbor.html#vessel=agentic-dip-buy" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-agentic-dip-buy--fleet--launch"><div class="port-preview">
       <p class="preview-status">Agentic Dip-Buy &middot; Launch</p>
       <h2 tabindex="-1">The Fleet</h2>
       <ul class="stop-records"><li><h3><a href="fleet/agentic-dip-buy.html#sea-trials">Operate privately</a></h3><p>Maintain a private operational ledger and define a separate publication contract for public records.</p></li></ul>
-      <a class="entry-action" href="fleet/index.html#agentic-dip-buy">Enter The Fleet</a>
-      <a href="harbor.html#vessel=agentic-dip-buy" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="fleet/index.html#agentic-dip-buy">Browse projects</a>
+      <a href="harbor.html#vessel=agentic-dip-buy" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-agentic-dip-buy--chartroom--iterate"><div class="port-preview">
       <p class="preview-status">Agentic Dip-Buy &middot; Iterate</p>
       <h2 tabindex="-1">The Chartroom</h2>
       <ul class="stop-records"><li><h3><a href="fleet/agentic-dip-buy.html#sea-trials">Validate a separate publication path</a></h3><p>Test the public data contract with the deployment boundary separate from trading.</p></li></ul>
-      <a class="entry-action" href="chartroom/index.html#agentic-dip-buy">Enter The Chartroom</a>
-      <a href="harbor.html#vessel=agentic-dip-buy" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="chartroom/index.html#agentic-dip-buy">Browse case studies</a>
+      <a href="harbor.html#vessel=agentic-dip-buy" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-dead-broke--lighthouse--discover"><div class="port-preview">
       <p class="preview-status">DEAD BROKE &middot; Discover</p>
       <h2 tabindex="-1">The Lighthouse</h2>
       <ul class="stop-records"><li><h3><a href="lighthouse.html#dead-broke">Make another resident matter</a></h3><p>Give players individual stories and shared consequences in the same city.</p></li></ul>
-      <a class="entry-action" href="lighthouse.html#dead-broke">Enter The Lighthouse</a>
-      <a href="harbor.html#vessel=dead-broke" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="lighthouse.html#dead-broke">About and project origins</a>
+      <a href="harbor.html#vessel=dead-broke" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-dead-broke--chartroom--investigate"><div class="port-preview">
       <p class="preview-status">DEAD BROKE &middot; Investigate</p>
       <h2 tabindex="-1">The Chartroom</h2>
       <ul class="stop-records"><li><h3><a href="chartroom/dead-broke.html">Separate personal aging from wages</a></h3><p>Model how the original Age Up wage proposal changed what players could afford at the same job.</p></li></ul>
-      <a class="entry-action" href="chartroom/index.html#dead-broke">Enter The Chartroom</a>
-      <a href="harbor.html#vessel=dead-broke" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="chartroom/index.html#dead-broke">Browse case studies</a>
+      <a href="harbor.html#vessel=dead-broke" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-dead-broke--shipyard--build"><div class="port-preview">
       <p class="preview-status">DEAD BROKE &middot; Build</p>
       <h2 tabindex="-1">The Shipyard</h2>
       <ul class="stop-records"><li><h3><a href="shipyard.html#market-day">Connect the city through Market Day</a></h3><p>Follow a courier delivery into the Gazette and another resident’s restock price.</p></li></ul>
-      <a class="entry-action" href="shipyard.html#dead-broke">Enter The Shipyard</a>
-      <a href="harbor.html#vessel=dead-broke" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="shipyard.html#dead-broke">See development work</a>
+      <a href="harbor.html#vessel=dead-broke" data-back-voyage>Back to project preview</a>
     </div></template><template id="preview-dead-broke--shipyard--iterate"><div class="port-preview">
       <p class="preview-status">DEAD BROKE &middot; Iterate</p>
       <h2 tabindex="-1">The Shipyard</h2>
       <ul class="stop-records"><li><h3><a href="shipyard.html#dead-broke-playtest">Validate the first shared consequence</a></h3><p>Observe whether first-time players can explain how another resident’s action affected them.</p></li></ul>
-      <a class="entry-action" href="shipyard.html#dead-broke">Enter The Shipyard</a>
-      <a href="harbor.html#vessel=dead-broke" data-back-voyage>Project overview</a>
+      <a class="entry-action" href="shipyard.html#dead-broke">See development work</a>
+      <a href="harbor.html#vessel=dead-broke" data-back-voyage>Back to project preview</a>
     </div></template>
   </main>
 </body>

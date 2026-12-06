@@ -17,10 +17,13 @@
   <header class="harbor-ribbon">
     <div class="ribbon-inner">
       <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
-      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=anchor&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#anchor" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#anchor" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#anchor" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#anchor" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
-      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=anchor&amp;place=fleet" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
-      <details class="ribbon-menu"><summary>Navigation</summary>
-        <nav aria-label="Harbor navigation"><a href="../harbor.html#vessel=anchor&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#anchor" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#anchor" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html#anchor" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html#anchor" aria-current="page" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#vessel=anchor&amp;place=fleet" data-return-chart>Harbor Chart</a><a href="../lighthouse.html#anchor" data-voyage-project="anchor" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#anchor" data-voyage-project="anchor" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html#anchor" data-voyage-project="anchor" data-ribbon-port title="Unpublished projects and experiments.">In development</a><a href="../fleet/index.html#directory" aria-current="page">Projects</a></nav>
+      <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=anchor&amp;place=fleet" data-return-chart>Chart</a><a href="../fleet/index.html#directory" aria-current="page">Projects</a></nav>
+      <details class="ribbon-menu"><summary>On this page</summary>
+        <div class="ribbon-popover">
+          <nav class="ribbon-sections" aria-label="On this page"><a href="#architecture" data-page-section>Architecture</a><a href="#sea-trials" data-page-section>Demos and evidence</a><a href="#voyage" data-page-section>Project history</a></nav>
+          <nav aria-label="Harbor navigation"><a href="../lighthouse.html#anchor" data-voyage-project="anchor" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#anchor" data-voyage-project="anchor" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html#anchor" data-voyage-project="anchor" data-ribbon-port title="Unpublished projects and experiments.">In development</a></nav>
+        </div>
       </details>
     </div>
   </header>
@@ -30,24 +33,22 @@
       <h1>Anchor</h1>
       <p>An offline-first planner for task capture, prioritization, and focus sessions.</p>
       <p class="project-state">Flagship cutter · A copper-trimmed cutter with a tall mast.</p>
-      <div class="project-links"><a href="../chartroom/anchor.html">Product decisions</a> <a href="https://github.com/chentaot1/Anchor/releases">Releases</a> <a href="../anchor-preview.html">Try the Windows concept</a> <a href="https://github.com/chentaot1/Anchor">Source code</a></div>
+      <div class="project-links"><a href="../chartroom/anchor.html" data-voyage-project="anchor">Read the case study</a> <a href="https://github.com/chentaot1/Anchor/releases" data-voyage-project="anchor">Releases</a> <a href="../anchor-preview.html" data-voyage-project="anchor">Try the Windows prototype</a> <a href="https://github.com/chentaot1/Anchor" data-voyage-project="anchor">Source code</a></div>
       <nav class="context-trail" aria-label="Related stages">
-        <a href="../lighthouse.html#anchor">Project origins</a>
-        <a href="../shipyard.html#anchor">Build and iteration</a>
-        <a href="../harbor.html#vessel=anchor">Show voyage on the chart</a>
+        <a href="../lighthouse.html#anchor" data-voyage-project="anchor">Project origins</a>
+        <a href="../shipyard.html#anchor" data-voyage-project="anchor">Development notes</a>
+        <a href="../harbor.html#vessel=anchor" data-return-chart>Find on chart</a>
       </nav>
-      <nav class="manifest-outline" aria-label="Manifest sections">
-        <a href="#architecture">Architecture</a><a href="#sea-trials">Evidence</a><a href="#voyage">Voyage History</a>
-      </nav>
+      <nav class="manifest-outline" aria-label="Project sections"><a href="#architecture">Architecture</a><a href="#sea-trials">Demos and evidence</a><a href="#voyage">Project history</a></nav>
     </header>
     <img class="manifest-screenshot" src="../assets/anchor-windows-home.png" alt="Anchor for Windows displays a next action and a focus workflow." width="1440" height="720">
-    <section class="manifest-section" id="architecture" aria-labelledby="architecture-title">
+    <section class="manifest-section" id="architecture" tabindex="-1" aria-labelledby="architecture-title">
       <h2 id="architecture-title">System architecture</h2>
       <p>A TinyBERT encoder extracts and classifies tasks. Explicit prioritization selects a next action. Optional generative Captain planning uses its own tuned model when a task needs breaking down.</p>
       <img class="architecture-figure" src="../assets/diagrams/anchor-architecture.svg" width="484" height="579" alt="" loading="lazy">
       <p><a href="../assets/diagrams/anchor-architecture.mmd">View Mermaid source</a></p>
     </section>
-    <section class="manifest-section" id="sea-trials" aria-labelledby="evidence-title">
+    <section class="manifest-section" id="sea-trials" tabindex="-1" aria-labelledby="evidence-title">
       <h2 id="evidence-title">Anchor evidence and demos</h2>
       <p class="project-state">Interactive Windows prototype and recorded Captain results</p>
       <h3>Captain model comparison</h3>
@@ -101,35 +102,35 @@
           <a href="../anchor-preview.html">Try the Windows prototype</a>
         </div>
     </section>
-    <section class="manifest-section" id="voyage" aria-labelledby="voyage-title">
-      <h2 id="voyage-title">Voyage History</h2>
+    <section class="manifest-section" id="voyage" tabindex="-1" aria-labelledby="voyage-title">
+      <h2 id="voyage-title">Project history</h2>
       <p>How can a planner reduce the friction between intending to act and starting a task?</p>
       <ol class="voyage-list">          <li>
             <span>Discover</span>
-            <h3><a href="../chartroom/anchor.html">Define the next action</a></h3>
+            <h3><a href="../chartroom/anchor.html" data-voyage-project="anchor">Define the next action</a></h3>
             <p>Focus the workflow on going from an unstructured capture to a task that can be started.</p>
           </li>          <li>
             <span>Investigate</span>
-            <h3><a href="https://github.com/chentaot1/Anchor/blob/main/docs/captain-slm-selection.md">Evaluate local models</a></h3>
+            <h3><a href="https://github.com/chentaot1/Anchor/blob/main/docs/captain-slm-selection.md" data-voyage-project="anchor">Evaluate local models</a></h3>
             <p>Measure generation against a Captain-specific acceptance rubric on a laptop CPU.</p>
           </li>          <li>
             <span>Build</span>
-            <h3><a href="../anchor-preview.html">Build the Windows prototype</a></h3>
+            <h3><a href="../anchor-preview.html" data-voyage-project="anchor">Build the Windows prototype</a></h3>
             <p>Exercise the transition from a selected next action to a focus session.</p>
           </li>          <li>
             <span>Launch</span>
-            <h3><a href="https://github.com/chentaot1/Anchor/releases">Release Android and Windows builds</a></h3>
+            <h3><a href="https://github.com/chentaot1/Anchor/releases" data-voyage-project="anchor">Release Android and Windows builds</a></h3>
             <p>Ship the planner and track platform updates in release notes.</p>
           </li>          <li>
             <span>Iterate</span>
-            <h3><a href="../anchor-preview.html">Prototype a shorter route to Focus</a></h3>
+            <h3><a href="../anchor-preview.html" data-voyage-project="anchor">Prototype a shorter route to Focus</a></h3>
             <p>Use the interactive Windows concept to explore how a task becomes a focus session.</p>
           </li></ol>
     </section>
   </main>
   <footer class="site-footer shell">
-    <a href="../harbor.html#vessel=anchor&amp;place=fleet" data-return-chart>Locate this vessel on the chart</a>
-    <a href="../fleet/index.html#anchor">The Fleet</a>
+    <a href="../harbor.html#vessel=anchor&amp;place=fleet" data-return-chart>Find on chart</a>
+    <a href="../fleet/index.html#directory">All projects</a>
   </footer>
 </body>
 </html>

@@ -12,10 +12,12 @@
   <header class="harbor-ribbon">
     <div class="ribbon-inner">
       <a class="harbor-wordmark" href="../index.html" aria-label="The Harbor home">The Harbor</a>
-      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a><a href="../fleet/index.html#directory">Projects</a></nav>
+      <nav class="ribbon-direct" aria-label="Harbor navigation"><a href="../harbor.html#place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">In development</a><a href="../fleet/index.html#directory">Projects</a></nav>
       <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#place=chartroom" data-return-chart>Chart</a><a href="../fleet/index.html#directory">Projects</a></nav>
       <details class="ribbon-menu"><summary>Navigation</summary>
-        <nav aria-label="Harbor navigation"><a href="../harbor.html#place=chartroom" data-return-chart>Harbor Chart</a><a href="../lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case Studies</a><a href="../shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">The Shipyard</a><a href="../fleet/index.html" data-ribbon-port title="Released work and privately operated projects.">The Fleet</a></nav>
+        <div class="ribbon-popover">
+          <nav aria-label="Harbor navigation"><a href="../lighthouse.html" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html" aria-current="page" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html" data-ribbon-port title="Unpublished projects and experiments.">In development</a></nav>
+        </div>
       </details>
     </div>
   </header>
@@ -30,14 +32,14 @@
       <section id="selected-work" class="research-ledger" aria-labelledby="selected-title">
         <h2 id="selected-title">Selected case studies</h2>
         <div class="selected-work"><article id="anchor" class="research-entry" data-project>
-          <div><h3><a href="../chartroom/anchor.html">Anchor</a></h3><p class="research-status">Released on Android and Windows</p><p>I decided what needed to work on first launch and shipped offline task intake on both platforms.</p></div>
+          <div><h3><a href="../chartroom/anchor.html" data-voyage-project="anchor">Anchor</a></h3><p class="research-status">Released on Android and Windows</p><p>I decided what needed to work on first launch and shipped offline task intake on both platforms.</p></div>
           <nav aria-label="Anchor research">
-            <a href="../chartroom/anchor.html#anchor-workflow" class="research-lead">See Anchor’s workflow</a><a href="../fleet/anchor.html#architecture">Architecture</a><a href="../fleet/anchor.html#sea-trials">Benchmarks and evidence</a><a href="../shipyard.html#anchor">Development notes</a><a href="../harbor.html#vessel=anchor&amp;place=chartroom">Find on the Harbor Chart</a>
+            <a href="../chartroom/anchor.html#anchor-workflow" class="research-lead">See Anchor’s workflow</a><a href="../fleet/anchor.html#architecture" data-voyage-project="anchor">Architecture</a><a href="../fleet/anchor.html#sea-trials" data-voyage-project="anchor">Demos and evidence</a><a href="../shipyard.html#anchor" data-voyage-project="anchor">Development notes</a><a href="../harbor.html#vessel=anchor&amp;place=chartroom">Find on the Harbor Chart</a>
           </nav>
         </article><article id="dead-broke" class="research-entry" data-project>
-          <div><h3><a href="../chartroom/dead-broke.html">DEAD BROKE</a></h3><p class="research-status">Unpublished Roblox development build</p><p>I tested 216 economy configurations and separated wages from personal aging in a shared city.</p></div>
+          <div><h3><a href="../chartroom/dead-broke.html" data-voyage-project="dead-broke">DEAD BROKE</a></h3><p class="research-status">Unpublished Roblox development build</p><p>I tested 216 economy configurations and separated wages from personal aging in a shared city.</p></div>
           <nav aria-label="DEAD BROKE research">
-            <a href="../shipyard.html#market-day" class="research-lead">See the Market Day walkthrough</a><a href="../shipyard.html#dead-broke">Development notes</a><a href="../harbor.html#vessel=dead-broke&amp;place=chartroom">Find on the Harbor Chart</a>
+            <a href="../shipyard.html#market-day" class="research-lead">See the Market Day walkthrough</a><a href="../shipyard.html#dead-broke" data-voyage-project="dead-broke">Development notes</a><a href="../harbor.html#vessel=dead-broke&amp;place=chartroom">Find on the Harbor Chart</a>
           </nav>
         </article></div>
       </section>
@@ -45,22 +47,22 @@
         <h2 id="research-title">More research and evidence</h2><article id="translateoffline-ja" class="research-entry" data-project>
           <div><h3>TranslateOffline-ja</h3><p>Japanese manga OCR and translation that run on-device and display results over the reader.</p></div>
           <nav aria-label="TranslateOffline-ja research">
-            <a href="../chartroom/translateoffline-ja.html">Case study</a><a href="../fleet/translateoffline-ja.html#architecture">Architecture</a><a href="../fleet/translateoffline-ja.html#sea-trials">Benchmarks and evidence</a><a href="../shipyard.html#translateoffline-ja">Development notes</a><a href="../harbor.html#vessel=translateoffline-ja&amp;place=chartroom">Find on the Harbor Chart</a>
+            <a href="../chartroom/translateoffline-ja.html" data-voyage-project="translateoffline-ja">Case study</a><a href="../fleet/translateoffline-ja.html#architecture" data-voyage-project="translateoffline-ja">Architecture</a><a href="../fleet/translateoffline-ja.html#sea-trials" data-voyage-project="translateoffline-ja">OCR lab and benchmarks</a><a href="../shipyard.html#translateoffline-ja" data-voyage-project="translateoffline-ja">Development notes</a><a href="../harbor.html#vessel=translateoffline-ja&amp;place=chartroom">Find on the Harbor Chart</a>
           </nav>
         </article><article id="mafiabot" class="research-entry" data-project>
           <div><h3>MafiaBot</h3><p>A social deduction game with a shared night-resolution engine for play and balance experiments.</p></div>
           <nav aria-label="MafiaBot research">
-            <a href="../chartroom/mafiabot.html">Case study</a><a href="../fleet/mafiabot.html#architecture">Architecture</a><a href="../fleet/mafiabot.html#sea-trials">Benchmarks and evidence</a><a href="../shipyard.html#mafiabot">Development notes</a><a href="../harbor.html#vessel=mafiabot&amp;place=chartroom">Find on the Harbor Chart</a>
+            <a href="../chartroom/mafiabot.html" data-voyage-project="mafiabot">Case study</a><a href="../fleet/mafiabot.html#architecture" data-voyage-project="mafiabot">Architecture</a><a href="../fleet/mafiabot.html#sea-trials" data-voyage-project="mafiabot">Simulation lab</a><a href="../shipyard.html#mafiabot" data-voyage-project="mafiabot">Development notes</a><a href="../harbor.html#vessel=mafiabot&amp;place=chartroom">Find on the Harbor Chart</a>
           </nav>
         </article><article id="studybot" class="research-entry" data-project>
           <div><h3>StudyBot</h3><p>A study tracker with solo and group timers, planning, and shared progression.</p></div>
           <nav aria-label="StudyBot research">
-            <a href="../chartroom/studybot.html">Case study</a><a href="../fleet/studybot.html#architecture">Architecture</a><a href="../fleet/studybot.html#sea-trials">Benchmarks and evidence</a><a href="../shipyard.html#studybot">Development notes</a><a href="../harbor.html#vessel=studybot&amp;place=chartroom">Find on the Harbor Chart</a>
+            <a href="../chartroom/studybot.html" data-voyage-project="studybot">Case study</a><a href="../fleet/studybot.html#architecture" data-voyage-project="studybot">Architecture</a><a href="../fleet/studybot.html#sea-trials" data-voyage-project="studybot">Systems and evidence</a><a href="../shipyard.html#studybot" data-voyage-project="studybot">Development notes</a><a href="../harbor.html#vessel=studybot&amp;place=chartroom">Find on the Harbor Chart</a>
           </nav>
         </article><article id="agentic-dip-buy" class="research-entry" data-project>
           <div><h3>Agentic Dip-Buy</h3><p>A system for equity research, screening, execution safeguards, and position monitoring.</p></div>
           <nav aria-label="Agentic Dip-Buy research">
-            <a href="../chartroom/agentic-dip-buy.html">Case study</a><a href="../fleet/agentic-dip-buy.html#architecture">Architecture</a><a href="../fleet/agentic-dip-buy.html#sea-trials">Benchmarks and evidence</a><a href="../shipyard.html#agentic-dip-buy">Development notes</a><a href="../harbor.html#vessel=agentic-dip-buy&amp;place=chartroom">Find on the Harbor Chart</a>
+            <a href="../chartroom/agentic-dip-buy.html" data-voyage-project="agentic-dip-buy">Case study</a><a href="../fleet/agentic-dip-buy.html#architecture" data-voyage-project="agentic-dip-buy">Architecture</a><a href="../fleet/agentic-dip-buy.html#sea-trials" data-voyage-project="agentic-dip-buy">Decision journal</a><a href="../shipyard.html#agentic-dip-buy" data-voyage-project="agentic-dip-buy">Development notes</a><a href="../harbor.html#vessel=agentic-dip-buy&amp;place=chartroom">Find on the Harbor Chart</a>
           </nav>
         </article>
       </section>
