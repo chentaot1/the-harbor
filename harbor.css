@@ -4,7 +4,7 @@
   font-family: "IM Fell English";
   font-style: normal;
   font-weight: 400;
-  font-display: optional;
+  font-display: swap;
   src: url("assets/fonts/im-fell-english-regular.woff2") format("woff2");
 }
 
@@ -12,7 +12,7 @@
   font-family: "Newsreader";
   font-style: normal;
   font-weight: 500 700;
-  font-display: optional;
+  font-display: swap;
   src: url("assets/fonts/newsreader-latin.woff2") format("woff2");
 }
 
@@ -20,7 +20,7 @@
   font-family: "Alegreya Sans";
   font-style: normal;
   font-weight: 400;
-  font-display: optional;
+  font-display: swap;
   src: url("assets/fonts/alegreya-sans-regular.woff2") format("woff2");
 }
 
@@ -28,8 +28,49 @@
   font-family: "Alegreya Sans";
   font-style: normal;
   font-weight: 500;
-  font-display: optional;
+  font-display: swap;
   src: url("assets/fonts/alegreya-sans-medium.woff2") format("woff2");
+}
+
+/* Match local fallback widths and baselines until the Harbor fonts finish loading. */
+@font-face {
+  font-family: "Harbor Heading Fallback";
+  src: local("Georgia");
+  font-weight: 400;
+  size-adjust: 94.26%;
+  ascent-override: 96.94%;
+  descent-override: 38.41%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Harbor Body Fallback";
+  src: local("Georgia");
+  font-weight: 500 700;
+  size-adjust: 91.29%;
+  ascent-override: 98.02%;
+  descent-override: 23.06%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Harbor UI Fallback";
+  src: local("Segoe UI");
+  font-weight: 400;
+  size-adjust: 87.57%;
+  ascent-override: 92.79%;
+  descent-override: 21.41%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Harbor UI Fallback";
+  src: local("Segoe UI Semibold");
+  font-weight: 500 700;
+  size-adjust: 88.77%;
+  ascent-override: 98.57%;
+  descent-override: 21.12%;
+  line-gap-override: 0%;
 }
 
 :root {
@@ -45,9 +86,9 @@
   --edge: #3b5463;
   --rule: #2b3d49;
   --surface-rim: rgb(188 228 230 / 28%);
-  --heading: "IM Fell English", Georgia, "Times New Roman", serif;
-  --body: Newsreader, Georgia, serif;
-  --ui: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+  --heading: "IM Fell English", "Harbor Heading Fallback", Georgia, "Times New Roman", serif;
+  --body: Newsreader, "Harbor Body Fallback", Georgia, serif;
+  --ui: "Alegreya Sans", "Harbor UI Fallback", "Segoe UI", system-ui, sans-serif;
   --body-size: 1.125rem;
   --gutter: clamp(20px, 5vw, 72px);
   --shell-width: 1240px;
