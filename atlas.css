@@ -383,6 +383,7 @@
 .fleet-under-construction ul { list-style:none; padding:0; margin:3px 0 0; }
 .fleet-under-construction li { display:flex; flex-wrap:wrap; align-items:center; gap:0 16px; }
 .fleet-under-construction span { color:var(--ports-fleet-under-construction-ink); }
+.fleet-under-construction li > p { flex-basis:100%; }
 @media (max-width:760px) {
   .place-page .place-hero { min-height:165px; }
   .place-fleet .quay-entry { grid-template-columns:minmax(0,1fr); align-items:start; }

@@ -218,19 +218,21 @@
   padding-block: 8px;
   border-bottom: 1px solid var(--rule);
 }
-.manifest-top nav, .manifest-outline {
+.manifest-top nav {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 0 20px;
   font: 500 1rem/1.35 var(--ui);
 }
-.manifest-top nav a, .manifest-outline a { display: grid; min-height: 44px; align-items: center; }
+.manifest-top nav a { display: grid; min-height: 44px; align-items: center; }
 .manifest { max-width: 900px; }
 .manifest-intro { padding-block: clamp(44px, 8vw, 100px) 38px; }
 .manifest-intro h1 { margin-block: 8px 12px; font-size: clamp(2.7rem, 7vw, 6rem); line-height: 1; }
-.manifest-intro > p:not(.project-state) { max-width: 50ch; font-size: 1.3rem; }
-.manifest-outline { margin-top: 16px; color: var(--pale); }
+.manifest-summary { max-width: 50ch; font-size: 1.3rem; }
+.manifest-decision { max-width: 58ch; margin-block-start: 10px; font-size: 1.12rem; color: var(--pale); }
+.manifest-actions { margin-block-start: 16px; }
+.manifest-actions a:first-child { color: var(--amber); font-weight: 600; }
 .manifest-section { padding-block: 34px 44px; border-top: 1px solid var(--rule); }
 .manifest-section h2 { font-size: clamp(2.1rem, 4vw, 3.35rem); line-height: 1.12; }
 .manifest-section h3 { margin-top: 26px; font: 1.55rem/1.2 var(--heading); }

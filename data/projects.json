@@ -6,7 +6,8 @@
       "name": "Anchor",
       "status": "Public release · Flagship",
       "platforms": "Android and Windows",
-      "summary": "An offline-first planner for task capture, prioritization, and focus sessions.",
+      "summary": "A planner that turns a brain dump into a task you can start.",
+      "decision": "I bundled offline task intake in my Android and Windows planner so people can capture and prioritize tasks on first launch.",
       "origin": "How can a planner reduce the friction between intending to act and starting a task?",
       "architecture": {
         "asset": "anchor-architecture",
@@ -98,14 +99,15 @@
         "reason": "The design asks how local AI can turn a messy task capture into a next step you can act on.",
         "proof": "Its browser lab runs the packaged TinyBERT model that extracts and classifies tasks."
       },
-      "chartEvidence": "The browser lab runs Anchor’s packaged TinyBERT model locally."
+      "chartEvidence": "The browser demo runs the same packaged TinyBERT model for task intake."
     },
     {
       "id": "translateoffline-ja",
       "name": "TranslateOffline-ja",
       "status": "Public Android project",
       "platforms": "Android",
-      "summary": "Japanese manga OCR and translation that run on-device and display results over the reader.",
+      "summary": "Offline translation for Japanese manga on Android.",
+      "decision": "I designed an Android overlay so manga readers can get a translation on-device and keep reading in the same app.",
       "origin": "Can translation preserve the reading experience while keeping recognition and translation on-device?",
       "architecture": {
         "asset": "translation-architecture",
@@ -189,14 +191,15 @@
         "reason": "A Japanese reading overlay makes OCR speed and accuracy visible trade-offs on a phone.",
         "proof": "The browser exhibit supports the pinned Fast OCR model through local file selection."
       },
-      "chartEvidence": "The exhibit recognizes Japanese text with the pinned Fast OCR model."
+      "chartEvidence": "The released Android app runs recognition and translation locally. The browser OCR lab runs the Fast recognition model."
     },
     {
       "id": "mafiabot",
       "name": "MafiaBot",
       "status": "Stable public baseline · 32 roles",
       "platforms": "Discord",
-      "summary": "A social deduction game with a shared night-resolution engine for play and balance experiments.",
+      "summary": "A 32-role social deduction game for Discord.",
+      "decision": "I designed the Discord game’s rules and chose to use its night engine for balance simulations, so tests follow the rules players actually encounter.",
       "origin": "How can a social deduction game explore balance systematically across interacting roles?",
       "architecture": {
         "asset": "mafiabot-architecture",
@@ -280,14 +283,15 @@
         "reason": "Its role interactions make it possible to ask how a rule change alters the balance of a social deduction game.",
         "proof": "The 32-role public Python engine runs seeded simulations in the browser. Roulette remains experimental."
       },
-      "chartEvidence": "The public 32-role Python engine runs repeatable simulations in the browser."
+      "chartEvidence": "The browser simulator runs the public game’s night engine with reproducible seeds."
     },
     {
       "id": "studybot",
       "name": "StudyBot",
       "status": "Public implementation · Discord",
       "platforms": "Discord",
-      "summary": "A study tracker with solo and group timers, planning, and shared progression.",
+      "summary": "A Discord study tracker for people studying alone or together.",
+      "decision": "I designed StudyBot so one eligible solo study session advances a personal goal and contributes to a community challenge.",
       "origin": "How can individual study sessions support a group challenge while preserving individual goals?",
       "architecture": {
         "asset": "studybot-architecture",
@@ -364,16 +368,17 @@
         "order": 4,
         "topic": "Education, motivation, and behavioral incentives",
         "reason": "Its study sessions, goals, and shared rewards show how a design can encourage different study habits.",
-        "proof": "The exhibit traces seven connected subsystems to the public implementation."
+        "proof": "An eligible solo session advances a personal goal and contributes to a community raid."
       },
-      "chartEvidence": "The exhibit traces seven study and reward systems to the public code."
+      "chartEvidence": "The case study shows how solo study contributes to the group’s raid and how groups can start when they’re ready."
     },
     {
       "id": "agentic-dip-buy",
       "name": "Agentic Dip-Buy",
       "status": "Privately operational",
       "platforms": "Cloud-hosted Python",
-      "summary": "A system for equity research, screening, execution safeguards, and position monitoring.",
+      "summary": "A privately operated system for equity research, screening, and order management.",
+      "decision": "I separated research assessments, order attempts, and confirmed fills so I could trace what the system decided and what actually happened.",
       "origin": "How can a research and execution workflow make its decisions easier to trace and inspect?",
       "architecture": {
         "asset": "dip-buy-architecture",
@@ -449,9 +454,9 @@
         "order": 2,
         "topic": "Financial markets and automated decision-making",
         "reason": "It shows how screening rules and execution safeguards constrain automated trading decisions.",
-        "proof": "The public journal accepts only validated, delayed aggregate records from a separate exporter."
+        "proof": "The case study shows how safeguards were tested against controlled inputs."
       },
-      "chartEvidence": "The public exporter accepts only validated, delayed aggregates."
+      "chartEvidence": "The case study shows how I tested execution safeguards against controlled inputs."
     },
     {
       "id": "dead-broke",
@@ -459,6 +464,7 @@
       "status": "Unpublished Roblox development build",
       "platforms": "Roblox",
       "summary": "A life simulation where up to 15 residents share a city economy, even as each character ages at their own pace.",
+      "decision": "I separated personal aging from the city’s wage clock after testing 216 economy configurations in this Roblox life simulation.",
       "origin": "Can another player’s decisions meaningfully change your day?",
       "highlights": "In a Market Day integration scenario, a courier’s delivery lowered another resident’s restock price from 600 to 510 in-game Cash.",
       "case": "dead-broke",
