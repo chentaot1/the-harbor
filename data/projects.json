@@ -464,7 +464,7 @@
       "status": "Unpublished Roblox development build",
       "platforms": "Roblox",
       "summary": "A life simulation where up to 15 residents share a city economy, even as each character ages at their own pace.",
-      "decision": "I separated personal aging from the city’s wage clock after testing 216 economy configurations in this Roblox life simulation.",
+      "decision": "I separated personal aging from the city’s wage clock and tested 216 economy configurations in this Roblox life simulation.",
       "origin": "Can another player’s decisions meaningfully change your day?",
       "highlights": "In a Market Day integration scenario, a courier’s delivery lowered another resident’s restock price from 600 to 510 in-game Cash.",
       "case": "dead-broke",
