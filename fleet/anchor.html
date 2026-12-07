@@ -24,7 +24,7 @@
       <nav class="ribbon-shortcuts" aria-label="Harbor shortcuts"><a href="../harbor.html#vessel=anchor&amp;place=fleet" data-return-chart>Chart</a><a href="../fleet/index.html#directory" aria-current="page">Projects</a></nav>
       <details class="ribbon-menu"><summary>On this page</summary>
         <div class="ribbon-popover">
-          <nav class="ribbon-sections" aria-label="On this page"><a href="#architecture" data-page-section>Architecture</a><a href="#sea-trials" data-page-section>Demos and evidence</a><a href="#voyage" data-page-section>Project history</a></nav>
+          <nav class="ribbon-sections" aria-label="On this page"><a href="#downloads" data-page-section>Downloads</a><a href="#app-preview" data-page-section>Screenshots</a><a href="#architecture" data-page-section>Architecture</a><a href="#sea-trials" data-page-section>Demos and evidence</a><a href="#voyage" data-page-section>Project history</a></nav>
           <nav aria-label="Harbor navigation"><a href="../lighthouse.html#anchor" data-voyage-project="anchor" data-ribbon-port title="About me and where my projects began.">About</a><a href="../chartroom/index.html#anchor" data-voyage-project="anchor" data-ribbon-port title="Case studies, research, and design decisions.">Case studies</a><a href="../shipyard.html#anchor" data-voyage-project="anchor" data-ribbon-port title="Unpublished projects and experiments.">In development</a></nav>
         </div>
       </details>
@@ -37,11 +37,50 @@
       <p class="manifest-summary">A planner that turns a brain dump into a task you can start.</p>
       <p class="manifest-decision">I bundled offline task intake in my Android and Windows planner so people can capture and prioritize tasks on first launch.</p>
       <nav class="project-links manifest-actions" aria-label="Explore this project">
+        <a href="#downloads">Download Anchor</a>
+        <a href="#app-preview">Screenshots</a>
         <a href="../chartroom/anchor.html" data-voyage-project="anchor">Read the case study</a>
         <a href="#sea-trials">Demos and evidence</a>
       </nav>
     </header>
-    <img class="manifest-screenshot" src="../assets/anchor-windows-home.png" alt="Anchor for Windows displays a next action and a focus workflow." width="1440" height="720">
+    <section class="manifest-section anchor-downloads" id="downloads" tabindex="-1" aria-labelledby="downloads-title">
+      <h2 id="downloads-title">Download Anchor</h2>
+      <dl class="anchor-download-list">
+        <div>
+          <dt>Windows</dt>
+          <dd>Version 1.0.2 · Windows 11 · x64 · about 620 MB</dd>
+          <dd class="anchor-download-actions">
+            <a class="button primary" href="https://github.com/chentaot1/Anchor/releases/download/desktop-v1.0.2/anchor-desktop-1.0.2-setup.msi">Download MSI</a>
+            <a href="https://github.com/chentaot1/Anchor/releases/download/desktop-v1.0.2/anchor-desktop-1.0.2.exe">EXE installer</a>
+            <a href="https://github.com/chentaot1/Anchor/releases/tag/desktop-v1.0.2">Windows release notes</a>
+          </dd>
+        </div>
+        <div>
+          <dt>Android</dt>
+          <dd>Version 1.0.2 · Android 9 or later · ARM64 · 112 MB</dd>
+          <dd class="anchor-download-actions">
+            <a class="button primary" href="https://github.com/chentaot1/Anchor/releases/download/android-v1.0.2/anchor-android-1.0.2.apk">Download APK</a>
+            <a href="https://github.com/chentaot1/Anchor/releases/tag/android-v1.0.2">Android release notes</a>
+          </dd>
+        </div>
+      </dl>
+    </section>
+    <section class="manifest-section anchor-app-preview" id="app-preview" tabindex="-1" aria-labelledby="app-preview-title">
+      <h2 id="app-preview-title">The new Home screen</h2>
+      <p>Choose a task and a focus length, then start when you’re ready. Home shows the current task and remaining time during a session.</p>
+      <figure>
+        <a href="../assets/anchor-windows-home-1.0.2.png" aria-label="Open the full Windows Home screenshot">
+          <img class="manifest-screenshot" src="../assets/anchor-windows-home-1.0.2.png" alt="Anchor for Windows with a selected 25-minute focus length, a Start button, and Quick capture beside the next action." width="1200" height="800">
+        </a>
+        <figcaption>Windows, light theme. Quick capture sits beside your next action in a wide window.</figcaption>
+      </figure>
+      <figure class="anchor-compact-preview">
+        <a href="../assets/anchor-windows-compact-1.0.2.png" aria-label="Open the full compact Windows Home screenshot">
+          <img class="manifest-screenshot" src="../assets/anchor-windows-compact-1.0.2.png" alt="Anchor in a narrow Windows window in dark mode, with an icon sidebar, the selected task, and the focus controls." width="640" height="450" loading="lazy">
+        </a>
+        <figcaption>Windows, dark theme. A narrow window keeps the task and timer controls together.</figcaption>
+      </figure>
+    </section>
     <section class="manifest-section" id="architecture" tabindex="-1" aria-labelledby="architecture-title">
       <h2 id="architecture-title">System architecture</h2>
       <p>A TinyBERT encoder extracts and classifies tasks. Explicit prioritization selects a next action. Optional generative Captain planning uses its own tuned model when a task needs breaking down.</p>
@@ -125,8 +164,8 @@
             <p>Exercise the transition from a selected next action to a focus session.</p>
           </li>          <li>
             <span>Launch</span>
-            <h3><a href="https://github.com/chentaot1/Anchor/releases" data-voyage-project="anchor">Release Android and Windows builds</a></h3>
-            <p>Ship the planner and track platform updates in release notes.</p>
+            <h3><a href="#downloads">Download Anchor for Windows or Android</a></h3>
+            <p>Install the current build and see what changed in the release notes.</p>
           </li>          <li>
             <span>Iterate</span>
             <h3><a href="../anchor-preview.html" data-voyage-project="anchor">Prototype a shorter route to Focus</a></h3>

@@ -17,8 +17,8 @@
       "source": "https://github.com/chentaot1/Anchor",
       "links": [
         [
-          "Releases",
-          "https://github.com/chentaot1/Anchor/releases"
+          "Downloads",
+          "fleet/anchor.html#downloads"
         ],
         [
           "Try the Windows prototype",
@@ -26,8 +26,8 @@
         ]
       ],
       "image": {
-        "file": "assets/anchor-windows-home.png",
-        "alt": "Anchor for Windows displays a next action and a focus workflow."
+        "file": "assets/anchor-windows-home-1.0.2.png",
+        "alt": "Anchor for Windows with a selected 25-minute focus length, a Start button, and Quick capture beside the next action."
       },
       "exhibit": "Interactive Windows prototype and recorded Captain results",
       "voyage": [
@@ -55,9 +55,9 @@
         {
           "stage": "Launch",
           "destination": "fleet",
-          "title": "Release Android and Windows builds",
-          "detail": "Ship the planner and track platform updates in release notes.",
-          "href": "https://github.com/chentaot1/Anchor/releases"
+          "title": "Download Anchor for Windows or Android",
+          "detail": "Install the current build and see what changed in the release notes.",
+          "href": "fleet/anchor.html#downloads"
         },
         {
           "stage": "Iterate",
